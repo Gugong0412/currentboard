@@ -1,0 +1,27 @@
+{
+  "status": "PASS_LOCAL_COMPARISON_CAPTURE_IMPORT_NOT_TESTED",
+  "parts": 15,
+  "nets": 12,
+  "pins": 41,
+  "wires": 50,
+  "labels": 35,
+  "pages": 1,
+  "source_files_unchanged": 66,
+  "source_sha256": "899a54ccb64f1711e9ebd8f9bd1ee0e9ec70a56b0112ac6937e8a7aab191fe5e",
+  "edif_sha256": "fba19ec8714981802171e8904b0d8317defa55a23a5c75907103af00996c4b0b",
+  "checks": [
+    "source drawing pin/label connectivity vs fresh KiCad native netlist",
+    "fresh native vs approved contract",
+    "reparsed EDIF pin/net graph vs fresh native",
+    "Value, Population and DNP preserved",
+    "Lite part/net count",
+    "source hashes unchanged"
+  ],
+  "limitations": [
+    "Capture 17.2 import, symbol appearance and exported Capture netlist NOT tested",
+    "CIS database, PCB footprint binding and simulation models not migrated",
+    "Non-ASCII properties retained verbatim in UTF-8 CSV rather than legacy EDIF strings",
+    "Global/local net scope flattened for this one-sheet pilot; not a multi-sheet converter",
+    "EDIF electrical directions cannot fully represent KiCad ERC pin classes; original classes stored as KiCadPinType"
+  ]
+}
