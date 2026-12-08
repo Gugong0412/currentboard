@@ -1,0 +1,21 @@
+{
+  "status": "PASS_LOCAL_HIERARCHY_CAPTURE_IMPORT_NOT_TESTED",
+  "physical_parts": 379,
+  "pins": 1035,
+  "hierarchical_pages": 36,
+  "leaf_pages": 35,
+  "native_named_nets": 181,
+  "nc_pins": 19,
+  "hierarchy_port_count": 343,
+  "edif_sha256": "40191f48b7f494523a350c7ad59d029d0404875957e45f162ffa60ca95c0eb32",
+  "source_files_unchanged": 66,
+  "negative_tests": [
+    "detect disconnected root-to-leaf port",
+    "detect accidental short between distinct root nets"
+  ],
+  "limitations": [
+    "Capture 17.2 actual import, hierarchical port rendering, resulting DSN netlist and DRC not tested",
+    "Requires licensed full Design Entry CIS / Capture; not Lite",
+    "CIS/PCB footprint mapping not performed"
+  ]
+}

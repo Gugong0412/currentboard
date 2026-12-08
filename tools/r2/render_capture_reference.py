@@ -30,10 +30,10 @@ def arcpoints(a,b,c):
 
 
 class Renderer:
-    def __init__(self,path):
+    def __init__(self,path,cell=None):
         t=parse(path.read_text(encoding='ascii')); lib=one(t,'library')
         self.cells={identifier(c[1]):c for c in children(lib,'cell')}
-        top=self.cells[one(one(t,'design'),'cellRef')[1]]
+        top=self.cells[cell or one(one(t,'design'),'cellRef')[1]]
         self.page=one(one(one(top,'view'),'contents'),'page')
         corners=children(one(one(self.page,'pageSize'),'rectangle'),'pt')
         self.width=abs(int(corners[1][1])-int(corners[0][1])); self.height=abs(int(corners[1][2])-int(corners[0][2]))

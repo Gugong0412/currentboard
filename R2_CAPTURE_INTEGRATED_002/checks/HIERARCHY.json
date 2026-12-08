@@ -1,0 +1,177 @@
+[
+  {
+    "Sheet": "B1",
+    "Ports": 6,
+    "OriginalParts": 13
+  },
+  {
+    "Sheet": "B2",
+    "Ports": 5,
+    "OriginalParts": 12
+  },
+  {
+    "Sheet": "B3",
+    "Ports": 6,
+    "OriginalParts": 14
+  },
+  {
+    "Sheet": "B4",
+    "Ports": 4,
+    "OriginalParts": 12
+  },
+  {
+    "Sheet": "B5_DIG",
+    "Ports": 8,
+    "OriginalParts": 14
+  },
+  {
+    "Sheet": "B5_VCI",
+    "Ports": 8,
+    "OriginalParts": 15
+  },
+  {
+    "Sheet": "B5_VDDI",
+    "Ports": 8,
+    "OriginalParts": 15
+  },
+  {
+    "Sheet": "B6_IO",
+    "Ports": 5,
+    "OriginalParts": 11
+  },
+  {
+    "Sheet": "B6_SYS",
+    "Ports": 5,
+    "OriginalParts": 12
+  },
+  {
+    "Sheet": "B7_AVDDH1",
+    "Ports": 9,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B7_AVDDH2",
+    "Ports": 9,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B7_AVDDH2_GM",
+    "Ports": 6,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B7_VCI",
+    "Ports": 8,
+    "OriginalParts": 7
+  },
+  {
+    "Sheet": "B7_VDDI",
+    "Ports": 8,
+    "OriginalParts": 7
+  },
+  {
+    "Sheet": "B7_VDDI_DIG",
+    "Ports": 8,
+    "OriginalParts": 9
+  },
+  {
+    "Sheet": "B7_VDDI_LPDP",
+    "Ports": 6,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B7_VDDI_OSC",
+    "Ports": 6,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B7_VGH",
+    "Ports": 9,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B7_VGH2",
+    "Ports": 6,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B8_INA",
+    "Ports": 10,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B8_ISO",
+    "Ports": 8,
+    "OriginalParts": 9
+  },
+  {
+    "Sheet": "B8_PWR",
+    "Ports": 7,
+    "OriginalParts": 11
+  },
+  {
+    "Sheet": "B8_VGL2",
+    "Ports": 7,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B9",
+    "Ports": 8,
+    "OriginalParts": 1
+  },
+  {
+    "Sheet": "B10_A",
+    "Ports": 35,
+    "OriginalParts": 35
+  },
+  {
+    "Sheet": "B10_B",
+    "Ports": 35,
+    "OriginalParts": 35
+  },
+  {
+    "Sheet": "B11_CLOCK",
+    "Ports": 3,
+    "OriginalParts": 4
+  },
+  {
+    "Sheet": "B11_CORE",
+    "Ports": 42,
+    "OriginalParts": 1
+  },
+  {
+    "Sheet": "B11_DEBUG",
+    "Ports": 6,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B11_POWER",
+    "Ports": 3,
+    "OriginalParts": 8
+  },
+  {
+    "Sheet": "B12_CONNECTOR",
+    "Ports": 4,
+    "OriginalParts": 9
+  },
+  {
+    "Sheet": "B12_ISOLATOR",
+    "Ports": 9,
+    "OriginalParts": 11
+  },
+  {
+    "Sheet": "B13",
+    "Ports": 7,
+    "OriginalParts": 9
+  },
+  {
+    "Sheet": "B14",
+    "Ports": 16,
+    "OriginalParts": 5
+  },
+  {
+    "Sheet": "B15",
+    "Ports": 13,
+    "OriginalParts": 20
+  }
+]
