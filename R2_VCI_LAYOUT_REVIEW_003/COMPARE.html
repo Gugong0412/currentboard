@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VCI 통합 회로도 비교</title>
+<style>body{margin:0;font:16px system-ui;background:#eef2f6;color:#18283a}header{padding:18px 24px;background:#fff;border-bottom:1px solid #ccd5df}h1{font-size:23px;margin:0 0 8px}p{margin:8px 0;line-height:1.6}nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}button,a{padding:8px 12px}button{border:1px solid #9dabbc;border-radius:6px;background:white;cursor:pointer}button[aria-pressed=true]{background:#163d67;color:white}main{padding:12px;overflow:auto}img{display:block;background:white;width:100%;min-width:1100px}small{color:#4b5d70}</style>
+<header><h1>VCI 전원 + 전류 측정 — 한 페이지 비교</h1>
+<p>22개 부품 · 63개 핀 · 17개 넷 유지. 위쪽 전원 경로와 아래쪽 INA228 감지 경로를 함께 확인하세요.</p>
+<small>통합 이미지는 EDIF 렌더링 참고 자료입니다. 실제 Capture 가져오기 화면은 별도 확인이 필요합니다.</small>
+<nav aria-label="비교 페이지"><button data-file="VCI_COMPLETE.svg" aria-pressed="true">통합 배치</button><button data-file="ORIGINAL_B5_VCI.svg" aria-pressed="false">원본 전원 B5</button><button data-file="ORIGINAL_B7_VCI.svg" aria-pressed="false">원본 측정 B7</button><button id="zoom">확대 보기</button><a id="original" href="VCI_COMPLETE.svg" target="_blank">이미지 별도 열기</a><a href="README.md">사용법</a></nav></header>
+<main><img id="drawing" src="VCI_COMPLETE.svg" alt="VCI 전원 및 측정 통합 회로도"></main>
+<script>const drawing=document.querySelector('#drawing');document.querySelectorAll('[data-file]').forEach(b=>b.addEventListener('click',()=>{drawing.src=b.dataset.file;drawing.alt=b.textContent;document.querySelector('#original').href=b.dataset.file;document.querySelectorAll('[data-file]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))}));let large=false;document.querySelector('#zoom').onclick=function(){large=!large;drawing.style.width=large?'2400px':'100%';this.textContent=large?'화면 너비로':'확대 보기'};</script></html>

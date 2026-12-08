@@ -1,0 +1,44 @@
+{
+  "status": "PASS_LOCAL_GRAPH_CAPTURE_IMPORT_NOT_TESTED",
+  "parts": 22,
+  "pins": 63,
+  "nets": 17,
+  "wire_crossings_without_connection": [
+    {
+      "point": [
+        10600,
+        4300
+      ],
+      "nets": [
+        "/B5_VCI/VCI_FB_SEL",
+        "VCI_SNS_SRC"
+      ]
+    },
+    {
+      "point": [
+        11400,
+        4300
+      ],
+      "nets": [
+        "/B5_VCI/VCI_FB_SEL",
+        "VCI_SNS_DUT"
+      ]
+    }
+  ],
+  "source_files_unchanged": 66,
+  "source_pages": [
+    "B5_VCI",
+    "B7_VCI"
+  ],
+  "dnp": [
+    "R545",
+    "C546",
+    "C721"
+  ],
+  "checks": [
+    "actual routed wire geometry and named labels vs original netlist",
+    "reparsed EDIF joined connectivity vs original netlist",
+    "values and population preserved"
+  ],
+  "edif_sha256": "44349d41b2f5cf7118a1c0296f1c084c9ea851b5019f8bf67ca644baf9686524"
+}
