@@ -1,0 +1,25 @@
+{
+  "status": "PASS_DISPLAY_REFERENCES_AND_NATIVE_CONNECTIVITY_CAPTURE_NOT_TESTED",
+  "parts": 379,
+  "pins": 1035,
+  "pages": 36,
+  "leaf_pages": 35,
+  "named_nets": 181,
+  "nc_pins": 19,
+  "corrected_value_displays": 379,
+  "vci_standalone_corrected_displays": 22,
+  "source_files_unchanged": 66,
+  "changes": "Only propertyDisplay Value -> X_Value; geometry and circuit properties unchanged",
+  "checks": [
+    "Recursive EDIF comparison: only 379 display identifiers changed",
+    "Each display identifier resolves to both symbol and instance Value",
+    "Actual hierarchical connectivity flattened and compared to native KiCad XML",
+    "All Value and Population fields unchanged",
+    "Original invalid display references rejected"
+  ],
+  "limitations": [
+    "New 004 actual Capture 17.2 import and display not tested",
+    "No additional page consolidation in this display-only revision"
+  ],
+  "edif_sha256": "3ca7ff30cd6a5e8eb97ca2f7df6e9183039788f17844e24da65bd3e8b650f12e"
+}

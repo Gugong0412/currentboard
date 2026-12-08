@@ -192,7 +192,7 @@ def compile_page(file, native, native_components):
             px,py=xy(one(prop,'at')); local=rotate((px-ix,iy-py),-angle)
             justify='CENTERLEFT' if children(one(prop,'effects'),'justify') else 'CENTERCENTER'
             display=disp(local,'TEXT',justify)
-            symbol.append(f'(keywordDisplay designator {display})' if prop[1]=='Reference' else f'(propertyDisplay Value {display})')
+            symbol.append(f'(keywordDisplay designator {display})' if prop[1]=='Reference' else f'(propertyDisplay {safe("Value")} {display})')
         defaults=[property_('Value',pr['Value']),f'(designator {quoted(ref)})']
         cells.append(f'(cell {safe(ref)} (cellType GENERIC) (view NORMAL (viewType SCHEMATIC) (interface {" ".join(defaults+ports)} (symbol {" ".join(symbol)}))))')
         ip=[property_('Value',pr['Value']),property_('Population',pr.get('Population','')),property_('DNP',one(inst,'dnp')[1]),property_('SourceReference',ref)]
@@ -271,7 +271,8 @@ def validate(file,expected,source,pincoords,source_ports):
         assert edif_properties(iface)['Value']==orig['Value']
         sym=one(iface,'symbol')
         kd=one(sym,'keywordDisplay'); assert kd[1]=='designator'
-        vd=one(sym,'propertyDisplay'); assert vd[1]=='Value'
+        vd=one(sym,'propertyDisplay'); assert vd[1]==safe('Value')
+        assert vd[1] in {identifier(p[1]) for p in children(iface,'property')}
         default_displays+=2
         trans=one(inst,'transform'); ox,oy=map(int,one(one(trans,'origin'),'pt')[1:]); rot=int(one(trans,'orientation')[1][1:])
         portdefs={identifier(p[1]):p for p in children(iface,'port')}

@@ -79,7 +79,12 @@ class Renderer:
                 def xf(p,origin=origin,angle=angle,transform=transform):
                     x,y=rotate(p,angle); return transform((x+origin[0],y+origin[1]))
                 ds=children(item,'designator'); ref2=ds[0][1] if ds else ''
-                self.walk(sym,xf,{**edif_properties(iface),**edif_properties(item)},ref2)
+                values2={**edif_properties(iface),**edif_properties(item)}
+                # propertyDisplay references the EDIF identifier, not rename's display string.
+                for container2 in (iface,item):
+                    for prop in children(container2,'property'):
+                        values2[identifier(prop[1])]=one(prop,'string')[1]
+                self.walk(sym,xf,values2,ref2)
             elif typ=='net':
                 if isinstance(item[1],list) and isinstance(item[1][2],list):
                     sd=item[1][2]

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="419.989mm" height="297.0022mm" viewBox="0 0 16535 11693">
+<rect width="16535" height="11693" fill="white"/>
+<polyline points="4700.00,3000.00 4700.00,4200.00 6300.00,4200.00 6300.00,3000.00 4700.00,3000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4500.00,3200.00 4700.00,3200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4500.00,3400.00 4700.00,3400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4500.00,3600.00 4700.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4500.00,3800.00 4700.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4500.00,4000.00 4700.00,4000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="6500.00,3200.00 6300.00,3200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="6500.00,3400.00 6300.00,3400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="6500.00,3600.00 6300.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="6500.00,3800.00 6300.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="4600.00" y="3170.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">1</text>
+<text x="4735.00" y="3200.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VBAT</text>
+<text x="4600.00" y="3370.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">2</text>
+<text x="4735.00" y="3400.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VDD1V8</text>
+<text x="4600.00" y="3570.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">3</text>
+<text x="4735.00" y="3600.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_B</text>
+<text x="4600.00" y="3770.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">4</text>
+<text x="4735.00" y="3800.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">EN</text>
+<text x="4600.00" y="3970.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">5</text>
+<text x="4735.00" y="4000.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="6400.00" y="3170.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">6</text>
+<text x="6265.00" y="3200.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">AVDDH1</text>
+<text x="6400.00" y="3370.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">7</text>
+<text x="6265.00" y="3400.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">AVDDH2</text>
+<text x="6400.00" y="3570.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">8</text>
+<text x="6265.00" y="3600.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">VGH</text>
+<text x="6400.00" y="3770.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">9</text>
+<text x="6265.00" y="3800.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">VGL</text>
+<text x="5500.00" y="2800.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">U900</text>
+<text x="5500.00" y="2900.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">MOSCATO_PLACEHOLDER</text>
+<text x="6800.00" y="3165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">AVDDH1_SRC</text>
+<polyline points="6500.00,3200.00 6800.00,3200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="6800.00" y="3365.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">AVDDH2_SRC</text>
+<polyline points="6500.00,3400.00 6800.00,3400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="4200.00" y="3965.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<polyline points="4500.00,4000.00 4200.00,4000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="4200.00" y="3765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">MOSCATO_EN_1V8</text>
+<polyline points="4500.00,3800.00 4200.00,3800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="4200.00" y="3365.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">SYS_1V8</text>
+<text x="4200.00" y="3565.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">SYS_1V8</text>
+<polyline points="4500.00,3400.00 4200.00,3400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4500.00,3600.00 4200.00,3600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="4200.00" y="3165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VBAT</text>
+<polyline points="4500.00,3200.00 4200.00,3200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="6800.00" y="3565.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VGH_SRC</text>
+<polyline points="6500.00,3600.00 6800.00,3600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="6800.00" y="3765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VGL_SRC</text>
+<polyline points="6500.00,3800.00 6800.00,3800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="600.00" y="700.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B9 / MOSCATO placeholder - NOT physical pinout</text>
+<text x="600.00" y="1000.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">STOP: this is a nine-pin LOGICAL placeholder, NOT the MOSCATO physical pinout.</text>
+<text x="600.00" y="1150.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Replace symbol, footprint and external support network using the actual PMIC documentation.</text>
+<text x="600.00" y="1300.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Do not release PCB or purchase PMIC-related passives from this placeholder.</text>
+<text x="600.00" y="10600.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Same-name global labels connect between sheets. Local labels connect within this sheet only.</text>
+<text x="600.00" y="10750.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">DNP components remain in the structural netlist; their population state is stored in the symbol.</text>
+<polyline points="6800.00,3200.00 6735.00,3165.00 6735.00,3235.00 6800.00,3200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="6800.00,3400.00 6735.00,3365.00 6735.00,3435.00 6800.00,3400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4200.00,4000.00 4135.00,3965.00 4135.00,4035.00 4200.00,4000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4200.00,3800.00 4135.00,3765.00 4135.00,3835.00 4200.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4200.00,3400.00 4135.00,3365.00 4135.00,3435.00 4200.00,3400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4200.00,3200.00 4135.00,3165.00 4135.00,3235.00 4200.00,3200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="6800.00,3600.00 6735.00,3565.00 6735.00,3635.00 6800.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="6800.00,3800.00 6735.00,3765.00 6735.00,3835.00 6800.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+</svg>

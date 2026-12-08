@@ -1,0 +1,380 @@
+﻿Cell,OldDisplayTarget,NewDisplayTarget,Value
+X_U100,Value,X_Value,TPS26600PWPR
+X_J100,Value,X_Value,12V INPUT
+X_C100,Value,X_Value,100n
+X_C104,Value,X_Value,4.7u
+X_C102,Value,X_Value,47u
+X_C103,Value,X_Value,100n
+X_D100,Value,X_Value,18V BIDIR
+X_R100,Value,X_Value,110k
+X_R101,Value,X_Value,4.99k
+X_R102,Value,X_Value,10k
+X_R103,Value,X_Value,8.06k
+X_R104,Value,X_Value,10k
+X_C101,Value,X_Value,100n
+X_U200,Value,X_Value,TPS62130ARGTR
+X_L200,Value,X_Value,2.2uH
+X_C200,Value,X_Value,10u
+X_C201,Value,X_Value,10u
+X_C202,Value,X_Value,100n
+X_C203,Value,X_Value,22u
+X_C204,Value,X_Value,22u
+X_R200,Value,X_Value,523k
+X_R201,Value,X_Value,2k
+X_R202,Value,X_Value,100k
+X_R203,Value,X_Value,10k
+X_C205,Value,X_Value,3.3n
+X_U300,Value,X_Value,TPS62130ARGTR
+X_L300,Value,X_Value,2.2uH
+X_C300,Value,X_Value,10u
+X_C301,Value,X_Value,10u
+X_C302,Value,X_Value,100n
+X_C303,Value,X_Value,22u
+X_C304,Value,X_Value,22u
+X_R300,Value,X_Value,374k
+X_R301,Value,X_Value,1k
+X_R302,Value,X_Value,100k
+X_R303,Value,X_Value,10k
+X_R304,Value,X_Value,100k
+X_R305,Value,X_Value,1k
+X_C305,Value,X_Value,3.3n
+X_U400,Value,X_Value,TPS7A9001DSKR
+X_C400,Value,X_Value,22u
+X_C401,Value,X_Value,22u
+X_C402,Value,X_Value,100n
+X_C403,Value,X_Value,22u
+X_C404,Value,X_Value,22u
+X_R400,Value,X_Value,464k
+X_R401,Value,X_Value,4.75k
+X_R402,Value,X_Value,150k
+X_R404,Value,X_Value,10k
+X_C405,Value,X_Value,100n
+X_C406,Value,X_Value,100p [DNP]
+X_U500,Value,X_Value,TPS7A9001DSKR
+X_C500,Value,X_Value,10u
+X_C502,Value,X_Value,100n
+X_C503,Value,X_Value,22u
+X_C504,Value,X_Value,22u
+X_R507,Value,X_Value,20R
+X_R500,Value,X_Value,82.5k
+X_R502,Value,X_Value,150k
+X_R503,Value,X_Value,100k
+X_R504,Value,X_Value,10k
+X_R505,Value,X_Value,0R [DNP]
+X_R506,Value,X_Value,0R
+X_C505,Value,X_Value,100n
+X_C506,Value,X_Value,100p [DNP]
+X_U540,Value,X_Value,TPS7A9001DSKR
+X_C540,Value,X_Value,10u
+X_C542,Value,X_Value,100n
+X_C543,Value,X_Value,22u
+X_C544,Value,X_Value,22u
+X_R547,Value,X_Value,100R
+X_R540,Value,X_Value,412k
+X_R541,Value,X_Value,499R
+X_R542,Value,X_Value,150k
+X_R543,Value,X_Value,100k
+X_R544,Value,X_Value,10k
+X_R545,Value,X_Value,0R [DNP]
+X_R546,Value,X_Value,0R
+X_C545,Value,X_Value,100n
+X_C546,Value,X_Value,100p [DNP]
+X_U520,Value,X_Value,TPS7A9001DSKR
+X_C520,Value,X_Value,10u
+X_C522,Value,X_Value,100n
+X_C523,Value,X_Value,22u
+X_C524,Value,X_Value,22u
+X_R527,Value,X_Value,20R
+X_R520,Value,X_Value,187k
+X_R521,Value,X_Value,499R
+X_R522,Value,X_Value,150k
+X_R523,Value,X_Value,100k
+X_R524,Value,X_Value,10k
+X_R525,Value,X_Value,0R [DNP]
+X_R526,Value,X_Value,0R
+X_C525,Value,X_Value,100n
+X_C526,Value,X_Value,100p [DNP]
+X_U600,Value,X_Value,TPS7A9001DSKR
+X_C600,Value,X_Value,10u
+X_C602,Value,X_Value,100n
+X_C603,Value,X_Value,22u
+X_C604,Value,X_Value,22u
+X_R600,Value,X_Value,75k
+X_R602,Value,X_Value,150k
+X_R603,Value,X_Value,100k
+X_R604,Value,X_Value,10k
+X_C605,Value,X_Value,100n
+X_C606,Value,X_Value,100p [DNP]
+X_U620,Value,X_Value,TPS7A9001DSKR
+X_C620,Value,X_Value,10u
+X_C622,Value,X_Value,100n
+X_C623,Value,X_Value,22u
+X_C624,Value,X_Value,22u
+X_R620,Value,X_Value,187k
+X_R621,Value,X_Value,499R
+X_R622,Value,X_Value,150k
+X_R623,Value,X_Value,100k
+X_R624,Value,X_Value,10k
+X_C625,Value,X_Value,100n
+X_C626,Value,X_Value,100p [DNP]
+X_U730,Value,X_Value,INA228AIDGSR
+X_C730,Value,X_Value,100n
+X_C732,Value,X_Value,1u
+X_R737,Value,X_Value,3.01R
+X_R730,Value,X_Value,0R
+X_R731,Value,X_Value,0R
+X_R732,Value,X_Value,10k
+X_C731,Value,X_Value,1n [DNP]
+X_U740,Value,X_Value,INA228AIDGSR
+X_C740,Value,X_Value,100n
+X_C742,Value,X_Value,1u
+X_R747,Value,X_Value,3.01R
+X_R740,Value,X_Value,0R
+X_R741,Value,X_Value,0R
+X_R742,Value,X_Value,10k
+X_C741,Value,X_Value,1n [DNP]
+X_U760,Value,X_Value,INA228AIDGSR
+X_C760,Value,X_Value,100n
+X_C762,Value,X_Value,1u
+X_R767,Value,X_Value,3.01R
+X_R760,Value,X_Value,0R
+X_R761,Value,X_Value,0R
+X_R762,Value,X_Value,10k
+X_C761,Value,X_Value,1n [DNP]
+X_U720,Value,X_Value,INA228AIDGSR
+X_C720,Value,X_Value,100n
+X_C722,Value,X_Value,1u
+X_R720,Value,X_Value,0R
+X_R721,Value,X_Value,0R
+X_R722,Value,X_Value,10k
+X_C721,Value,X_Value,1n [DNP]
+X_U710,Value,X_Value,INA228AIDGSR
+X_C710,Value,X_Value,100n
+X_C712,Value,X_Value,1u
+X_R710,Value,X_Value,0R
+X_R711,Value,X_Value,0R
+X_R712,Value,X_Value,10k
+X_C711,Value,X_Value,1n [DNP]
+X_U700,Value,X_Value,INA228AIDGSR
+X_C700,Value,X_Value,100n
+X_C702,Value,X_Value,1u
+X_R700,Value,X_Value,0R
+X_R701,Value,X_Value,0R
+X_R702,Value,X_Value,4.7k
+X_C701,Value,X_Value,1n [DNP]
+X_R708,Value,X_Value,2.2k
+X_R709,Value,X_Value,2.2k
+X_U780,Value,X_Value,INA228AIDGSR
+X_C780,Value,X_Value,100n
+X_C782,Value,X_Value,1u
+X_R787,Value,X_Value,20R
+X_R780,Value,X_Value,0R
+X_R781,Value,X_Value,0R
+X_R782,Value,X_Value,10k
+X_C781,Value,X_Value,1n [DNP]
+X_U790,Value,X_Value,INA228AIDGSR
+X_C790,Value,X_Value,100n
+X_C792,Value,X_Value,1u
+X_R797,Value,X_Value,20R
+X_R790,Value,X_Value,0R
+X_R791,Value,X_Value,0R
+X_R792,Value,X_Value,10k
+X_C791,Value,X_Value,1n [DNP]
+X_U750,Value,X_Value,INA228AIDGSR
+X_C750,Value,X_Value,100n
+X_C752,Value,X_Value,1u
+X_R757,Value,X_Value,3.01R
+X_R750,Value,X_Value,0R
+X_R751,Value,X_Value,0R
+X_R752,Value,X_Value,10k
+X_C751,Value,X_Value,1n [DNP]
+X_U770,Value,X_Value,INA228AIDGSR
+X_C770,Value,X_Value,100n
+X_C772,Value,X_Value,1u
+X_R777,Value,X_Value,3.01R
+X_R770,Value,X_Value,0R
+X_R771,Value,X_Value,0R
+X_R772,Value,X_Value,10k
+X_C771,Value,X_Value,1n [DNP]
+X_U820,Value,X_Value,INA228AIDGSR
+X_C820,Value,X_Value,100n
+X_C822,Value,X_Value,1u
+X_R807,Value,X_Value,20R
+X_R820,Value,X_Value,0R
+X_R821,Value,X_Value,0R
+X_R822,Value,X_Value,10k
+X_C821,Value,X_Value,1n [DNP]
+X_U830,Value,X_Value,ISO1641DWR
+X_C830,Value,X_Value,100n
+X_C831,Value,X_Value,1u
+X_C832,Value,X_Value,100n
+X_C833,Value,X_Value,1u
+X_R830,Value,X_Value,2.2k
+X_R831,Value,X_Value,2.2k
+X_R832,Value,X_Value,2.2k
+X_R833,Value,X_Value,2.2k
+X_U800,Value,X_Value,RFM-0505S
+X_U810,Value,X_Value,TPS7A1633DGNR
+X_C800,Value,X_Value,10u
+X_C801,Value,X_Value,100n
+X_C810,Value,X_Value,22u
+X_C811,Value,X_Value,100n
+X_C812,Value,X_Value,22u
+X_C813,Value,X_Value,100n
+X_R800,Value,X_Value,220R
+X_NT800,Value,X_Value,NET_TIE
+X_R810,Value,X_Value,10k
+X_R847,Value,X_Value,20R
+X_U840,Value,X_Value,INA228AIDGSR
+X_R840,Value,X_Value,0R
+X_R841,Value,X_Value,0R
+X_R842,Value,X_Value,10k
+X_C840,Value,X_Value,100n
+X_C841,Value,X_Value,1n [DNP]
+X_C842,Value,X_Value,1u
+X_U900,Value,X_Value,MOSCATO_PLACEHOLDER
+X_TP1000,Value,X_Value,VIN_12V_RAW
+X_TP1001,Value,X_Value,VIN_12V_PROT
+X_TP1002,Value,X_Value,PWR_RTN
+X_TP1003,Value,X_Value,GND
+X_TP1004,Value,X_Value,AUX_5V
+X_TP1005,Value,X_Value,VBAT
+X_TP1006,Value,X_Value,CTRL_3V3
+X_TP1007,Value,X_Value,VDDIO1V2
+X_TP1008,Value,X_Value,SYS_1V8
+X_TP1009,Value,X_Value,VDDI_DIG_SRC
+X_TP1010,Value,X_Value,VDDI_DIG_DUT
+X_TP1011,Value,X_Value,VDDI_DIG_SNS_SRC
+X_TP1012,Value,X_Value,VDDI_DIG_SNS_DUT
+X_TP1013,Value,X_Value,VDDI_SRC
+X_TP1014,Value,X_Value,VDDI_DUT
+X_TP1015,Value,X_Value,VDDI_SNS_SRC
+X_TP1016,Value,X_Value,VDDI_SNS_DUT
+X_TP1017,Value,X_Value,VCI_SRC
+X_TP1018,Value,X_Value,VCI_DUT
+X_TP1019,Value,X_Value,VCI_SNS_SRC
+X_TP1020,Value,X_Value,VCI_SNS_DUT
+X_TP1021,Value,X_Value,AVDDH1_SRC
+X_TP1022,Value,X_Value,AVDDH1_DUT
+X_TP1023,Value,X_Value,AVDDH1_SNS_SRC
+X_TP1024,Value,X_Value,AVDDH1_SNS_DUT
+X_TP1025,Value,X_Value,AVDDH2_SRC
+X_TP1026,Value,X_Value,AVDDH2_S_O_DUT
+X_TP1027,Value,X_Value,AVDDH2_S_O_SNS_SRC
+X_TP1028,Value,X_Value,AVDDH2_S_O_SNS_DUT
+X_TP1029,Value,X_Value,VGH_SRC
+X_TP1030,Value,X_Value,VGH1_DUT
+X_TP1031,Value,X_Value,VGH1_SNS_SRC
+X_TP1032,Value,X_Value,VGH1_SNS_DUT
+X_TP1033,Value,X_Value,VGL_SRC
+X_TP1034,Value,X_Value,VGL1_DUT
+X_TP1035,Value,X_Value,VGL1_SNS_SRC
+X_TP1036,Value,X_Value,VGL1_SNS_DUT
+X_TP1037,Value,X_Value,GND_F
+X_TP1038,Value,X_Value,RAW_5V_F
+X_TP1039,Value,X_Value,F_3V3
+X_TP1040,Value,X_Value,PWR_FLT_N
+X_TP1041,Value,X_Value,PG_AUX_5V
+X_TP1042,Value,X_Value,PG_VBAT
+X_TP1043,Value,X_Value,PG_CTRL_3V3
+X_TP1044,Value,X_Value,PG_VDDI_DIG
+X_TP1045,Value,X_Value,PG_VDDI
+X_TP1046,Value,X_Value,PG_VCI
+X_TP1047,Value,X_Value,PG_VDDIO1V2
+X_TP1048,Value,X_Value,PG_SYS_1V8
+X_TP1049,Value,X_Value,PG_F_3V3
+X_TP1050,Value,X_Value,EN_VBAT
+X_TP1051,Value,X_Value,EN_VDDI_DIG
+X_TP1052,Value,X_Value,EN_VDDI
+X_TP1053,Value,X_Value,EN_VCI
+X_TP1054,Value,X_Value,EN_VDDIO1V2
+X_TP1055,Value,X_Value,EN_SYS_1V8
+X_TP1056,Value,X_Value,MOSCATO_EN_1V8
+X_TP1057,Value,X_Value,I2C1_SDA
+X_TP1058,Value,X_Value,I2C1_SCL
+X_TP1059,Value,X_Value,I2C2_SDA
+X_TP1060,Value,X_Value,I2C2_SCL
+X_TP1061,Value,X_Value,I2C2_SDA_F
+X_TP1062,Value,X_Value,I2C2_SCL_F
+X_TP1063,Value,X_Value,ALERT_VDDI_DIG_N
+X_TP1064,Value,X_Value,ALERT_VDDI_N
+X_TP1065,Value,X_Value,ALERT_VCI_N
+X_TP1066,Value,X_Value,ALERT_AVDDH1_N
+X_TP1067,Value,X_Value,ALERT_AVDDH2_S_O_N
+X_TP1068,Value,X_Value,ALERT_VGH1_N
+X_TP1069,Value,X_Value,ALERT_VGL1_N
+X_Y1100,Value,X_Value,8MHz / CL10pF
+X_R1102,Value,X_Value,0R
+X_C1107,Value,X_Value,12p
+X_C1108,Value,X_Value,12p
+X_U1100,Value,X_Value,STM32F072CBT6
+X_J1101,Value,X_Value,BOOT SERVICE
+X_J1100,Value,X_Value,ARM SWD 2x5 1.27
+X_R1100,Value,X_Value,10k
+X_C1109,Value,X_Value,100n
+X_SW1100,Value,X_Value,RESET
+X_R1101,Value,X_Value,10k
+X_R1104,Value,X_Value,33R
+X_R1105,Value,X_Value,33R
+X_C1100,Value,X_Value,100n
+X_C1101,Value,X_Value,100n
+X_C1102,Value,X_Value,100n
+X_C1103,Value,X_Value,100n
+X_C1104,Value,X_Value,4.7u
+X_R1103,Value,X_Value,0R
+X_C1105,Value,X_Value,1u
+X_C1106,Value,X_Value,100n
+X_J1200,Value,X_Value,USB-C USB2.0 DEVICE
+X_U1201,Value,X_Value,TPD2EUSB30DRTR
+X_R1200,Value,X_Value,5.1k
+X_R1201,Value,X_Value,5.1k
+X_R1206,Value,X_Value,0R
+X_C1205,Value,X_Value,1u
+X_U1202,Value,X_Value,TPD1E10B06DPYR
+X_U1203,Value,X_Value,TPD1E10B06DPYR
+X_U1204,Value,X_Value,TPD1E10B06DPYR
+X_U1200,Value,X_Value,ADuM4160BRWZ
+X_R1202,Value,X_Value,24R
+X_R1203,Value,X_Value,24R
+X_R1204,Value,X_Value,24R
+X_R1205,Value,X_Value,24R
+X_R1207,Value,X_Value,100k
+X_C1200,Value,X_Value,100n
+X_C1201,Value,X_Value,100n
+X_C1202,Value,X_Value,100n
+X_C1203,Value,X_Value,100n
+X_C1204,Value,X_Value,1u
+X_U1300,Value,X_Value,SN74AXC2T45DCTR
+X_C1300,Value,X_Value,100n
+X_C1301,Value,X_Value,100n
+X_R1300,Value,X_Value,10k
+X_R1301,Value,X_Value,10k
+X_R1302,Value,X_Value,47R
+X_R1303,Value,X_Value,47R
+X_R1304,Value,X_Value,10k
+X_R1305,Value,X_Value,10k
+X_J1400,Value,X_Value,DIGITAL / 2x6
+X_J1401,Value,X_Value,ANALOG POS / 2x3
+X_J1402,Value,X_Value,ANALOG NEG / 1x2
+X_J1403,Value,X_Value,EXPANSION / 2x6
+X_J1404,Value,X_Value,VGL2 / 1x2
+X_R1500,Value,X_Value,3.3k
+X_D1500,Value,X_Value,POWER GREEN
+X_R1501,Value,X_Value,1.5k
+X_D1501,Value,X_Value,STATUS GREEN
+X_R1502,Value,X_Value,1.5k
+X_D1502,Value,X_Value,FAULT RED
+X_H1500,Value,X_Value,M3 NPTH
+X_H1501,Value,X_Value,M3 NPTH
+X_H1502,Value,X_Value,M3 NPTH
+X_H1503,Value,X_Value,M3 NPTH
+X_LOGO1500,Value,X_Value,DDI CURRENT BOARD / REV C / 2026-10-11
+X_TP1500,Value,X_Value,MCU_NRST
+X_TP1501,Value,X_Value,MCU_BOOT0
+X_TP1502,Value,X_Value,MCU_VDDA
+X_TP1503,Value,X_Value,MCU_SPARE_PB9
+X_TP1504,Value,X_Value,USB_ATTACH_3V3
+X_TP1505,Value,X_Value,MOSCATO_EN_1V8
+X_TP1506,Value,X_Value,DDI_RESET_N_1V8
+X_TP1507,Value,X_Value,USB_VBUS
+X_TP1508,Value,X_Value,USB_GND

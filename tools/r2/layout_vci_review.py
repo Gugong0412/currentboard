@@ -66,7 +66,7 @@ def main():
         elif ref=='R547':labels=[(11000,2050),(11000,2200)];just='CENTERCENTER'
         elif ref=='C721':labels=[(11000,5900),(11000,6020)];just='CENTERCENTER'
         else:labels=[(x+160,y-65),(x+160,y+65)];just='CENTERLEFT'
-        for typ,k,p in [('keywordDisplay','designator',labels[0]),('propertyDisplay','Value',labels[1])]:
+        for typ,k,p in [('keywordDisplay','designator',labels[0]),('propertyDisplay',safe('Value'),labels[1])]:
             local=rotate((p[0]-x,y-p[1]),-angle);sym.append(read(f'({typ} {k} {disp(local,"TEXT",just)})'))
         for imp in children(sym,'portImplementation'):
             pd=next(p for p in children(iface,'port') if identifier(p[1])==imp[1]);num=one(pd,'designator')[1]
