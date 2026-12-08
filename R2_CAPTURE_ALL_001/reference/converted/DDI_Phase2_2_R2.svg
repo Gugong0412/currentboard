@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0044mm" height="419.989mm" viewBox="0 0 23386 16535">
+<rect width="23386" height="16535" fill="white"/>
+<text x="600.00" y="700.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">DDI CURRENT BOARD | PHASE 2-2 R1</text>
+<text x="600.00" y="1000.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">R2 expanded contract / ERC pending / 12 INA228 channels / global-label sheet interfaces</text>
+<text x="600.00" y="1250.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Open a sheet below. Read README_KO.txt and verification before editing or releasing.</text>
+<text x="950.00" y="2200.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">12 V input / reverse protection / eFuse</text>
+<text x="6350.00" y="2200.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">AUX 5 V buck - default ON</text>
+<text x="11750.00" y="2200.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VBAT 3.8 V buck - MCU enable / discharge</text>
+<text x="17150.00" y="2200.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL 3.3 V LDO - default ON</text>
+<text x="950.00" y="3500.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG 1.24 V / 20 ohm 1W / remote feedback</text>
+<text x="6350.00" y="3500.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI 3.0 V / 100 ohm / remote feedback</text>
+<text x="11750.00" y="3500.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI 1.8 V / 20 ohm 1W / remote feedback</text>
+<text x="17150.00" y="3500.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDIO 1.2 V - non-measurement rail</text>
+<text x="950.00" y="4800.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">SYS 1.8 V - non-measurement rail</text>
+<text x="6350.00" y="4800.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1 INA228 / address 0x43</text>
+<text x="11750.00" y="4800.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2 INA228 / address 0x44</text>
+<text x="17150.00" y="4800.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI INA228 / address 0x42</text>
+<text x="950.00" y="6100.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI INA228 / address 0x41</text>
+<text x="6350.00" y="6100.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG INA228 / address 0x40</text>
+<text x="11750.00" y="6100.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH INA228 / address 0x45</text>
+<text x="17150.00" y="6100.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL negative-rail current measurement</text>
+<text x="950.00" y="7400.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL I2C isolation - ISO1641</text>
+<text x="6350.00" y="7400.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL floating power - RFM / 3.3 V LDO</text>
+<text x="11750.00" y="7400.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO placeholder - NOT physical pinout</text>
+<text x="17150.00" y="7400.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Test points 1 / power and feedback sense</text>
+<text x="950.00" y="8700.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Test points 2 / enable, PG, I2C and alerts</text>
+<text x="6350.00" y="8700.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">8 MHz HSE / calibrated timebase</text>
+<text x="11750.00" y="8700.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">STM32F072CBT6 / full 48-pin physical mapping</text>
+<text x="17150.00" y="8700.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">SWD / reset / BOOT0</text>
+<text x="950.00" y="10000.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU decoupling / VDDA filter</text>
+<text x="6350.00" y="10000.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">USB-C host side / CC / ESD / shield</text>
+<text x="11750.00" y="10000.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">ADuM4160 / full-speed isolation</text>
+<text x="17150.00" y="10000.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">3.3 V to 1.8 V / MOSCATO EN and DDI reset</text>
+<text x="950.00" y="11300.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">DUT connectors / adjacent ground returns</text>
+<text x="6350.00" y="11300.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">LEDs / mechanical / silkscreen / debug pads</text>
+<text x="600.00" y="14370.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">RED FLAGS: MOSCATO physical pinout; custom footprints; input surge; low-current tare / temperature.</text>
+<text x="600.00" y="14567.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU / USB / level shifter / DUT headers included. PCB layout and physical release validation remain pending.</text>
+<polyline points="800.00,2000.00 800.00,2700.00 5400.00,2700.00 5400.00,2000.00 800.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="2090.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B1</text>
+<text x="870.00" y="2180.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B1.kicad_sch</text>
+<polyline points="6200.00,2000.00 6200.00,2700.00 10800.00,2700.00 10800.00,2000.00 6200.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="2090.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B2</text>
+<text x="6270.00" y="2180.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B2.kicad_sch</text>
+<polyline points="11600.00,2000.00 11600.00,2700.00 16200.00,2700.00 16200.00,2000.00 11600.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="11670.00" y="2090.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B3</text>
+<text x="11670.00" y="2180.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B3.kicad_sch</text>
+<polyline points="17000.00,2000.00 17000.00,2700.00 21600.00,2700.00 21600.00,2000.00 17000.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="17070.00" y="2090.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B4</text>
+<text x="17070.00" y="2180.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B4.kicad_sch</text>
+<polyline points="800.00,3300.00 800.00,4000.00 5400.00,4000.00 5400.00,3300.00 800.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="3390.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B5_DIG</text>
+<text x="870.00" y="3480.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B5_DIG.kicad_sch</text>
+<polyline points="6200.00,3300.00 6200.00,4000.00 10800.00,4000.00 10800.00,3300.00 6200.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="3390.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B5_VCI</text>
+<text x="6270.00" y="3480.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B5_VCI.kicad_sch</text>
+<polyline points="11600.00,3300.00 11600.00,4000.00 16200.00,4000.00 16200.00,3300.00 11600.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="11670.00" y="3390.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B5_VDDI</text>
+<text x="11670.00" y="3480.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B5_VDDI.kicad_sch</text>
+<polyline points="17000.00,3300.00 17000.00,4000.00 21600.00,4000.00 21600.00,3300.00 17000.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="17070.00" y="3390.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B6_IO</text>
+<text x="17070.00" y="3480.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B6_IO.kicad_sch</text>
+<polyline points="800.00,4600.00 800.00,5300.00 5400.00,5300.00 5400.00,4600.00 800.00,4600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="4690.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B6_SYS</text>
+<text x="870.00" y="4780.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B6_SYS.kicad_sch</text>
+<polyline points="6200.00,4600.00 6200.00,5300.00 10800.00,5300.00 10800.00,4600.00 6200.00,4600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="4690.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_AVDDH1</text>
+<text x="6270.00" y="4780.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_AVDDH1.kicad_sch</text>
+<polyline points="11600.00,4600.00 11600.00,5300.00 16200.00,5300.00 16200.00,4600.00 11600.00,4600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="11670.00" y="4690.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_AVDDH2</text>
+<text x="11670.00" y="4780.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_AVDDH2.kicad_sch</text>
+<polyline points="17000.00,4600.00 17000.00,5300.00 21600.00,5300.00 21600.00,4600.00 17000.00,4600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="17070.00" y="4690.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VCI</text>
+<text x="17070.00" y="4780.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VCI.kicad_sch</text>
+<polyline points="800.00,5900.00 800.00,6600.00 5400.00,6600.00 5400.00,5900.00 800.00,5900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="5990.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VDDI</text>
+<text x="870.00" y="6080.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VDDI.kicad_sch</text>
+<polyline points="6200.00,5900.00 6200.00,6600.00 10800.00,6600.00 10800.00,5900.00 6200.00,5900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="5990.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VDDI_DIG</text>
+<text x="6270.00" y="6080.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VDDI_DIG.kicad_sch</text>
+<polyline points="11600.00,5900.00 11600.00,6600.00 16200.00,6600.00 16200.00,5900.00 11600.00,5900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="11670.00" y="5990.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VGH</text>
+<text x="11670.00" y="6080.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VGH.kicad_sch</text>
+<polyline points="17000.00,5900.00 17000.00,6600.00 21600.00,6600.00 21600.00,5900.00 17000.00,5900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="17070.00" y="5990.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B8_INA</text>
+<text x="17070.00" y="6080.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B8_INA.kicad_sch</text>
+<polyline points="800.00,7200.00 800.00,7900.00 5400.00,7900.00 5400.00,7200.00 800.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="7290.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B8_ISO</text>
+<text x="870.00" y="7380.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B8_ISO.kicad_sch</text>
+<polyline points="6200.00,7200.00 6200.00,7900.00 10800.00,7900.00 10800.00,7200.00 6200.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="7290.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B8_PWR</text>
+<text x="6270.00" y="7380.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B8_PWR.kicad_sch</text>
+<polyline points="11600.00,7200.00 11600.00,7900.00 16200.00,7900.00 16200.00,7200.00 11600.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="11670.00" y="7290.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B9</text>
+<text x="11670.00" y="7380.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B9.kicad_sch</text>
+<polyline points="17000.00,7200.00 17000.00,7900.00 21600.00,7900.00 21600.00,7200.00 17000.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="17070.00" y="7290.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B10_A</text>
+<text x="17070.00" y="7380.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B10_A.kicad_sch</text>
+<polyline points="800.00,8500.00 800.00,9200.00 5400.00,9200.00 5400.00,8500.00 800.00,8500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="8590.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B10_B</text>
+<text x="870.00" y="8680.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B10_B.kicad_sch</text>
+<polyline points="6200.00,8500.00 6200.00,9200.00 10800.00,9200.00 10800.00,8500.00 6200.00,8500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="8590.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B11_CLOCK</text>
+<text x="6270.00" y="8680.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B11_CLOCK.kicad_sch</text>
+<polyline points="11600.00,8500.00 11600.00,9200.00 16200.00,9200.00 16200.00,8500.00 11600.00,8500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="11670.00" y="8590.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B11_CORE</text>
+<text x="11670.00" y="8680.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B11_CORE.kicad_sch</text>
+<polyline points="17000.00,8500.00 17000.00,9200.00 21600.00,9200.00 21600.00,8500.00 17000.00,8500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="17070.00" y="8590.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B11_DEBUG</text>
+<text x="17070.00" y="8680.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B11_DEBUG.kicad_sch</text>
+<polyline points="800.00,9800.00 800.00,10500.00 5400.00,10500.00 5400.00,9800.00 800.00,9800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="9890.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B11_POWER</text>
+<text x="870.00" y="9980.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B11_POWER.kicad_sch</text>
+<polyline points="6200.00,9800.00 6200.00,10500.00 10800.00,10500.00 10800.00,9800.00 6200.00,9800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="9890.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B12_CONNECTOR</text>
+<text x="6270.00" y="9980.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B12_CONNECTOR.kicad_sch</text>
+<polyline points="11600.00,9800.00 11600.00,10500.00 16200.00,10500.00 16200.00,9800.00 11600.00,9800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="11670.00" y="9890.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B12_ISOLATOR</text>
+<text x="11670.00" y="9980.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B12_ISOLATOR.kicad_sch</text>
+<polyline points="17000.00,9800.00 17000.00,10500.00 21600.00,10500.00 21600.00,9800.00 17000.00,9800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="17070.00" y="9890.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B13</text>
+<text x="17070.00" y="9980.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B13.kicad_sch</text>
+<polyline points="800.00,11100.00 800.00,11800.00 5400.00,11800.00 5400.00,11100.00 800.00,11100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="11190.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B14</text>
+<text x="870.00" y="11280.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B14.kicad_sch</text>
+<polyline points="6200.00,11100.00 6200.00,11800.00 10800.00,11800.00 10800.00,11100.00 6200.00,11100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="11190.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B15</text>
+<text x="6270.00" y="11280.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B15.kicad_sch</text>
+<polyline points="800.00,12402.00 800.00,13102.00 5400.00,13102.00 5400.00,12402.00 800.00,12402.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="12492.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_AVDDH2_GM</text>
+<text x="870.00" y="12582.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_AVDDH2_GM.kicad_sch</text>
+<polyline points="6200.00,12402.00 6200.00,13102.00 10800.00,13102.00 10800.00,12402.00 6200.00,12402.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="6270.00" y="12492.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VGH2</text>
+<text x="6270.00" y="12582.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VGH2.kicad_sch</text>
+<polyline points="11600.00,12402.00 11600.00,13102.00 16200.00,13102.00 16200.00,12402.00 11600.00,12402.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="11670.00" y="12492.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VDDI_LPDP</text>
+<text x="11670.00" y="12582.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VDDI_LPDP.kicad_sch</text>
+<polyline points="17000.00,12402.00 17000.00,13102.00 21600.00,13102.00 21600.00,12402.00 17000.00,12402.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="17070.00" y="12492.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VDDI_OSC</text>
+<text x="17070.00" y="12582.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B7_VDDI_OSC.kicad_sch</text>
+<polyline points="800.00,13386.00 800.00,14086.00 5400.00,14086.00 5400.00,13386.00 800.00,13386.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="870.00" y="13476.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">B8_VGL2</text>
+<text x="870.00" y="13566.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B8_VGL2.kicad_sch</text>
+<text x="600.00" y="16235.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">PAGE INDEX ONLY - import each leaf EDIF separately (Lite).</text>
+</svg>

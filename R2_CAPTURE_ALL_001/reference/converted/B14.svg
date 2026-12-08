@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="419.989mm" height="297.0022mm" viewBox="0 0 16535 11693">
+<rect width="16535" height="11693" fill="white"/>
+<polyline points="2200.00,3000.00 2200.00,4400.00 3800.00,4400.00 3800.00,3000.00 2200.00,3000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,3200.00 2200.00,3200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,3200.00 3800.00,3200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,3400.00 2200.00,3400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,3400.00 3800.00,3400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,3600.00 2200.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,3600.00 3800.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,3800.00 2200.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,3800.00 3800.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,4000.00 2200.00,4000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,4000.00 3800.00,4000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,4200.00 2200.00,4200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,4200.00 3800.00,4200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="2100.00" y="3170.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">1</text>
+<text x="2235.00" y="3200.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_DUT</text>
+<text x="3900.00" y="3170.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">2</text>
+<text x="3765.00" y="3200.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="3370.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">3</text>
+<text x="2235.00" y="3400.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DUT</text>
+<text x="3900.00" y="3370.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">4</text>
+<text x="3765.00" y="3400.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="3570.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">5</text>
+<text x="2235.00" y="3600.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_DUT</text>
+<text x="3900.00" y="3570.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">6</text>
+<text x="3765.00" y="3600.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="3770.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">7</text>
+<text x="2235.00" y="3800.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDIO1V2</text>
+<text x="3900.00" y="3770.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">8</text>
+<text x="3765.00" y="3800.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="3970.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">9</text>
+<text x="2235.00" y="4000.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">SYS_1V8</text>
+<text x="3900.00" y="3970.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">10</text>
+<text x="3765.00" y="4000.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="4170.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">11</text>
+<text x="2235.00" y="4200.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">DDI_RESET_N_1V8</text>
+<text x="3900.00" y="4170.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">12</text>
+<text x="3765.00" y="4200.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="3000.00" y="2800.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">J1400</text>
+<text x="3000.00" y="2900.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">DIGITAL / 2x6</text>
+<polyline points="7300.00,3300.00 7300.00,4100.00 8900.00,4100.00 8900.00,3300.00 7300.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="7100.00,3500.00 7300.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="9100.00,3500.00 8900.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="7100.00,3700.00 7300.00,3700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="9100.00,3700.00 8900.00,3700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="7100.00,3900.00 7300.00,3900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="9100.00,3900.00 8900.00,3900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="7200.00" y="3470.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">1</text>
+<text x="7335.00" y="3500.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_DUT</text>
+<text x="9000.00" y="3470.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">2</text>
+<text x="8865.00" y="3500.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="7200.00" y="3670.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">3</text>
+<text x="7335.00" y="3700.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_S_O_DUT</text>
+<text x="9000.00" y="3670.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">4</text>
+<text x="8865.00" y="3700.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="7200.00" y="3870.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">5</text>
+<text x="7335.00" y="3900.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_DUT</text>
+<text x="9000.00" y="3870.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">6</text>
+<text x="8865.00" y="3900.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="8100.00" y="3100.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">J1401</text>
+<text x="8100.00" y="3200.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">ANALOG POS / 2x3</text>
+<polyline points="12400.00,3500.00 12400.00,3900.00 14000.00,3900.00 14000.00,3500.00 12400.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="12200.00,3700.00 12400.00,3700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="14200.00,3700.00 14000.00,3700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="13200.00" y="3300.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">J1402</text>
+<text x="13200.00" y="3400.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">ANALOG NEG / 1x2</text>
+<polyline points="2200.00,6200.00 2200.00,7600.00 3800.00,7600.00 3800.00,6200.00 2200.00,6200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,6400.00 2200.00,6400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,6400.00 3800.00,6400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,6600.00 2200.00,6600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,6600.00 3800.00,6600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,6800.00 2200.00,6800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,6800.00 3800.00,6800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,7000.00 2200.00,7000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,7000.00 3800.00,7000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,7200.00 2200.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,7200.00 3800.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2000.00,7400.00 2200.00,7400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4000.00,7400.00 3800.00,7400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="2100.00" y="6370.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">1</text>
+<text x="2235.00" y="6400.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_LPDP_DUT</text>
+<text x="3900.00" y="6370.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">2</text>
+<text x="3765.00" y="6400.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="6570.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">3</text>
+<text x="2235.00" y="6600.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_OSC_DUT</text>
+<text x="3900.00" y="6570.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">4</text>
+<text x="3765.00" y="6600.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="6770.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">5</text>
+<text x="2235.00" y="6800.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_GM_DUT</text>
+<text x="3900.00" y="6770.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">6</text>
+<text x="3765.00" y="6800.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="6970.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">7</text>
+<text x="2235.00" y="7000.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH2_DUT</text>
+<text x="3900.00" y="6970.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">8</text>
+<text x="3765.00" y="7000.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="7170.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">9</text>
+<text x="2235.00" y="7200.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="3900.00" y="7170.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">10</text>
+<text x="3765.00" y="7200.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="2100.00" y="7370.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">11</text>
+<text x="2235.00" y="7400.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="3900.00" y="7370.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">12</text>
+<text x="3765.00" y="7400.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="3000.00" y="6000.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">J1403</text>
+<text x="3000.00" y="6100.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">EXPANSION / 2x6</text>
+<polyline points="12400.00,6700.00 12400.00,7100.00 14000.00,7100.00 14000.00,6700.00 12400.00,6700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="12200.00,6900.00 12400.00,6900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="14200.00,6900.00 14000.00,6900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="13200.00" y="6500.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">J1404</text>
+<text x="13200.00" y="6600.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">VGL2 / 1x2</text>
+<text x="6800.00" y="3465.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">AVDDH1_DUT</text>
+<polyline points="7100.00,3500.00 6800.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="6765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">AVDDH2_GM_DUT</text>
+<polyline points="2000.00,6800.00 1700.00,6800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="6800.00" y="3665.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">AVDDH2_S_O_DUT</text>
+<polyline points="7100.00,3700.00 6800.00,3700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="4165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">DDI_RESET_N_1V8</text>
+<polyline points="2000.00,4200.00 1700.00,4200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="4300.00" y="3165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="3365.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="3565.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="3765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="3965.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="4165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="9400.00" y="3465.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="9400.00" y="3665.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="9400.00" y="3865.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="14500.00" y="3665.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="6365.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="6565.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="6765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="6965.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="1700.00" y="7165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="7165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="1700.00" y="7365.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="4300.00" y="7365.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<text x="14500.00" y="6865.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">GND</text>
+<polyline points="4000.00,3200.00 4300.00,3200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,3400.00 4300.00,3400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,3600.00 4300.00,3600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,3800.00 4300.00,3800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,4000.00 4300.00,4000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,4200.00 4300.00,4200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="9100.00,3500.00 9400.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="9100.00,3700.00 9400.00,3700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="9100.00,3900.00 9400.00,3900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="14200.00,3700.00 14500.00,3700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,6400.00 4300.00,6400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,6600.00 4300.00,6600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,6800.00 4300.00,6800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,7000.00 4300.00,7000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="2000.00,7200.00 1700.00,7200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,7200.00 4300.00,7200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="2000.00,7400.00 1700.00,7400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4000.00,7400.00 4300.00,7400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="14200.00,6900.00 14500.00,6900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="3965.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">SYS_1V8</text>
+<polyline points="2000.00,4000.00 1700.00,4000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="3565.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VCI_DUT</text>
+<polyline points="2000.00,3600.00 1700.00,3600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="3765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VDDIO1V2</text>
+<polyline points="2000.00,3800.00 1700.00,3800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="3165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VDDI_DIG_DUT</text>
+<polyline points="2000.00,3200.00 1700.00,3200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="3365.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VDDI_DUT</text>
+<polyline points="2000.00,3400.00 1700.00,3400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="6365.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VDDI_LPDP_DUT</text>
+<polyline points="2000.00,6400.00 1700.00,6400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="6565.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VDDI_OSC_DUT</text>
+<polyline points="2000.00,6600.00 1700.00,6600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="6800.00" y="3865.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VGH1_DUT</text>
+<polyline points="7100.00,3900.00 6800.00,3900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="1700.00" y="6965.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VGH2_DUT</text>
+<polyline points="2000.00,7000.00 1700.00,7000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="11900.00" y="3665.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VGL1_DUT</text>
+<polyline points="12200.00,3700.00 11900.00,3700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="11900.00" y="6865.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">VGL2_DUT</text>
+<polyline points="12200.00,6900.00 11900.00,6900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="600.00" y="700.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B14 / DUT connectors / adjacent ground returns</text>
+<text x="600.00" y="1000.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Each power/control signal has adjacent system GND return.</text>
+<text x="600.00" y="1150.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Keep VGL connector separate from positive analog connector (initial 10mm).</text>
+<text x="600.00" y="1300.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">GND_F is NOT system ground and is NOT routed to these headers.</text>
+<text x="600.00" y="1450.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Unkeyed 2.54mm connectors: verify harness polarity before power-on.</text>
+<text x="600.00" y="10850.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Functional pin symbols follow the Phase2-2 contract; inspect physical footprints before PCB release.</text>
+</svg>

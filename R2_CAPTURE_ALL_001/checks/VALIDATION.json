@@ -1,0 +1,694 @@
+{
+  "source": "R2_REPAIRED_008",
+  "pages": 36,
+  "electrical_pages": 35,
+  "overview_pages": 1,
+  "parts": 379,
+  "pins": 1035,
+  "nc_pins": 19,
+  "resistors": 127,
+  "source_files_unchanged": 66,
+  "display_definitions": 758,
+  "status": "PASS_LOCAL_ONLY_CAPTURE_IMPORT_NOT_TESTED",
+  "checks": [
+    "all original native components and pins covered exactly once",
+    "native graph vs source geometry and re-parsed EDIF graph",
+    "pin names, numbers, electrical type metadata, locations and rotations",
+    "values, DNP and population unchanged",
+    "two resolvable display definitions per real part",
+    "source file hashes unchanged",
+    "per-sheet Lite size limits"
+  ],
+  "limitations": [
+    "36 independent EDIF documents, not an integrated Capture hierarchy",
+    "root page is a graphical index, not an electrical hierarchy",
+    "Capture display/import/ERC not tested locally",
+    "PWR_FLAG markers are graphics, not Capture ERC sources",
+    "19 NC pins remain unjoined with graphical NC marks; Capture DRC exemption not guaranteed",
+    "CIS and PCB footprint binding not migrated",
+    "MOSCATO placeholder only; no confidential implementation"
+  ],
+  "sheets": [
+    {
+      "Parts": 13,
+      "Nets": 10,
+      "Pins": 42,
+      "NC": 5,
+      "DisplayDefinitions": 26,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B1",
+      "SourceSHA256": "710a05ab7a84f351ca06f1c27ebfca45602c90a3d0c229bc234904b0857b2a45",
+      "EDIF_SHA256": "3fdd4e7805f1797603c357380bd5e91f9379e32713353da6a156ba4387f007d7",
+      "Resistors": [
+        "R100",
+        "R101",
+        "R102",
+        "R103",
+        "R104"
+      ],
+      "Flags": 3,
+      "Wires": 44
+    },
+    {
+      "Parts": 35,
+      "Nets": 35,
+      "Pins": 35,
+      "NC": 0,
+      "DisplayDefinitions": 70,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B10_A",
+      "SourceSHA256": "043d522b9aff427eab7c0c9534d077cf8063c3d1a23ca7826405bef6073f0f9e",
+      "EDIF_SHA256": "92aa43de0f4772f0362a92b7da2abce22dc03e0c85922129af4da4b89d5e7483",
+      "Resistors": [],
+      "Flags": 0,
+      "Wires": 35
+    },
+    {
+      "Parts": 35,
+      "Nets": 35,
+      "Pins": 35,
+      "NC": 0,
+      "DisplayDefinitions": 70,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B10_B",
+      "SourceSHA256": "aeca06606e1c1c3ca744710d68d3a3529db133d65cff4784cb5da936c29a6ab3",
+      "EDIF_SHA256": "aea074f682611b7dd56a38fe31eacc8bb9f5d353ac73c4d95be5848f7a12f22b",
+      "Resistors": [],
+      "Flags": 0,
+      "Wires": 35
+    },
+    {
+      "Parts": 4,
+      "Nets": 4,
+      "Pins": 10,
+      "NC": 0,
+      "DisplayDefinitions": 8,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B11_CLOCK",
+      "SourceSHA256": "f985b5cfa7c08e82c3a52513831dc081b72b2dec10cf346c669ccfead2b8090f",
+      "EDIF_SHA256": "05069328129edab2071749ee983d685ce3bb650400633f552b04a48e546b8ba5",
+      "Resistors": [
+        "R1102"
+      ],
+      "Flags": 0,
+      "Wires": 10
+    },
+    {
+      "Parts": 1,
+      "Nets": 42,
+      "Pins": 48,
+      "NC": 0,
+      "DisplayDefinitions": 2,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B11_CORE",
+      "SourceSHA256": "4bbe4b111bddd9c3fdddcc0bdc026c7d5a879cd580d5dafaf0d9e175fda48e6e",
+      "EDIF_SHA256": "8709138d67d74fb57b9abe61147f607ec1304e6bb8548c0dc2e8b4232aed3208",
+      "Resistors": [],
+      "Flags": 0,
+      "Wires": 48
+    },
+    {
+      "Parts": 8,
+      "Nets": 8,
+      "Pins": 24,
+      "NC": 3,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B11_DEBUG",
+      "SourceSHA256": "f6f538c7742e0e92d51eb1745b65f171967c7364e9cd151ce6acfc6959773036",
+      "EDIF_SHA256": "c42a9d347ecb3f823f99bc2bced72836d0639ad6f206aca52d4a58a95edaed4a",
+      "Resistors": [
+        "R1100",
+        "R1101",
+        "R1104",
+        "R1105"
+      ],
+      "Flags": 0,
+      "Wires": 21
+    },
+    {
+      "Parts": 8,
+      "Nets": 3,
+      "Pins": 16,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B11_POWER",
+      "SourceSHA256": "5e51f7f23d0adfd0010c6345a8da34316bf62d8b125a2fcb4027b691457eb0d2",
+      "EDIF_SHA256": "1710196b8996ccc13156c2efabbe47eb587b2226ca91bd28b2930313bf42ee9c",
+      "Resistors": [
+        "R1103"
+      ],
+      "Flags": 1,
+      "Wires": 17
+    },
+    {
+      "Parts": 9,
+      "Nets": 7,
+      "Pins": 34,
+      "NC": 2,
+      "DisplayDefinitions": 18,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B12_CONNECTOR",
+      "SourceSHA256": "7ca9b543ba683a8a7bbab0a8380cc683e047bd4162a306f60a7f438dedbd3bdb",
+      "EDIF_SHA256": "d07ddd84c3c618540b5e653550bd603798d8b84848b25c5a52a2c300e9296e15",
+      "Resistors": [
+        "R1200",
+        "R1201",
+        "R1206"
+      ],
+      "Flags": 2,
+      "Wires": 34
+    },
+    {
+      "Parts": 11,
+      "Nets": 14,
+      "Pins": 36,
+      "NC": 0,
+      "DisplayDefinitions": 22,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B12_ISOLATOR",
+      "SourceSHA256": "197b40dc6311cd92052eea495710875a7d0b3d7f19ac4936a23306e269bcafce",
+      "EDIF_SHA256": "3f81468df0e7c50afaf795c7cd8de078659e7bd3c55d6ce906ce5eadf206a486",
+      "Resistors": [
+        "R1202",
+        "R1203",
+        "R1204",
+        "R1205",
+        "R1207"
+      ],
+      "Flags": 0,
+      "Wires": 36
+    },
+    {
+      "Parts": 9,
+      "Nets": 9,
+      "Pins": 24,
+      "NC": 0,
+      "DisplayDefinitions": 18,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B13",
+      "SourceSHA256": "85a49ea5507cd0e990e26ecba5619597966dfe95f0bee59a1a8041e5e4fa9966",
+      "EDIF_SHA256": "032ad1f524bc102096ea2a5e3683cdc725eb9e2049ad565246d4999015cbb20b",
+      "Resistors": [
+        "R1300",
+        "R1301",
+        "R1302",
+        "R1303",
+        "R1304",
+        "R1305"
+      ],
+      "Flags": 0,
+      "Wires": 24
+    },
+    {
+      "Parts": 5,
+      "Nets": 16,
+      "Pins": 34,
+      "NC": 0,
+      "DisplayDefinitions": 10,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B14",
+      "SourceSHA256": "3115ceea119f06a89c8d88f90c56fedc13eaf34fad4901368f7c79f526113528",
+      "EDIF_SHA256": "5241277df973fe881659cab81f35d4ca86c90334eb1e92195ba5cb87bc81258f",
+      "Resistors": [],
+      "Flags": 0,
+      "Wires": 34
+    },
+    {
+      "Parts": 20,
+      "Nets": 16,
+      "Pins": 21,
+      "NC": 0,
+      "DisplayDefinitions": 40,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B15",
+      "SourceSHA256": "0e12511e5e2837fe12a437713ee5ae8094931646715b002dd909e818473f1ffe",
+      "EDIF_SHA256": "a6d8d5201f95d8f622d48d43f24eaa63a1c61fe5d0e57dd632413b8a1de5bf50",
+      "Resistors": [
+        "R1500",
+        "R1501",
+        "R1502"
+      ],
+      "Flags": 0,
+      "Wires": 21
+    },
+    {
+      "Parts": 12,
+      "Nets": 9,
+      "Pins": 39,
+      "NC": 0,
+      "DisplayDefinitions": 24,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B2",
+      "SourceSHA256": "b340ca4d0ba62d0594d9e83471d40b794b263644c3400f8b947c43c97fdcfabd",
+      "EDIF_SHA256": "10086f075331ec1932da65418ee03f7af7a9878676c91824cd76f31924964fcf",
+      "Resistors": [
+        "R200",
+        "R201",
+        "R202",
+        "R203"
+      ],
+      "Flags": 1,
+      "Wires": 48
+    },
+    {
+      "Parts": 14,
+      "Nets": 10,
+      "Pins": 43,
+      "NC": 0,
+      "DisplayDefinitions": 28,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B3",
+      "SourceSHA256": "21a13742bdb57e4a4db2e5f11099490dcab15b4e0b4cef1d9030cf920f17e16e",
+      "EDIF_SHA256": "075e58fb0793232d52ad0ac1ad03d48fa9708086c124811ad7091dba65de456f",
+      "Resistors": [
+        "R300",
+        "R301",
+        "R302",
+        "R303",
+        "R304",
+        "R305"
+      ],
+      "Flags": 1,
+      "Wires": 52
+    },
+    {
+      "Parts": 12,
+      "Nets": 7,
+      "Pins": 33,
+      "NC": 0,
+      "DisplayDefinitions": 24,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B4",
+      "SourceSHA256": "a47044ab0055a03b50a70e64f33fae88e36f2983ec3d13b403377a789f623846",
+      "EDIF_SHA256": "7fe607ea44453bbe1f1e06a49a559962653ec9c5953f5be91be8daa6ef9d2710",
+      "Resistors": [
+        "R400",
+        "R401",
+        "R402",
+        "R404"
+      ],
+      "Flags": 0,
+      "Wires": 39
+    },
+    {
+      "Parts": 14,
+      "Nets": 11,
+      "Pins": 39,
+      "NC": 0,
+      "DisplayDefinitions": 28,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B5_DIG",
+      "SourceSHA256": "e2e03f7e72312dda3ff76c90c98d2f212e81b2ee0d44dbd585ab2845660cdc85",
+      "EDIF_SHA256": "61ac47911d1fcf4192f84852d688fe6d8f14e15bcc785895374ae7a89275528b",
+      "Resistors": [
+        "R507",
+        "R500",
+        "R502",
+        "R503",
+        "R504",
+        "R505",
+        "R506"
+      ],
+      "Flags": 0,
+      "Wires": 48
+    },
+    {
+      "Parts": 15,
+      "Nets": 12,
+      "Pins": 41,
+      "NC": 0,
+      "DisplayDefinitions": 30,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B5_VCI",
+      "SourceSHA256": "899a54ccb64f1711e9ebd8f9bd1ee0e9ec70a56b0112ac6937e8a7aab191fe5e",
+      "EDIF_SHA256": "a344b39452ec2030ebdd7cb18512f1b0c7a615f64a03c19d73e55c6c353d634f",
+      "Resistors": [
+        "R547",
+        "R540",
+        "R541",
+        "R542",
+        "R543",
+        "R544",
+        "R545",
+        "R546"
+      ],
+      "Flags": 0,
+      "Wires": 50
+    },
+    {
+      "Parts": 15,
+      "Nets": 12,
+      "Pins": 41,
+      "NC": 0,
+      "DisplayDefinitions": 30,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B5_VDDI",
+      "SourceSHA256": "4de36d10c06863403a47ead8d881b2951d13014cc4928aac7b22f6d741604016",
+      "EDIF_SHA256": "d0470df867a574a4f09a16a42af9bc49053d256f2cd27ce9de204969adce66f6",
+      "Resistors": [
+        "R527",
+        "R520",
+        "R521",
+        "R522",
+        "R523",
+        "R524",
+        "R525",
+        "R526"
+      ],
+      "Flags": 0,
+      "Wires": 50
+    },
+    {
+      "Parts": 11,
+      "Nets": 7,
+      "Pins": 31,
+      "NC": 0,
+      "DisplayDefinitions": 22,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B6_IO",
+      "SourceSHA256": "dcab2d709106c55a74dfeae4a6740f7ef4f117334a04e0187f6eee81ca642715",
+      "EDIF_SHA256": "2efdc0c6679abecaf981a87ff3d81a6e0f5832e58d1c7923beabf99816b9db4d",
+      "Resistors": [
+        "R600",
+        "R602",
+        "R603",
+        "R604"
+      ],
+      "Flags": 0,
+      "Wires": 35
+    },
+    {
+      "Parts": 12,
+      "Nets": 8,
+      "Pins": 33,
+      "NC": 0,
+      "DisplayDefinitions": 24,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B6_SYS",
+      "SourceSHA256": "a8faced45c3a9e7ae9293349c26e1c1a8f3a79c62fefa22708b7ae935b73e994",
+      "EDIF_SHA256": "57d4e1a26b991a10dd74bdaf277b40de87ef1fe639d19487ce4266378a524f44",
+      "Resistors": [
+        "R620",
+        "R621",
+        "R622",
+        "R623",
+        "R624"
+      ],
+      "Flags": 0,
+      "Wires": 37
+    },
+    {
+      "Parts": 8,
+      "Nets": 11,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_AVDDH1",
+      "SourceSHA256": "8bc1453ba573cf221d979c41e939366062e86ea1275d284a9ead34ead22c8b27",
+      "EDIF_SHA256": "b2e32d6d1ddb31b321407231348604318be478a6b4da25f68920d56de5662289",
+      "Resistors": [
+        "R737",
+        "R730",
+        "R731",
+        "R732"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 8,
+      "Nets": 11,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_AVDDH2",
+      "SourceSHA256": "454545def65acfb9215d9722f13850aa4fc5b784b5084dd3cb4d37d68eb04205",
+      "EDIF_SHA256": "29020ff8230658ac7f1e98e59e523b870a04f289b6e17ae02732a7a51233559e",
+      "Resistors": [
+        "R747",
+        "R740",
+        "R741",
+        "R742"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 8,
+      "Nets": 11,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_AVDDH2_GM",
+      "SourceSHA256": "78047bc5e3ff469798851e6ab35501e9b1778878f80e7322ff0f3407cccf2c0b",
+      "EDIF_SHA256": "12159a5219730d870dfe4777d6aed7910d01f53446e91db135cb922cb82bccd7",
+      "Resistors": [
+        "R767",
+        "R760",
+        "R761",
+        "R762"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 7,
+      "Nets": 10,
+      "Pins": 22,
+      "NC": 0,
+      "DisplayDefinitions": 14,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_VCI",
+      "SourceSHA256": "b252ef494e8a89219d9a4040f0e605cc9ffda752033bbdd824918fb3e901703f",
+      "EDIF_SHA256": "a40625ebdc577bcc85ac00cb29832f1ff553119dffa1276d75605472e2d3d0b0",
+      "Resistors": [
+        "R720",
+        "R721",
+        "R722"
+      ],
+      "Flags": 0,
+      "Wires": 24
+    },
+    {
+      "Parts": 7,
+      "Nets": 10,
+      "Pins": 22,
+      "NC": 0,
+      "DisplayDefinitions": 14,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_VDDI",
+      "SourceSHA256": "4a84f3a53857b20b133d1c5de25ff5eaa79bd52329716daf3a1ef1876b159171",
+      "EDIF_SHA256": "bbf76d55405ef9ff8edf5cc1ec2d327d0196e7c68536cdb1f922d91703887996",
+      "Resistors": [
+        "R710",
+        "R711",
+        "R712"
+      ],
+      "Flags": 0,
+      "Wires": 24
+    },
+    {
+      "Parts": 9,
+      "Nets": 10,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 18,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_VDDI_DIG",
+      "SourceSHA256": "1e29c47459882cab323c49381d62837ddc035d9345b4e41aed49531612d9de77",
+      "EDIF_SHA256": "ba1f171e5b40dd3403a01e208ac9d9f21c6d762e8f25255c0501c3b20ea93a0f",
+      "Resistors": [
+        "R700",
+        "R701",
+        "R702",
+        "R708",
+        "R709"
+      ],
+      "Flags": 0,
+      "Wires": 28
+    },
+    {
+      "Parts": 8,
+      "Nets": 11,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_VDDI_LPDP",
+      "SourceSHA256": "072d8cbcde147de93aeb75260f9054685c86eaa48047dc23478d5d782e548fdf",
+      "EDIF_SHA256": "00d4a12437ab127543860bb88e1a869ed1f380441e4b06455c1a56ebd6ed26bf",
+      "Resistors": [
+        "R787",
+        "R780",
+        "R781",
+        "R782"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 8,
+      "Nets": 11,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_VDDI_OSC",
+      "SourceSHA256": "9eec946aeffa0ef5e692027fc2cd896f5c087932f1026293917254c8161b77d8",
+      "EDIF_SHA256": "04c257012825df2223d1c4687d2eed2d20a6d6877981e10d2bd4f44567720f72",
+      "Resistors": [
+        "R797",
+        "R790",
+        "R791",
+        "R792"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 8,
+      "Nets": 11,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_VGH",
+      "SourceSHA256": "9c6c5791f7dc9d4176dbb9acd27ebbdac9395a1a3f62dd7ced963489176e4adc",
+      "EDIF_SHA256": "4558b7f39755592e74ca370cc3f85e16cbd7c83e26a7c1017a70cbd4d8d0dc6b",
+      "Resistors": [
+        "R757",
+        "R750",
+        "R751",
+        "R752"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 8,
+      "Nets": 11,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B7_VGH2",
+      "SourceSHA256": "08a4d960e125a13deb825e4964abb9b98fa9f2fcde3e2dbee07bb0672673e3d6",
+      "EDIF_SHA256": "86a775fb1b05c55409ee2e37288d6eeb6f3cf3cdb9f192eab63d3800fa670941",
+      "Resistors": [
+        "R777",
+        "R770",
+        "R771",
+        "R772"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 8,
+      "Nets": 12,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B8_INA",
+      "SourceSHA256": "5cc6080ddb6da3f4269d790b1881c932f5363ac972f7018770009ba5e7edb088",
+      "EDIF_SHA256": "ba96e9cfbf4f00cf9bfe4914868981b1ef5eda140f6148ec133a04cd60b2e16b",
+      "Resistors": [
+        "R807",
+        "R820",
+        "R821",
+        "R822"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 9,
+      "Nets": 8,
+      "Pins": 32,
+      "NC": 6,
+      "DisplayDefinitions": 18,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B8_ISO",
+      "SourceSHA256": "ee406f90d732339f9240b19f5b1b04933bf9d94c10ad7710acf2ea2c930b53cb",
+      "EDIF_SHA256": "60578abeeb70456de915849f647602c093ebb3e791c2c30c1915cbaa4eb4d39b",
+      "Resistors": [
+        "R830",
+        "R831",
+        "R832",
+        "R833"
+      ],
+      "Flags": 0,
+      "Wires": 30
+    },
+    {
+      "Parts": 11,
+      "Nets": 7,
+      "Pins": 31,
+      "NC": 3,
+      "DisplayDefinitions": 22,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B8_PWR",
+      "SourceSHA256": "205b703c1355e3e0785419f6b9ffa7d659a695ded1468941bce9d328c3d9ba7a",
+      "EDIF_SHA256": "5884c25ff78647576460b7d311158ea9adb1c209a0f47efd448822f18b7fb26f",
+      "Resistors": [
+        "R800",
+        "R810"
+      ],
+      "Flags": 1,
+      "Wires": 35
+    },
+    {
+      "Parts": 8,
+      "Nets": 12,
+      "Pins": 26,
+      "NC": 0,
+      "DisplayDefinitions": 16,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B8_VGL2",
+      "SourceSHA256": "9cce31b4a98723a1e8de159dcbefadd40a4649dedf1ba545a8cc7c78f1422419",
+      "EDIF_SHA256": "e943fce488b949a82584daafa0b661fb162904e08326c694d02a0d77fcb6eb34",
+      "Resistors": [
+        "R847",
+        "R840",
+        "R841",
+        "R842"
+      ],
+      "Flags": 0,
+      "Wires": 0
+    },
+    {
+      "Parts": 1,
+      "Nets": 8,
+      "Pins": 9,
+      "NC": 0,
+      "DisplayDefinitions": 2,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "B9",
+      "SourceSHA256": "3e17d299142ad16c4926017a7389164d790f3c0bcc3264afff13eaceab1dbbf1",
+      "EDIF_SHA256": "87cb6d6b5e29997a85ff29546827cbe3ccb8c5c74a7e81fef53b919572810c32",
+      "Resistors": [],
+      "Flags": 0,
+      "Wires": 9
+    },
+    {
+      "Parts": 0,
+      "Nets": 0,
+      "Pins": 0,
+      "NC": 0,
+      "DisplayDefinitions": 0,
+      "Status": "PASS_LOCAL_ONLY",
+      "Sheet": "DDI_Phase2_2_R2",
+      "SourceSHA256": "87fc2ff5223a87d4b76d7c477678e0fcac6e175bc22677944c0bdf236fd652f5",
+      "EDIF_SHA256": "dc7a0ab6579d4f92e52223b5b2b0a06bda3ab6b13ce2806dda18bdcf609797cc",
+      "Resistors": [],
+      "Flags": 0,
+      "Wires": 0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+﻿Sheet,Reference,Net,Treatment
+B1,#FLG0100,VIN_12V_RAW,graphical ERC marker; not a Capture component
+B1,#FLG0101,GND,graphical ERC marker; not a Capture component
+B1,#FLG0102,PWR_RTN,graphical ERC marker; not a Capture component
+B11_POWER,#FLG1100,MCU_VDDA,graphical ERC marker; not a Capture component
+B12_CONNECTOR,#FLG1200,USB_VBUS,graphical ERC marker; not a Capture component
+B12_CONNECTOR,#FLG1201,USB_GND,graphical ERC marker; not a Capture component
+B2,#FLG0200,AUX_5V,graphical ERC marker; not a Capture component
+B3,#FLG0300,VBAT,graphical ERC marker; not a Capture component
+B8_PWR,#FLG0800,GND_F,graphical ERC marker; not a Capture component

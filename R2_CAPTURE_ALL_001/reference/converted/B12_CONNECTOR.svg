@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="419.989mm" height="297.0022mm" viewBox="0 0 16535 11693">
+<rect width="16535" height="11693" fill="white"/>
+<polyline points="3150.00,2700.00 3150.00,4700.00 4750.00,4700.00 4750.00,2700.00 3150.00,2700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,2900.00 3150.00,2900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,3100.00 3150.00,3100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,3300.00 3150.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,3500.00 3150.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,3700.00 3150.00,3700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,3900.00 3150.00,3900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,4100.00 3150.00,4100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,4300.00 3150.00,4300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2950.00,4500.00 3150.00,4500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4950.00,2900.00 4750.00,2900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4950.00,3100.00 4750.00,3100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4950.00,3300.00 4750.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4950.00,3500.00 4750.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4950.00,3700.00 4750.00,3700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4950.00,3900.00 4750.00,3900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4950.00,4100.00 4750.00,4100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4950.00,4300.00 4750.00,4300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="3050.00" y="2870.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">A1</text>
+<text x="3185.00" y="2900.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="3050.00" y="3070.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">A4</text>
+<text x="3185.00" y="3100.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VBUS</text>
+<text x="3050.00" y="3270.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">A5</text>
+<text x="3185.00" y="3300.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">CC1</text>
+<text x="3050.00" y="3470.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">A6</text>
+<text x="3185.00" y="3500.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">D+</text>
+<text x="3050.00" y="3670.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">A7</text>
+<text x="3185.00" y="3700.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">D-</text>
+<text x="3050.00" y="3870.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">A8</text>
+<text x="3185.00" y="3900.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">SBU</text>
+<text x="3050.00" y="4070.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">A9</text>
+<text x="3185.00" y="4100.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">VBUS</text>
+<text x="3050.00" y="4270.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">A12</text>
+<text x="3185.00" y="4300.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="3050.00" y="4470.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">B1</text>
+<text x="3185.00" y="4500.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="4850.00" y="2870.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">B4</text>
+<text x="4715.00" y="2900.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">VBUS</text>
+<text x="4850.00" y="3070.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">B5</text>
+<text x="4715.00" y="3100.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">CC2</text>
+<text x="4850.00" y="3270.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">B6</text>
+<text x="4715.00" y="3300.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">D+</text>
+<text x="4850.00" y="3470.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">B7</text>
+<text x="4715.00" y="3500.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">D-</text>
+<text x="4850.00" y="3670.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">B8</text>
+<text x="4715.00" y="3700.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">SBU</text>
+<text x="4850.00" y="3870.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">B9</text>
+<text x="4715.00" y="3900.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">VBUS</text>
+<text x="4850.00" y="4070.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">B12</text>
+<text x="4715.00" y="4100.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="4850.00" y="4270.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">S1</text>
+<text x="4715.00" y="4300.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">SHIELD_ALL_TABS</text>
+<text x="3950.00" y="2500.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">J1200</text>
+<text x="3950.00" y="2600.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">USB-C USB2.0 DEVICE</text>
+<polyline points="10850.00,3400.00 10850.00,4000.00 12450.00,4000.00 12450.00,3400.00 10850.00,3400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10650.00,3600.00 10850.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10650.00,3800.00 10850.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="12650.00,3600.00 12450.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="10750.00" y="3570.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">1</text>
+<text x="10885.00" y="3600.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">D1_PLUS</text>
+<text x="10750.00" y="3770.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">2</text>
+<text x="10885.00" y="3800.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">D1_MINUS</text>
+<text x="12550.00" y="3570.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">3</text>
+<text x="12415.00" y="3600.00" font-family="Arial,sans-serif" font-size="35" text-anchor="end" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="11650.00" y="3200.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">U1201</text>
+<text x="11650.00" y="3300.00" font-family="Arial,sans-serif" font-size="50" text-anchor="middle" dominant-baseline="central" fill="#21364a">TPD2EUSB30DRTR</text>
+<polyline points="1700.00,6400.00 1740.00,6383.00 1660.00,6350.00 1740.00,6317.00 1660.00,6283.00 1740.00,6250.00 1660.00,6217.00 1700.00,6200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1700.00,6100.00 1700.00,6200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1700.00,6500.00 1700.00,6400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="1850.00" y="6250.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">R1200</text>
+<text x="1850.00" y="6350.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">5.1k</text>
+<polyline points="5400.00,6400.00 5440.00,6383.00 5360.00,6350.00 5440.00,6317.00 5360.00,6283.00 5440.00,6250.00 5360.00,6217.00 5400.00,6200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="5400.00,6100.00 5400.00,6200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="5400.00,6500.00 5400.00,6400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="5550.00" y="6250.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">R1201</text>
+<text x="5550.00" y="6350.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">5.1k</text>
+<polyline points="9100.00,6400.00 9140.00,6383.00 9060.00,6350.00 9140.00,6317.00 9060.00,6283.00 9140.00,6250.00 9060.00,6217.00 9100.00,6200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="9100.00,6100.00 9100.00,6200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="9100.00,6500.00 9100.00,6400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="9250.00" y="6250.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">R1206</text>
+<text x="9250.00" y="6350.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">0R</text>
+<polyline points="12710.00,6270.00 12890.00,6270.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="12710.00,6330.00 12890.00,6330.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="12800.00,6100.00 12800.00,6270.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="12800.00,6500.00 12800.00,6330.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="12950.00" y="6250.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">C1205</text>
+<text x="12950.00" y="6350.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">1u</text>
+<polyline points="1625.00,7500.00 1775.00,7500.00 1700.00,7600.00 1625.00,7500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1625.00,7700.00 1775.00,7700.00 1700.00,7600.00 1625.00,7700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1700.00,7400.00 1700.00,7500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1700.00,7800.00 1700.00,7700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="1850.00" y="7550.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">U1202</text>
+<text x="1850.00" y="7650.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">TPD1E10B06DPYR</text>
+<polyline points="5325.00,7500.00 5475.00,7500.00 5400.00,7600.00 5325.00,7500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="5325.00,7700.00 5475.00,7700.00 5400.00,7600.00 5325.00,7700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="5400.00,7400.00 5400.00,7500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="5400.00,7800.00 5400.00,7700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="5550.00" y="7550.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">U1203</text>
+<text x="5550.00" y="7650.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">TPD1E10B06DPYR</text>
+<polyline points="9025.00,7500.00 9175.00,7500.00 9100.00,7600.00 9025.00,7500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="9025.00,7700.00 9175.00,7700.00 9100.00,7600.00 9025.00,7700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="9100.00,7400.00 9100.00,7500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="9100.00,7800.00 9100.00,7700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="9250.00" y="7550.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">U1204</text>
+<text x="9250.00" y="7650.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#21364a">TPD1E10B06DPYR</text>
+<polyline points="12800.00,7500.00 12750.00,7450.00 12800.00,7400.00 12850.00,7450.00 12800.00,7500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="12800.00,7600.00 12800.00,7500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="12950.00" y="7600.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">PWR_FLAG (KiCad ERC)</text>
+<polyline points="1700.00,8800.00 1650.00,8750.00 1700.00,8700.00 1750.00,8750.00 1700.00,8800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1700.00,8900.00 1700.00,8800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="1850.00" y="8900.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">PWR_FLAG (KiCad ERC)</text>
+<text x="2650.00" y="3265.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_CC1</text>
+<text x="1700.00" y="5765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_CC1</text>
+<text x="1700.00" y="7065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_CC1</text>
+<polyline points="2950.00,3300.00 2650.00,3300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="1700.00,6100.00 1700.00,5800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="1700.00,7400.00 1700.00,7100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="5250.00" y="3065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_CC2</text>
+<text x="5400.00" y="5765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_CC2</text>
+<text x="5400.00" y="7065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_CC2</text>
+<polyline points="4950.00,3100.00 5250.00,3100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="5400.00,6100.00 5400.00,5800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="5400.00,7400.00 5400.00,7100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="5250.00" y="4265.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_SHIELD</text>
+<text x="9100.00" y="5765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_SHIELD</text>
+<polyline points="4950.00,4300.00 5250.00,4300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="9100.00,6100.00 9100.00,5800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="2650.00" y="3665.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_DM_CONN</text>
+<text x="5250.00" y="3465.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_DM_CONN</text>
+<text x="10350.00" y="3765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_DM_CONN</text>
+<polyline points="2950.00,3700.00 2650.00,3700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4950.00,3500.00 5250.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10650.00,3800.00 10350.00,3800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="2650.00" y="3465.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_DP_CONN</text>
+<text x="5250.00" y="3265.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_DP_CONN</text>
+<text x="10350.00" y="3565.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_DP_CONN</text>
+<polyline points="2950.00,3500.00 2650.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4950.00,3300.00 5250.00,3300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10650.00,3600.00 10350.00,3600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="2650.00" y="2865.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="2650.00" y="4265.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="2650.00" y="4465.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="5250.00" y="4065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="12950.00" y="3565.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="1700.00" y="6765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="5400.00" y="6765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="9100.00" y="6765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="12800.00" y="6765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="1700.00" y="8065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="5400.00" y="8065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="9100.00" y="8065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<text x="1700.00" y="9165.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_GND</text>
+<polyline points="2950.00,2900.00 2650.00,2900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="2950.00,4300.00 2650.00,4300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="2950.00,4500.00 2650.00,4500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4950.00,4100.00 5250.00,4100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="12650.00,3600.00 12950.00,3600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="1700.00,6500.00 1700.00,6800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="5400.00,6500.00 5400.00,6800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="9100.00,6500.00 9100.00,6800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="12800.00,6500.00 12800.00,6800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="1700.00,7800.00 1700.00,8100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="5400.00,7800.00 5400.00,8100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="9100.00,7800.00 9100.00,8100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="1700.00,8900.00 1700.00,9200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="2650.00" y="3065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_VBUS</text>
+<text x="2650.00" y="4065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_VBUS</text>
+<text x="5250.00" y="2865.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_VBUS</text>
+<text x="5250.00" y="3865.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_VBUS</text>
+<text x="12800.00" y="5765.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_VBUS</text>
+<text x="9100.00" y="7065.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_VBUS</text>
+<text x="12800.00" y="7865.00" font-family="Arial,sans-serif" font-size="50" text-anchor="start" dominant-baseline="central" fill="#117247">USB_VBUS</text>
+<polyline points="2950.00,3100.00 2650.00,3100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="2950.00,4100.00 2650.00,4100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4950.00,2900.00 5250.00,2900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="4950.00,3900.00 5250.00,3900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="12800.00,6100.00 12800.00,5800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="9100.00,7400.00 9100.00,7100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="12800.00,7600.00 12800.00,7900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="2920.00,3930.00 2980.00,3870.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="2920.00,3870.00 2980.00,3930.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="2995.00" y="3860.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">NC</text>
+<polyline points="4920.00,3730.00 4980.00,3670.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="4920.00,3670.00 4980.00,3730.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="4995.00" y="3660.00" font-family="Arial,sans-serif" font-size="35" text-anchor="start" dominant-baseline="central" fill="#21364a">NC</text>
+<text x="600.00" y="700.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">B12_CONNECTOR / USB-C host side / CC / ESD / shield</text>
+<text x="600.00" y="1000.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">USB device: CC1 and CC2 each 5.1k to USB_GND. SBU pins NC.</text>
+<text x="600.00" y="1150.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_VBUS powers only ADuM host side. Shield connects only to USB_GND.</text>
+<text x="600.00" y="1300.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">ESD placement and exact DRT/DPY land patterns require review.</text>
+<text x="600.00" y="10850.00" font-family="Arial,sans-serif" font-size="40" text-anchor="start" dominant-baseline="central" fill="#21364a">Functional pin symbols follow the Phase2-2 contract; inspect physical footprints before PCB release.</text>
+</svg>
