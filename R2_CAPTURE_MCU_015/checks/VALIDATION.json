@@ -1,0 +1,13 @@
+{
+  "status": "PASS_STATIC_CAPTURE_IMPORT_PENDING_HARDWARE_HOLD",
+  "parts": 385,
+  "pins": 1058,
+  "pages": 14,
+  "grid_mil": 100,
+  "channels": 12,
+  "ddi_reset_removed": true,
+  "original_layouts_preserved_except_MCU": true,
+  "nc_pins": 25,
+  "power_symbols": 219,
+  "edif_sha256": "ef5b864caf149767255e7cd8b0c34f235741933f939fb9f2c95d5bfb4074cea4"
+}

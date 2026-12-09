@@ -1,0 +1,9 @@
+{
+  "revision": "R012",
+  "status": "SCHEMATIC_CHECKS_PASS_HARDWARE_HOLD",
+  "native_evidence": "../R2_FIX_REPORTS_012/native",
+  "capture": "../R2_CAPTURE_MCU_015",
+  "firmware": "MIGRATION_REQUIRED_NOT_IMPLEMENTED",
+  "physical_moscato_pinout": "USER_SUPPLIED_PENDING",
+  "production_release": "HOLD"
+}

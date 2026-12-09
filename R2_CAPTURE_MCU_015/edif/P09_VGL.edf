@@ -1,0 +1,2233 @@
+(edif
+P09_VGL
+(edifVersion 2 0 0)
+(edifLevel 0)
+(keywordMap (keywordLevel 0))
+(library
+DDI_CONSOLIDATED
+(edifLevel 0)
+(technology
+(numberDefinition (scale 1 (e 254 -7) (unit DISTANCE)))
+(figureGroup GRAPHIC (pathWidth 12) (textHeight 200))
+(figureGroup WIRE (pathWidth 0) (textHeight 200))
+(figureGroup TEXT (pathWidth 0) (textHeight 280))
+(figureGroup SMALL (pathWidth 0) (textHeight 220))
+(figureGroup NETTEXT (pathWidth 0) (textHeight 200))
+(figureGroup PIN (pathWidth 0) (textHeight 200))
+(userData GRIDRESOLUTION (integer 100 100))
+(figureGroup VCI_GRAPHIC (pathWidth 12) (textHeight 100))
+(figureGroup VCI_WIRE (pathWidth 0) (textHeight 100))
+(figureGroup VCI_TEXT (pathWidth 0) (textHeight 200))
+(figureGroup VCI_SMALL (pathWidth 0) (textHeight 180))
+(figureGroup VCI_NETTEXT (pathWidth 0) (textHeight 140))
+(figureGroup VCI_PIN (pathWidth 0) (textHeight 120))
+(figureGroup S68_PIN (pathWidth 0) (textHeight 136))
+(figureGroup S68_TEXT (pathWidth 0) (textHeight 190))
+(figureGroup S68_NETTEXT (pathWidth 0) (textHeight 136))
+(figureGroup S68_SMALL (pathWidth 0) (textHeight 150))
+(figureGroup S66_VCI_PIN (pathWidth 0) (textHeight 80))
+(figureGroup S66_VCI_TEXT (pathWidth 0) (textHeight 132))
+(figureGroup S66_VCI_NETTEXT (pathWidth 0) (textHeight 92))
+(figureGroup S66_TEXT (pathWidth 0) (textHeight 184))
+(figureGroup S66_SMALL (pathWidth 0) (textHeight 146))
+(figureGroup S66_PIN (pathWidth 0) (textHeight 132))
+(figureGroup S66_NETTEXT (pathWidth 0) (textHeight 132))
+(figureGroup S60_PIN (pathWidth 0) (textHeight 120))
+(figureGroup S60_TEXT (pathWidth 0) (textHeight 168))
+(figureGroup S60_NETTEXT (pathWidth 0) (textHeight 120))
+(figureGroup S62_PIN (pathWidth 0) (textHeight 124))
+(figureGroup S62_TEXT (pathWidth 0) (textHeight 174))
+(figureGroup S62_NETTEXT (pathWidth 0) (textHeight 100))
+(figureGroup S55_PIN (pathWidth 0) (textHeight 110))
+(figureGroup S55_TEXT (pathWidth 0) (textHeight 154))
+(figureGroup S55_NETTEXT (pathWidth 0) (textHeight 110))
+(figureGroup POWER_TEXT (pathWidth 0) (textHeight 140))
+(figureGroup INDIVIDUAL_PIN (pathWidth 0) (textHeight 136)))
+(cell
+X_U800
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "RFM-0505S"))
+(designator "U800")
+(port
+(rename X_1 "1")
+(direction INPUT)
+(designator "1")
+(property (rename X_PinName "PinName") (string "VIN_MINUS"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port
+(rename X_2 "2")
+(direction INPUT)
+(designator "2")
+(property (rename X_PinName "PinName") (string "VIN_PLUS"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port
+(rename X_3 "3")
+(direction INOUT)
+(designator "3")
+(property (rename X_PinName "PinName") (string "VOUT_MINUS"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port
+(rename X_4 "4")
+(direction OUTPUT)
+(designator "4")
+(property (rename X_PinName "PinName") (string "VOUT_PLUS"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "power_out")))
+(symbol
+(figure GRAPHIC (rectangle (pt -2000 1876) (pt 1800 -1912)))
+(annotate (stringDisplay "2 VIN_PLUS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1850 742)))))
+(annotate (stringDisplay "1 VIN_MINUS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1850 -492)))))
+(annotate (stringDisplay "4 VOUT_PLUS" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1600 742)))))
+(annotate (stringDisplay "3 VOUT_MINUS" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1600 -492)))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -2300 -600)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt -2300 600)))))
+(portImplementation X_3 (connectLocation (figure GRAPHIC (dot (pt 2100 -600)))))
+(portImplementation X_4 (connectLocation (figure GRAPHIC (dot (pt 2100 600)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 1524))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 1144))))))))
+(cell
+X_C800
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "10u"))
+(designator "C800")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_C801
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "100n"))
+(designator "C801")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_R800
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "220R"))
+(designator "R800")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 0 -324) (pt 150 -260) (pt -150 -138) (pt 150 -14) (pt -150 114) (pt 150 238) (pt -150 360) (pt 0 424))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 424))))
+(figure GRAPHIC (path (pointList (pt 0 -700) (pt 0 -324))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -700)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 200))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -100))))))))
+(cell
+X_NT800
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "NET_TIE"))
+(designator "NT800")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -350 0) (pt 350 0))))
+(figure GRAPHIC (path (pointList (pt -700 0) (pt -350 0))))
+(figure GRAPHIC (path (pointList (pt 700 0) (pt 350 0))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -700 0)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 700 0)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 722))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 444))))))))
+(cell
+X_U810
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "TPS7A1633DGNR"))
+(designator "U810")
+(port (rename X_1 "1") (direction OUTPUT) (designator "1") (property (rename X_PinName "PinName") (string "OUT")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_out")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "DNC")) (property (rename X_KiCadPinType "KiCadPinType") (string "no_connect")))
+(port
+(rename X_3 "3")
+(direction OUTPUT)
+(designator "3")
+(property (rename X_PinName "PinName") (string "PG"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "open_collector")))
+(port (rename X_4 "4") (direction INPUT) (designator "4") (property (rename X_PinName "PinName") (string "GND")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port (rename X_5 "5") (direction INPUT) (designator "5") (property (rename X_PinName "PinName") (string "EN")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port (rename X_6 "6") (direction INOUT) (designator "6") (property (rename X_PinName "PinName") (string "NC")) (property (rename X_KiCadPinType "KiCadPinType") (string "no_connect")))
+(port (rename X_7 "7") (direction INOUT) (designator "7") (property (rename X_PinName "PinName") (string "DELAY")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_8 "8") (direction INPUT) (designator "8") (property (rename X_PinName "PinName") (string "IN")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port (rename X_9 "9") (direction INOUT) (designator "9") (property (rename X_PinName "PinName") (string "EP_GND")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (rectangle (pt -3100 2356) (pt 600 -2362)))
+(annotate (stringDisplay "8 IN" (display S62_PIN (justify CENTERLEFT) (origin (pt -2980 1280)))))
+(annotate (stringDisplay "5 EN" (display S62_PIN (justify CENTERLEFT) (origin (pt -2980 792)))))
+(annotate (stringDisplay "1 OUT" (display S62_PIN (justify CENTERRIGHT) (origin (pt 466 1280)))))
+(annotate (stringDisplay "3 PG" (display S62_PIN (justify CENTERRIGHT) (origin (pt 466 792)))))
+(annotate (stringDisplay "4 GND" (display S62_PIN (justify CENTERRIGHT) (origin (pt 466 292)))))
+(annotate (stringDisplay "9 EP_GND" (display S62_PIN (justify CENTERRIGHT) (origin (pt 466 -400)))))
+(annotate (stringDisplay "2 DNC" (display S62_PIN (justify CENTERRIGHT) (origin (pt 466 -726)))))
+(annotate (stringDisplay "6 NC" (display S62_PIN (justify CENTERRIGHT) (origin (pt 466 -1204)))))
+(annotate (stringDisplay "7 DELAY" (display S62_PIN (justify CENTERRIGHT) (origin (pt 466 -1692)))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 1100 1200)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 1100 -800)))) (figure GRAPHIC (path (pointList (pt 600 -800) (pt 1100 -800)))))
+(portImplementation X_3 (connectLocation (figure GRAPHIC (dot (pt 1100 700)))))
+(portImplementation X_4 (connectLocation (figure GRAPHIC (dot (pt 1100 200)))))
+(portImplementation X_5 (connectLocation (figure GRAPHIC (dot (pt -3500 700)))))
+(portImplementation X_6 (connectLocation (figure GRAPHIC (dot (pt 1100 -1300)))) (figure GRAPHIC (path (pointList (pt 600 -1300) (pt 1100 -1300)))))
+(portImplementation X_7 (connectLocation (figure GRAPHIC (dot (pt 1100 -1800)))) (figure GRAPHIC (path (pointList (pt 600 -1800) (pt 1100 -1800)))))
+(portImplementation X_8 (connectLocation (figure GRAPHIC (dot (pt -3500 1200)))))
+(portImplementation X_9 (connectLocation (figure GRAPHIC (dot (pt 1100 -500)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt -1272 2000))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt -1272 1686))))))))
+(cell
+X_C810
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "22u"))
+(designator "C810")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 162) (pt 336 162))))
+(figure GRAPHIC (path (pointList (pt -336 -62) (pt 336 -62))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 162))))
+(figure GRAPHIC (path (pointList (pt 0 -700) (pt 0 -62))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -700)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 200))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -100))))))))
+(cell
+X_C811
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "100n"))
+(designator "C811")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 162) (pt 336 162))))
+(figure GRAPHIC (path (pointList (pt -336 -62) (pt 336 -62))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 162))))
+(figure GRAPHIC (path (pointList (pt 0 -700) (pt 0 -62))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -700)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 200))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -100))))))))
+(cell
+X_C812
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "22u"))
+(designator "C812")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 162) (pt 336 162))))
+(figure GRAPHIC (path (pointList (pt -336 -62) (pt 336 -62))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 162))))
+(figure GRAPHIC (path (pointList (pt 0 -700) (pt 0 -62))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -700)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 200))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -100))))))))
+(cell
+X_C813
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "100n"))
+(designator "C813")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 162) (pt 336 162))))
+(figure GRAPHIC (path (pointList (pt -336 -62) (pt 336 -62))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 162))))
+(figure GRAPHIC (path (pointList (pt 0 -700) (pt 0 -62))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -700)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 200))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -100))))))))
+(cell
+X_R810
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "10k"))
+(designator "R810")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 0 -350) (pt 140 -290) (pt -140 -176) (pt 140 -60) (pt -140 60) (pt 140 176) (pt -140 290) (pt 0 350))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 350))))
+(figure GRAPHIC (path (pointList (pt 0 -700) (pt 0 -350))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -700)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 350 140))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 350 -140))))))))
+(cell
+X_U830
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "ISO1641DWR"))
+(designator "U830")
+(port (rename X_1 "1") (direction INPUT) (designator "1") (property (rename X_PinName "PinName") (string "GND1")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "NC")) (property (rename X_KiCadPinType "KiCadPinType") (string "no_connect")))
+(port (rename X_3 "3") (direction INPUT) (designator "3") (property (rename X_PinName "PinName") (string "VCC1")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port (rename X_4 "4") (direction INOUT) (designator "4") (property (rename X_PinName "PinName") (string "NC")) (property (rename X_KiCadPinType "KiCadPinType") (string "no_connect")))
+(port
+(rename X_5 "5")
+(direction INOUT)
+(designator "5")
+(property (rename X_PinName "PinName") (string "SDA1"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "bidirectional")))
+(port (rename X_6 "6") (direction INPUT) (designator "6") (property (rename X_PinName "PinName") (string "SCL1")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port (rename X_7 "7") (direction INOUT) (designator "7") (property (rename X_PinName "PinName") (string "GND1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_8 "8") (direction INOUT) (designator "8") (property (rename X_PinName "PinName") (string "NC")) (property (rename X_KiCadPinType "KiCadPinType") (string "no_connect")))
+(port (rename X_9 "9") (direction INPUT) (designator "9") (property (rename X_PinName "PinName") (string "GND2")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port
+(rename X_10 "10")
+(direction INOUT)
+(designator "10")
+(property (rename X_PinName "PinName") (string "NC"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "no_connect")))
+(port
+(rename X_11 "11")
+(direction OUTPUT)
+(designator "11")
+(property (rename X_PinName "PinName") (string "SCL2"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "open_collector")))
+(port
+(rename X_12 "12")
+(direction INOUT)
+(designator "12")
+(property (rename X_PinName "PinName") (string "SDA2"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "bidirectional")))
+(port
+(rename X_13 "13")
+(direction INOUT)
+(designator "13")
+(property (rename X_PinName "PinName") (string "NC"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "no_connect")))
+(port
+(rename X_14 "14")
+(direction INPUT)
+(designator "14")
+(property (rename X_PinName "PinName") (string "VCC2"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port
+(rename X_15 "15")
+(direction INOUT)
+(designator "15")
+(property (rename X_PinName "PinName") (string "NC"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "no_connect")))
+(port (rename X_16 "16") (direction INOUT) (designator "16") (property (rename X_PinName "PinName") (string "GND2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (rectangle (pt -2100 3634) (pt 2100 -3266)))
+(annotate (stringDisplay "3 VCC1" (display S62_PIN (justify CENTERLEFT) (origin (pt -1992 2532)))))
+(annotate (stringDisplay "5 SDA1" (display S62_PIN (justify CENTERLEFT) (origin (pt -1992 1778)))))
+(annotate (stringDisplay "6 SCL1" (display S62_PIN (justify CENTERLEFT) (origin (pt -1992 940)))))
+(annotate (stringDisplay "2 NC" (display S62_PIN (justify CENTERLEFT) (origin (pt -1992 -684)))))
+(annotate (stringDisplay "4 NC" (display S62_PIN (justify CENTERLEFT) (origin (pt -1992 -1464)))))
+(annotate (stringDisplay "8 NC" (display S62_PIN (justify CENTERLEFT) (origin (pt -1992 -2356)))))
+(annotate (stringDisplay "14 VCC2" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1980 2532)))))
+(annotate (stringDisplay "12 SDA2" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1980 1778)))))
+(annotate (stringDisplay "11 SCL2" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1980 940)))))
+(annotate (stringDisplay "10 NC" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1980 -684)))))
+(annotate (stringDisplay "13 NC" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1980 -1464)))))
+(annotate (stringDisplay "15 NC" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1980 -2356)))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -2400 100)))) (figure GRAPHIC (path (pointList (pt -2100 100) (pt -2400 100)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt -2500 -800)))) (figure GRAPHIC (path (pointList (pt -2100 -800) (pt -2500 -800)))))
+(portImplementation X_3 (connectLocation (figure GRAPHIC (dot (pt -2500 2400)))))
+(portImplementation X_4 (connectLocation (figure GRAPHIC (dot (pt -2500 -1600)))) (figure GRAPHIC (path (pointList (pt -2100 -1600) (pt -2500 -1600)))))
+(portImplementation X_5 (connectLocation (figure GRAPHIC (dot (pt -2500 1700)))))
+(portImplementation X_6 (connectLocation (figure GRAPHIC (dot (pt -2500 800)))))
+(portImplementation X_7 (connectLocation (figure GRAPHIC (dot (pt -2400 -100)))) (figure GRAPHIC (path (pointList (pt -2100 -100) (pt -2400 -100)))))
+(portImplementation X_8 (connectLocation (figure GRAPHIC (dot (pt -2500 -2500)))) (figure GRAPHIC (path (pointList (pt -2100 -2500) (pt -2500 -2500)))))
+(portImplementation X_9 (connectLocation (figure GRAPHIC (dot (pt 2400 100)))) (figure GRAPHIC (path (pointList (pt 2100 100) (pt 2400 100)))))
+(portImplementation X_10 (connectLocation (figure GRAPHIC (dot (pt 2500 -800)))) (figure GRAPHIC (path (pointList (pt 2100 -800) (pt 2500 -800)))))
+(portImplementation X_11 (connectLocation (figure GRAPHIC (dot (pt 2500 800)))))
+(portImplementation X_12 (connectLocation (figure GRAPHIC (dot (pt 2500 1700)))))
+(portImplementation X_13 (connectLocation (figure GRAPHIC (dot (pt 2500 -1600)))) (figure GRAPHIC (path (pointList (pt 2100 -1600) (pt 2500 -1600)))))
+(portImplementation X_14 (connectLocation (figure GRAPHIC (dot (pt 2500 2400)))))
+(portImplementation X_15 (connectLocation (figure GRAPHIC (dot (pt 2500 -2500)))) (figure GRAPHIC (path (pointList (pt 2100 -2500) (pt 2500 -2500)))))
+(portImplementation X_16 (connectLocation (figure GRAPHIC (dot (pt 2400 -100)))) (figure GRAPHIC (path (pointList (pt 2100 -100) (pt 2400 -100)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 3238))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 2872))))
+(annotate (stringDisplay "1 GND1" (display INDIVIDUAL_PIN (justify CENTERLEFT) (origin (pt -2000 100)))))
+(annotate (stringDisplay "7 GND1" (display INDIVIDUAL_PIN (justify CENTERLEFT) (origin (pt -2000 -100)))))
+(annotate (stringDisplay "9 GND2" (display INDIVIDUAL_PIN (justify CENTERRIGHT) (origin (pt 2000 100)))))
+(annotate (stringDisplay "16 GND2" (display INDIVIDUAL_PIN (justify CENTERRIGHT) (origin (pt 2000 -100)))))))))
+(cell
+X_C830
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "100n"))
+(designator "C830")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_C831
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "1u"))
+(designator "C831")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_C832
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "100n"))
+(designator "C832")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_C833
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "1u"))
+(designator "C833")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_R830
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "2.2k"))
+(designator "R830")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 0 -400) (pt 160 -332) (pt -160 -200) (pt 160 -68) (pt -160 68) (pt 160 200) (pt -160 332) (pt 0 400))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 400))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -400))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 400 160))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 400 -160))))))))
+(cell
+X_R831
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "2.2k"))
+(designator "R831")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 0 -400) (pt 160 -332) (pt -160 -200) (pt 160 -68) (pt -160 68) (pt 160 200) (pt -160 332) (pt 0 400))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 400))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -400))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 400 160))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 400 -160))))))))
+(cell
+X_R832
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "2.2k"))
+(designator "R832")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 0 -400) (pt 160 -332) (pt -160 -200) (pt 160 -68) (pt -160 68) (pt 160 200) (pt -160 332) (pt 0 400))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 400))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -400))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 400 160))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 400 -160))))))))
+(cell
+X_R833
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "2.2k"))
+(designator "R833")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 0 -400) (pt 160 -332) (pt -160 -200) (pt 160 -68) (pt -160 68) (pt 160 200) (pt -160 332) (pt 0 400))))
+(figure GRAPHIC (path (pointList (pt 0 800) (pt 0 400))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -400))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 400 160))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 400 -160))))))))
+(cell
+X_R807
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "20R"))
+(designator "R807")
+(port
+(rename X_1 "1")
+(direction INOUT)
+(designator "1")
+(property (rename X_PinName "PinName") (string "FORCE_SRC"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port
+(rename X_2 "2")
+(direction INOUT)
+(designator "2")
+(property (rename X_PinName "PinName") (string "FORCE_DUT"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port
+(rename X_3 "3")
+(direction INOUT)
+(designator "3")
+(property (rename X_PinName "PinName") (string "SENSE_SRC"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port
+(rename X_4 "4")
+(direction INOUT)
+(designator "4")
+(property (rename X_PinName "PinName") (string "SENSE_DUT"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -700 300) (pt -320 300) (pt -240 200) (pt -120 424) (pt 0 200) (pt 80 424) (pt 160 200) (pt 256 300) (pt 700 300))))
+(figure GRAPHIC (path (pointList (pt -500 -500) (pt -700 300))))
+(figure GRAPHIC (path (pointList (pt 500 -500) (pt 700 300))))
+(annotate (stringDisplay "1" (display S62_PIN (justify CENTERLEFT) (origin (pt -640 400)))))
+(annotate (stringDisplay "2" (display S62_PIN (justify CENTERLEFT) (origin (pt 790 400)))))
+(annotate (stringDisplay "3" (display S62_PIN (justify CENTERLEFT) (origin (pt -380 -392)))))
+(annotate (stringDisplay "4" (display S62_PIN (justify CENTERLEFT) (origin (pt 568 -392)))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -700 300)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 700 300)))))
+(portImplementation X_3 (connectLocation (figure GRAPHIC (dot (pt -500 -500)))))
+(portImplementation X_4 (connectLocation (figure GRAPHIC (dot (pt 500 -500)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 800))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 526))))))))
+(cell
+X_U820
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "INA228AIDGSR"))
+(designator "U820")
+(port (rename X_1 "1") (direction INPUT) (designator "1") (property (rename X_PinName "PinName") (string "A1")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port (rename X_2 "2") (direction INPUT) (designator "2") (property (rename X_PinName "PinName") (string "A0")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port
+(rename X_3 "3")
+(direction OUTPUT)
+(designator "3")
+(property (rename X_PinName "PinName") (string "ALERT"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "open_collector")))
+(port
+(rename X_4 "4")
+(direction INOUT)
+(designator "4")
+(property (rename X_PinName "PinName") (string "SDA"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "bidirectional")))
+(port (rename X_5 "5") (direction INPUT) (designator "5") (property (rename X_PinName "PinName") (string "SCL")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port (rename X_6 "6") (direction INPUT) (designator "6") (property (rename X_PinName "PinName") (string "VS")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port (rename X_7 "7") (direction INPUT) (designator "7") (property (rename X_PinName "PinName") (string "GND")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port (rename X_8 "8") (direction INPUT) (designator "8") (property (rename X_PinName "PinName") (string "VBUS")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port (rename X_9 "9") (direction INPUT) (designator "9") (property (rename X_PinName "PinName") (string "IN_MINUS")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port
+(rename X_10 "10")
+(direction INPUT)
+(designator "10")
+(property (rename X_PinName "PinName") (string "IN_PLUS"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(symbol
+(figure GRAPHIC (rectangle (pt -1900 2700) (pt 2000 -2576)))
+(annotate (stringDisplay "10 IN_PLUS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1776 1596)))))
+(annotate (stringDisplay "9 IN_MINUS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1776 794)))))
+(annotate (stringDisplay "8 VBUS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1776 30)))))
+(annotate (stringDisplay "6 VS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1776 -820)))))
+(annotate (stringDisplay "7 GND" (display S62_PIN (justify CENTERLEFT) (origin (pt -1776 -1604)))))
+(annotate (stringDisplay "3 ALERT" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 1596)))))
+(annotate (stringDisplay "4 SDA" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 794)))))
+(annotate (stringDisplay "5 SCL" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 30)))))
+(annotate (stringDisplay "1 A1" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 -820)))))
+(annotate (stringDisplay "2 A0" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 -1604)))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 2400 -900)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 2400 -1700)))))
+(portImplementation X_3 (connectLocation (figure GRAPHIC (dot (pt 2400 1500)))))
+(portImplementation X_4 (connectLocation (figure GRAPHIC (dot (pt 2400 700)))))
+(portImplementation X_5 (connectLocation (figure GRAPHIC (dot (pt 2400 -100)))))
+(portImplementation X_6 (connectLocation (figure GRAPHIC (dot (pt -2300 -900)))))
+(portImplementation X_7 (connectLocation (figure GRAPHIC (dot (pt -2300 -1700)))))
+(portImplementation X_8 (connectLocation (figure GRAPHIC (dot (pt -2300 -100)))))
+(portImplementation X_9 (connectLocation (figure GRAPHIC (dot (pt -2300 700)))))
+(portImplementation X_10 (connectLocation (figure GRAPHIC (dot (pt -2300 1500)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 2304))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 1980))))))))
+(cell
+X_R820
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "0R"))
+(designator "R820")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 424 100) (pt 360 250) (pt 238 -50) (pt 114 250) (pt -14 -50) (pt -138 250) (pt -260 -50) (pt -324 100))))
+(figure GRAPHIC (path (pointList (pt -700 100) (pt -324 100))))
+(figure GRAPHIC (path (pointList (pt 800 100) (pt 424 100))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -700 100)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 800 100)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 50 812))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 50 514))))))))
+(cell
+X_R821
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "0R"))
+(designator "R821")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 424 0) (pt 360 150) (pt 238 -150) (pt 114 150) (pt -14 -150) (pt -138 150) (pt -260 -150) (pt -324 0))))
+(figure GRAPHIC (path (pointList (pt -700 0) (pt -324 0))))
+(figure GRAPHIC (path (pointList (pt 800 0) (pt 424 0))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -700 0)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 800 0)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 50 774))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 50 476))))))))
+(cell
+X_C821
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "1n [DNP]"))
+(designator "C821")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -436 162) (pt 236 162))))
+(figure GRAPHIC (path (pointList (pt -436 -62) (pt 236 -62))))
+(figure GRAPHIC (path (pointList (pt -100 800) (pt -100 162))))
+(figure GRAPHIC (path (pointList (pt -100 -700) (pt -100 -62))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -100 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt -100 -700)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERRIGHT) (origin (pt -412 200))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERRIGHT) (origin (pt -412 -100))))))))
+(cell
+X_C820
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "100n"))
+(designator "C820")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_C822
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "1u"))
+(designator "C822")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_R822
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "10k"))
+(designator "R822")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 0 -424) (pt 150 -360) (pt -150 -238) (pt 150 -114) (pt -150 14) (pt 150 138) (pt -150 260) (pt 0 324))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 324))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -424))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_R847
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "20R"))
+(designator "R847")
+(port
+(rename X_1 "1")
+(direction INOUT)
+(designator "1")
+(property (rename X_PinName "PinName") (string "FORCE_SRC"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port
+(rename X_2 "2")
+(direction INOUT)
+(designator "2")
+(property (rename X_PinName "PinName") (string "FORCE_DUT"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port
+(rename X_3 "3")
+(direction INOUT)
+(designator "3")
+(property (rename X_PinName "PinName") (string "SENSE_SRC"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port
+(rename X_4 "4")
+(direction INOUT)
+(designator "4")
+(property (rename X_PinName "PinName") (string "SENSE_DUT"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -700 300) (pt -320 300) (pt -240 200) (pt -120 424) (pt 0 200) (pt 80 424) (pt 180 200) (pt 288 300) (pt 700 300))))
+(figure GRAPHIC (path (pointList (pt -500 -500) (pt -700 300))))
+(figure GRAPHIC (path (pointList (pt 600 -500) (pt 700 300))))
+(annotate (stringDisplay "1" (display S62_PIN (justify CENTERLEFT) (origin (pt -634 400)))))
+(annotate (stringDisplay "2" (display S62_PIN (justify CENTERLEFT) (origin (pt 820 400)))))
+(annotate (stringDisplay "3" (display S62_PIN (justify CENTERLEFT) (origin (pt -380 -392)))))
+(annotate (stringDisplay "4" (display S62_PIN (justify CENTERLEFT) (origin (pt 634 -392)))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -700 300)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 700 300)))))
+(portImplementation X_3 (connectLocation (figure GRAPHIC (dot (pt -500 -500)))))
+(portImplementation X_4 (connectLocation (figure GRAPHIC (dot (pt 600 -500)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 800))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 526))))))))
+(cell
+X_U840
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "INA228AIDGSR"))
+(designator "U840")
+(port (rename X_1 "1") (direction INPUT) (designator "1") (property (rename X_PinName "PinName") (string "A1")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port (rename X_2 "2") (direction INPUT) (designator "2") (property (rename X_PinName "PinName") (string "A0")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port
+(rename X_3 "3")
+(direction OUTPUT)
+(designator "3")
+(property (rename X_PinName "PinName") (string "ALERT"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "open_collector")))
+(port
+(rename X_4 "4")
+(direction INOUT)
+(designator "4")
+(property (rename X_PinName "PinName") (string "SDA"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "bidirectional")))
+(port (rename X_5 "5") (direction INPUT) (designator "5") (property (rename X_PinName "PinName") (string "SCL")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port (rename X_6 "6") (direction INPUT) (designator "6") (property (rename X_PinName "PinName") (string "VS")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port (rename X_7 "7") (direction INPUT) (designator "7") (property (rename X_PinName "PinName") (string "GND")) (property (rename X_KiCadPinType "KiCadPinType") (string "power_in")))
+(port (rename X_8 "8") (direction INPUT) (designator "8") (property (rename X_PinName "PinName") (string "VBUS")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port (rename X_9 "9") (direction INPUT) (designator "9") (property (rename X_PinName "PinName") (string "IN_MINUS")) (property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(port
+(rename X_10 "10")
+(direction INPUT)
+(designator "10")
+(property (rename X_PinName "PinName") (string "IN_PLUS"))
+(property (rename X_KiCadPinType "KiCadPinType") (string "input")))
+(symbol
+(figure GRAPHIC (rectangle (pt -1900 2700) (pt 2000 -2576)))
+(annotate (stringDisplay "10 IN_PLUS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1780 1596)))))
+(annotate (stringDisplay "9 IN_MINUS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1780 794)))))
+(annotate (stringDisplay "8 VBUS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1780 30)))))
+(annotate (stringDisplay "6 VS" (display S62_PIN (justify CENTERLEFT) (origin (pt -1780 -820)))))
+(annotate (stringDisplay "7 GND" (display S62_PIN (justify CENTERLEFT) (origin (pt -1780 -1604)))))
+(annotate (stringDisplay "3 ALERT" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 1596)))))
+(annotate (stringDisplay "4 SDA" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 794)))))
+(annotate (stringDisplay "5 SCL" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 30)))))
+(annotate (stringDisplay "1 A1" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 -820)))))
+(annotate (stringDisplay "2 A0" (display S62_PIN (justify CENTERRIGHT) (origin (pt 1880 -1604)))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 2400 -900)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 2400 -1700)))))
+(portImplementation X_3 (connectLocation (figure GRAPHIC (dot (pt 2400 1500)))))
+(portImplementation X_4 (connectLocation (figure GRAPHIC (dot (pt 2400 700)))))
+(portImplementation X_5 (connectLocation (figure GRAPHIC (dot (pt 2400 -100)))))
+(portImplementation X_6 (connectLocation (figure GRAPHIC (dot (pt -2300 -900)))))
+(portImplementation X_7 (connectLocation (figure GRAPHIC (dot (pt -2300 -1700)))))
+(portImplementation X_8 (connectLocation (figure GRAPHIC (dot (pt -2300 -100)))))
+(portImplementation X_9 (connectLocation (figure GRAPHIC (dot (pt -2300 700)))))
+(portImplementation X_10 (connectLocation (figure GRAPHIC (dot (pt -2300 1500)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 2304))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 0 1980))))))))
+(cell
+X_R840
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "0R"))
+(designator "R840")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 424 100) (pt 360 250) (pt 238 -50) (pt 114 250) (pt -14 -50) (pt -138 250) (pt -260 -50) (pt -324 100))))
+(figure GRAPHIC (path (pointList (pt -700 100) (pt -324 100))))
+(figure GRAPHIC (path (pointList (pt 800 100) (pt 424 100))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -700 100)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 800 100)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 50 812))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 50 514))))))))
+(cell
+X_R841
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "0R"))
+(designator "R841")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 424 0) (pt 360 150) (pt 238 -150) (pt 114 150) (pt -14 -150) (pt -138 150) (pt -260 -150) (pt -324 0))))
+(figure GRAPHIC (path (pointList (pt -700 0) (pt -324 0))))
+(figure GRAPHIC (path (pointList (pt 800 0) (pt 424 0))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -700 0)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 800 0)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERCENTER) (origin (pt 50 774))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERCENTER) (origin (pt 50 476))))))))
+(cell
+X_C841
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "1n [DNP]"))
+(designator "C841")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -436 162) (pt 236 162))))
+(figure GRAPHIC (path (pointList (pt -436 -62) (pt 236 -62))))
+(figure GRAPHIC (path (pointList (pt -100 800) (pt -100 162))))
+(figure GRAPHIC (path (pointList (pt -100 -700) (pt -100 -62))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt -100 800)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt -100 -700)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERRIGHT) (origin (pt -412 200))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERRIGHT) (origin (pt -412 -100))))))))
+(cell
+X_C840
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "100n"))
+(designator "C840")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_C842
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "1u"))
+(designator "C842")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt -336 62) (pt 336 62))))
+(figure GRAPHIC (path (pointList (pt -336 -162) (pt 336 -162))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 62))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -162))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+X_R842
+(cellType GENERIC)
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "10k"))
+(designator "R842")
+(port (rename X_1 "1") (direction INOUT) (designator "1") (property (rename X_PinName "PinName") (string "1")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(port (rename X_2 "2") (direction INOUT) (designator "2") (property (rename X_PinName "PinName") (string "2")) (property (rename X_KiCadPinType "KiCadPinType") (string "passive")))
+(symbol
+(figure GRAPHIC (path (pointList (pt 0 -424) (pt 150 -360) (pt -150 -238) (pt 150 -114) (pt -150 14) (pt 150 138) (pt -150 260) (pt 0 324))))
+(figure GRAPHIC (path (pointList (pt 0 700) (pt 0 324))))
+(figure GRAPHIC (path (pointList (pt 0 -800) (pt 0 -424))))
+(portImplementation X_1 (connectLocation (figure GRAPHIC (dot (pt 0 700)))))
+(portImplementation X_2 (connectLocation (figure GRAPHIC (dot (pt 0 -800)))))
+(keywordDisplay designator (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 100))))
+(propertyDisplay X_Value (display S62_TEXT (justify CENTERLEFT) (origin (pt 376 -200))))))))
+(cell
+R2_POWER_GND
+(cellType GENERIC)
+(property ORCADVIEWTYPE (string "GLOBAL_SYMBOL"))
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "GND"))
+(port P (direction INOUT) (designator "1") (property PinName (string "GND")) (property IMPLICITPORTCLASS (string "GND") (owner "Schematic_TSC")))
+(symbol
+(portImplementation P (connectLocation (figure GRAPHIC (dot (pt 0 0)))))
+(figure GRAPHIC (path (pointList (pt 0 0) (pt 0 -200))))
+(figure GRAPHIC (path (pointList (pt -200 -200) (pt 200 -200))))
+(figure GRAPHIC (path (pointList (pt -130 -300) (pt 130 -300))))
+(figure GRAPHIC (path (pointList (pt -50 -400) (pt 50 -400))))
+(propertyDisplay X_Value (display POWER_TEXT (justify CENTERLEFT) (origin (pt 340 -200))))))))
+(cell
+R2_POWER_GND_F
+(cellType GENERIC)
+(property ORCADVIEWTYPE (string "GLOBAL_SYMBOL"))
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "GND_F"))
+(port P (direction INOUT) (designator "1") (property PinName (string "GND_F")) (property IMPLICITPORTCLASS (string "GND_F") (owner "Schematic_TSC")))
+(symbol
+(portImplementation P (connectLocation (figure GRAPHIC (dot (pt 0 0)))))
+(figure GRAPHIC (path (pointList (pt 0 0) (pt 0 -200))))
+(figure GRAPHIC (path (pointList (pt -200 -200) (pt 200 -200))))
+(figure GRAPHIC (path (pointList (pt -130 -300) (pt 130 -300))))
+(figure GRAPHIC (path (pointList (pt -50 -400) (pt 50 -400))))
+(propertyDisplay X_Value (display POWER_TEXT (justify CENTERLEFT) (origin (pt 340 -200))))))))
+(cell
+R2_POWER_USB_GND
+(cellType GENERIC)
+(property ORCADVIEWTYPE (string "GLOBAL_SYMBOL"))
+(view
+NORMAL
+(viewType SCHEMATIC)
+(interface
+(property (rename X_Value "Value") (string "USB_GND"))
+(port P (direction INOUT) (designator "1") (property PinName (string "USB_GND")) (property IMPLICITPORTCLASS (string "USB_GND") (owner "Schematic_TSC")))
+(symbol
+(portImplementation P (connectLocation (figure GRAPHIC (dot (pt 0 0)))))
+(figure GRAPHIC (path (pointList (pt 0 0) (pt 0 -200))))
+(figure GRAPHIC (path (pointList (pt -200 -200) (pt 200 -200))))
+(figure GRAPHIC (path (pointList (pt -130 -300) (pt 130 -300))))
+(figure GRAPHIC (path (pointList (pt -50 -400) (pt 50 -400))))
+(propertyDisplay X_Value (display POWER_TEXT (justify CENTERLEFT) (origin (pt 340 -200))))))))
+(cell
+X_P09_VGL
+(cellType GENERIC)
+(view
+SCHEMATIC
+(viewType SCHEMATIC)
+(interface)
+(contents
+(page
+X_P09_VGL
+(commentGraphics (annotate (stringDisplay "09 / Floating power + isolated I2C + VGL1 / VGL2" (display TEXT (justify CENTERLEFT) (origin (pt 794 -602))))))
+(pageSize (rectangle (pt 0 -33100) (pt 46800 0)))
+(commentGraphics (annotate (stringDisplay "FLOATING POWER / GND_F" (display S62_TEXT (justify CENTERLEFT) (origin (pt 1190 -2208))))))
+(commentGraphics (annotate (stringDisplay "I2C ISOLATION" (display S62_TEXT (justify CENTERLEFT) (origin (pt 24250 -2208))))))
+(commentGraphics (annotate (stringDisplay "VGL1 / POLLING" (display S62_TEXT (justify CENTERLEFT) (origin (pt 1190 -17232))))))
+(commentGraphics (annotate (stringDisplay "VGL2 / POLLING" (display S62_TEXT (justify CENTERLEFT) (origin (pt 24250 -17232))))))
+(instance
+X_U800
+(viewRef NORMAL (cellRef X_U800))
+(transform (orientation R0) (origin (pt 9200 -6300)))
+(designator "U800")
+(property (rename X_Value "Value") (string "RFM-0505S"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "U800"))
+(property (rename X_MPN "MPN") (string "RFM-0505S"))
+(property (rename X_SourceFootprint "SourceFootprint") (string ""))
+(property (rename X_Manufacturer "Manufacturer") (string "RECOM"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C800
+(viewRef NORMAL (cellRef X_C800))
+(transform (orientation R0) (origin (pt 2000 -4800)))
+(designator "C800")
+(property (rename X_Value "Value") (string "10u"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C800"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_1210_3225Metric"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C801
+(viewRef NORMAL (cellRef X_C801))
+(transform (orientation R0) (origin (pt 4300 -4800)))
+(designator "C801")
+(property (rename X_Value "Value") (string "100n"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C801"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_R800
+(viewRef NORMAL (cellRef X_R800))
+(transform (orientation R0) (origin (pt 12600 -7000)))
+(designator "R800")
+(property (rename X_Value "Value") (string "220R"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R800"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_2512_6332Metric"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_NT800
+(viewRef NORMAL (cellRef X_NT800))
+(transform (orientation R0) (origin (pt 10000 -9500)))
+(designator "NT800")
+(property (rename X_Value "Value") (string "NET_TIE"))
+(property (rename X_Population "Population") (string "VIRTUAL"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "NT800"))
+(property (rename X_MPN "MPN") (string "N/A"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:NetTie-2_SMD_Pad0.5mm"))
+(property (rename X_Manufacturer "Manufacturer") (string "N/A"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_U810
+(viewRef NORMAL (cellRef X_U810))
+(transform (orientation R0) (origin (pt 17800 -12400)))
+(designator "U810")
+(property (rename X_Value "Value") (string "TPS7A1633DGNR"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "U810"))
+(property (rename X_MPN "MPN") (string "TPS7A1633DGNR"))
+(property (rename X_SourceFootprint "SourceFootprint") (string ""))
+(property (rename X_Manufacturer "Manufacturer") (string "Texas Instruments"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C810
+(viewRef NORMAL (cellRef X_C810))
+(transform (orientation R0) (origin (pt 1900 -12600)))
+(designator "C810")
+(property (rename X_Value "Value") (string "22u"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C810"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_1210_3225Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C811
+(viewRef NORMAL (cellRef X_C811))
+(transform (orientation R0) (origin (pt 4400 -12600)))
+(designator "C811")
+(property (rename X_Value "Value") (string "100n"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C811"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C812
+(viewRef NORMAL (cellRef X_C812))
+(transform (orientation R0) (origin (pt 7700 -12600)))
+(designator "C812")
+(property (rename X_Value "Value") (string "22u"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C812"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_1210_3225Metric"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C813
+(viewRef NORMAL (cellRef X_C813))
+(transform (orientation R0) (origin (pt 10300 -12600)))
+(designator "C813")
+(property (rename X_Value "Value") (string "100n"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C813"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_R810
+(viewRef NORMAL (cellRef X_R810))
+(transform (orientation R0) (origin (pt 12700 -13300)))
+(designator "R810")
+(property (rename X_Value "Value") (string "10k"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R810"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_U830
+(viewRef NORMAL (cellRef X_U830))
+(transform (orientation R0) (origin (pt 33500 -10200)))
+(designator "U830")
+(property (rename X_Value "Value") (string "ISO1641DWR"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "U830"))
+(property (rename X_MPN "MPN") (string "ISO1641DWR"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:SOIC-16W_7.5x10.3mm_P1.27mm"))
+(property (rename X_Manufacturer "Manufacturer") (string "Texas Instruments"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C830
+(viewRef NORMAL (cellRef X_C830))
+(transform (orientation R0) (origin (pt 25200 -4300)))
+(designator "C830")
+(property (rename X_Value "Value") (string "100n"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C830"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C831
+(viewRef NORMAL (cellRef X_C831))
+(transform (orientation R0) (origin (pt 27600 -4300)))
+(designator "C831")
+(property (rename X_Value "Value") (string "1u"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C831"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C832
+(viewRef NORMAL (cellRef X_C832))
+(transform (orientation R0) (origin (pt 37800 -4300)))
+(designator "C832")
+(property (rename X_Value "Value") (string "100n"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C832"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C833
+(viewRef NORMAL (cellRef X_C833))
+(transform (orientation R0) (origin (pt 40300 -4300)))
+(designator "C833")
+(property (rename X_Value "Value") (string "1u"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C833"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_R830
+(viewRef NORMAL (cellRef X_R830))
+(transform (orientation R0) (origin (pt 26300 -7100)))
+(designator "R830")
+(property (rename X_Value "Value") (string "2.2k"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R830"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_R831
+(viewRef NORMAL (cellRef X_R831))
+(transform (orientation R0) (origin (pt 29400 -7100)))
+(designator "R831")
+(property (rename X_Value "Value") (string "2.2k"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R831"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_R832
+(viewRef NORMAL (cellRef X_R832))
+(transform (orientation R0) (origin (pt 37700 -7100)))
+(designator "R832")
+(property (rename X_Value "Value") (string "2.2k"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R832"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_R833
+(viewRef NORMAL (cellRef X_R833))
+(transform (orientation R0) (origin (pt 41000 -7100)))
+(designator "R833")
+(property (rename X_Value "Value") (string "2.2k"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R833"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_R807
+(viewRef NORMAL (cellRef X_R807))
+(transform (orientation R0) (origin (pt 7500 -19300)))
+(designator "R807")
+(property (rename X_Value "Value") (string "20R"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R807"))
+(property (rename X_MPN "MPN") (string "RT1206BRD0720RL"))
+(property (rename X_SourceFootprint "SourceFootprint") (string ""))
+(property (rename X_Manufacturer "Manufacturer") (string "YAGEO"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_U820
+(viewRef NORMAL (cellRef X_U820))
+(transform (orientation R0) (origin (pt 13900 -23500)))
+(designator "U820")
+(property (rename X_Value "Value") (string "INA228AIDGSR"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "U820"))
+(property (rename X_MPN "MPN") (string "INA228AIDGSR"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:VSSOP-10_3x3mm_P0.5mm"))
+(property (rename X_Manufacturer "Manufacturer") (string "Texas Instruments"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_R820
+(viewRef NORMAL (cellRef X_R820))
+(transform (orientation R0) (origin (pt 8200 -22100)))
+(designator "R820")
+(property (rename X_Value "Value") (string "0R"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R820"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_R821
+(viewRef NORMAL (cellRef X_R821))
+(transform (orientation R0) (origin (pt 8200 -22800)))
+(designator "R821")
+(property (rename X_Value "Value") (string "0R"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R821"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_C821
+(viewRef NORMAL (cellRef X_C821))
+(transform (orientation R0) (origin (pt 10300 -24200)))
+(designator "C821")
+(property (rename X_Value "Value") (string "1n [DNP]"))
+(property (rename X_Population "Population") (string "DNP"))
+(property (rename X_DNP "DNP") (string "yes"))
+(property (rename X_SourceReference "SourceReference") (string "C821"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C820
+(viewRef NORMAL (cellRef X_C820))
+(transform (orientation R0) (origin (pt 8200 -27600)))
+(designator "C820")
+(property (rename X_Value "Value") (string "100n"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C820"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C822
+(viewRef NORMAL (cellRef X_C822))
+(transform (orientation R0) (origin (pt 10800 -27600)))
+(designator "C822")
+(property (rename X_Value "Value") (string "1u"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C822"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_R822
+(viewRef NORMAL (cellRef X_R822))
+(transform (orientation R0) (origin (pt 17700 -20300)))
+(designator "R822")
+(property (rename X_Value "Value") (string "10k"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R822"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_R847
+(viewRef NORMAL (cellRef X_R847))
+(transform (orientation R0) (origin (pt 30500 -19300)))
+(designator "R847")
+(property (rename X_Value "Value") (string "20R"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R847"))
+(property (rename X_MPN "MPN") (string "RT1206BRD0720RL"))
+(property (rename X_SourceFootprint "SourceFootprint") (string ""))
+(property (rename X_Manufacturer "Manufacturer") (string "YAGEO"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_U840
+(viewRef NORMAL (cellRef X_U840))
+(transform (orientation R0) (origin (pt 36900 -23500)))
+(designator "U840")
+(property (rename X_Value "Value") (string "INA228AIDGSR"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "U840"))
+(property (rename X_MPN "MPN") (string "INA228AIDGSR"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:VSSOP-10_3x3mm_P0.5mm"))
+(property (rename X_Manufacturer "Manufacturer") (string "Texas Instruments"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_R840
+(viewRef NORMAL (cellRef X_R840))
+(transform (orientation R0) (origin (pt 31200 -22100)))
+(designator "R840")
+(property (rename X_Value "Value") (string "0R"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R840"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_R841
+(viewRef NORMAL (cellRef X_R841))
+(transform (orientation R0) (origin (pt 31200 -22800)))
+(designator "R841")
+(property (rename X_Value "Value") (string "0R"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R841"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(instance
+X_C841
+(viewRef NORMAL (cellRef X_C841))
+(transform (orientation R0) (origin (pt 33300 -24200)))
+(designator "C841")
+(property (rename X_Value "Value") (string "1n [DNP]"))
+(property (rename X_Population "Population") (string "DNP"))
+(property (rename X_DNP "DNP") (string "yes"))
+(property (rename X_SourceReference "SourceReference") (string "C841"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C840
+(viewRef NORMAL (cellRef X_C840))
+(transform (orientation R0) (origin (pt 31200 -27600)))
+(designator "C840")
+(property (rename X_Value "Value") (string "100n"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C840"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_C842
+(viewRef NORMAL (cellRef X_C842))
+(transform (orientation R0) (origin (pt 33800 -27600)))
+(designator "C842")
+(property (rename X_Value "Value") (string "1u"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "C842"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:C_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED")))
+(instance
+X_R842
+(viewRef NORMAL (cellRef X_R842))
+(transform (orientation R0) (origin (pt 40700 -20300)))
+(designator "R842")
+(property (rename X_Value "Value") (string "10k"))
+(property (rename X_Population "Population") (string "FIT"))
+(property (rename X_DNP "DNP") (string "no"))
+(property (rename X_SourceReference "SourceReference") (string "R842"))
+(property (rename X_SourceFootprint "SourceFootprint") (string "DDI_Verified:R_0603_1608Metric"))
+(property (rename X_Note "Note") (string ""))
+(property (rename X_DesignStatus "DesignStatus") (string "SCHEMATIC REVIEW - NOT RELEASED"))
+(property (rename X_SymbolStyle "SymbolStyle") (string "ANSI_ZIGZAG")))
+(net
+(rename X_AUX_5V (stringDisplay "AUX_5V" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 2000 -3500))) (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 4300 -3500)))))
+(joined (portRef X_2 (instanceRef X_U800)) (portRef X_1 (instanceRef X_C800)) (portRef X_1 (instanceRef X_C801)))
+(figure WIRE (path (pointList (pt 6900 -5700) (pt 7200 -5700))))
+(figure WIRE (path (pointList (pt 2000 -3600) (pt 2000 -4100))))
+(figure WIRE (path (pointList (pt 4300 -3600) (pt 4300 -4100))))
+(figure WIRE (path (pointList (pt 2000 -3600) (pt 4300 -3600))))
+(figure WIRE (path (pointList (pt 2000 -4100) (pt 2000 -3600) (pt 4300 -3600) (pt 6500 -3600) (pt 6500 -5700) (pt 6900 -5700))))
+(figure WIRE (dot (pt 4300 -3600)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "AUX_5V")))
+(net
+(rename X_GND (stringDisplay "GND"))
+(joined
+(portRef X_1 (instanceRef X_U800))
+(portRef X_2 (instanceRef X_C800))
+(portRef X_2 (instanceRef X_C801))
+(portRef X_1 (instanceRef X_U830))
+(portRef X_7 (instanceRef X_U830))
+(portRef X_2 (instanceRef X_C830))
+(portRef X_2 (instanceRef X_C831))
+(portRef X_8 (instanceRef X_U820))
+(portRef X_8 (instanceRef X_U840))
+(portRef P (instanceRef PWR_P09_VGL_GND_01))
+(portRef P (instanceRef PWR_P09_VGL_GND_02))
+(portRef P (instanceRef PWR_P09_VGL_GND_03))
+(portRef P (instanceRef PWR_P09_VGL_GND_04))
+(portRef P (instanceRef PWR_P09_VGL_GND_05))
+(portRef P (instanceRef PWR_P09_VGL_GND_06))
+(portRef P (instanceRef PWR_P09_VGL_GND_07))
+(portRef P (instanceRef PWR_P09_VGL_GND_08)))
+(figure WIRE (path (pointList (pt 6900 -6900) (pt 7200 -6900))))
+(figure WIRE (path (pointList (pt 2000 -5600) (pt 2000 -5800))))
+(figure WIRE (path (pointList (pt 4300 -5600) (pt 4300 -5800))))
+(figure WIRE (path (pointList (pt 6900 -6900) (pt 6900 -7200))))
+(figure WIRE (path (pointList (pt 25200 -5100) (pt 25200 -5300))))
+(figure WIRE (path (pointList (pt 27600 -5100) (pt 27600 -5300))))
+(figure WIRE (path (pointList (pt 31000 -10200) (pt 31000 -10300) (pt 31000 -10400))))
+(figure WIRE (path (pointList (pt 31000 -10100) (pt 31000 -10200))))
+(figure WIRE (path (pointList (pt 31000 -10300) (pt 31000 -10200))))
+(figure WIRE (path (pointList (pt 11600 -23600) (pt 12000 -23600))))
+(figure WIRE (path (pointList (pt 11600 -23600) (pt 11600 -23800))))
+(figure WIRE (path (pointList (pt 34600 -23600) (pt 35000 -23600))))
+(figure WIRE (path (pointList (pt 34600 -23600) (pt 34600 -23800))))
+(figure WIRE (dot (pt 4300 -5800)))
+(figure WIRE (dot (pt 2000 -5800)))
+(figure WIRE (dot (pt 25200 -5300)))
+(figure WIRE (dot (pt 34600 -23800)))
+(figure WIRE (dot (pt 31000 -10200)))
+(figure WIRE (dot (pt 11600 -23800)))
+(figure WIRE (dot (pt 27600 -5300)))
+(figure WIRE (dot (pt 31000 -10400)))
+(figure WIRE (dot (pt 6900 -7200)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "GND"))
+(figure WIRE (path (pointList (pt 31100 -10100) (pt 31000 -10100))))
+(figure WIRE (dot (pt 31000 -10100)))
+(figure WIRE (path (pointList (pt 31100 -10300) (pt 31000 -10300))))
+(figure WIRE (dot (pt 31000 -10300))))
+(net
+(rename
+X_RAW_5V_F
+(stringDisplay
+"RAW_5V_F"
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 1900 -11200)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 4400 -11200)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 14000 -11600)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 14000 -11100)))))
+(joined
+(portRef X_4 (instanceRef X_U800))
+(portRef X_1 (instanceRef X_R800))
+(portRef X_8 (instanceRef X_U810))
+(portRef X_5 (instanceRef X_U810))
+(portRef X_1 (instanceRef X_C810))
+(portRef X_1 (instanceRef X_C811)))
+(figure WIRE (path (pointList (pt 11300 -5700) (pt 11000 -5700))))
+(figure WIRE (path (pointList (pt 11300 -5700) (pt 12600 -5700) (pt 12600 -6200))))
+(figure WIRE (path (pointList (pt 14300 -11200) (pt 14700 -11200))))
+(figure WIRE (path (pointList (pt 14300 -11700) (pt 14700 -11700))))
+(figure WIRE (path (pointList (pt 1900 -11300) (pt 1900 -11800))))
+(figure WIRE (path (pointList (pt 4400 -11300) (pt 4400 -11800))))
+(figure WIRE (path (pointList (pt 1900 -11300) (pt 4400 -11300))))
+(figure WIRE (path (pointList (pt 14300 -11700) (pt 14000 -11700))))
+(figure WIRE (path (pointList (pt 14300 -11200) (pt 14000 -11200))))
+(figure WIRE (path (pointList (pt 11300 -5700) (pt 12600 -5700) (pt 13600 -5700) (pt 13600 -10500) (pt 13600 -11200) (pt 13800 -11200) (pt 14000 -11200) (pt 14300 -11200))))
+(figure WIRE (path (pointList (pt 13600 -11200) (pt 13800 -11200) (pt 13800 -11700) (pt 14000 -11700) (pt 14300 -11700))))
+(figure WIRE (path (pointList (pt 4400 -11300) (pt 5100 -11300) (pt 5100 -10500) (pt 13600 -10500))))
+(figure WIRE (dot (pt 13600 -10500)))
+(figure WIRE (dot (pt 12600 -5700)))
+(figure WIRE (dot (pt 4400 -11300)))
+(figure WIRE (dot (pt 13800 -11200)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "RAW_5V_F")))
+(net
+(rename X_GND_F (stringDisplay "GND_F"))
+(joined
+(portRef X_3 (instanceRef X_U800))
+(portRef X_2 (instanceRef X_R800))
+(portRef X_2 (instanceRef X_NT800))
+(portRef X_4 (instanceRef X_U810))
+(portRef X_9 (instanceRef X_U810))
+(portRef X_2 (instanceRef X_C810))
+(portRef X_2 (instanceRef X_C811))
+(portRef X_2 (instanceRef X_C812))
+(portRef X_2 (instanceRef X_C813))
+(portRef X_9 (instanceRef X_U830))
+(portRef X_16 (instanceRef X_U830))
+(portRef X_2 (instanceRef X_C832))
+(portRef X_2 (instanceRef X_C833))
+(portRef X_7 (instanceRef X_U820))
+(portRef X_1 (instanceRef X_U820))
+(portRef X_2 (instanceRef X_U820))
+(portRef X_2 (instanceRef X_C820))
+(portRef X_2 (instanceRef X_C822))
+(portRef X_7 (instanceRef X_U840))
+(portRef X_1 (instanceRef X_U840))
+(portRef X_2 (instanceRef X_C840))
+(portRef X_2 (instanceRef X_C842))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_01))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_02))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_03))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_04))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_05))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_06))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_07))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_08))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_09))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_10))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_11))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_12))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_13))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_14))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_15))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_16))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_17))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_18))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_19))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_20))
+(portRef P (instanceRef PWR_P09_VGL_GND_F_21)))
+(figure WIRE (path (pointList (pt 11300 -6900) (pt 11000 -6900))))
+(figure WIRE (path (pointList (pt 12600 -7700) (pt 12600 -8000))))
+(figure WIRE (path (pointList (pt 10700 -9500) (pt 10700 -9800))))
+(figure WIRE (path (pointList (pt 11300 -6900) (pt 11300 -7200))))
+(figure WIRE (path (pointList (pt 18900 -12200) (pt 18400 -12200))))
+(figure WIRE (path (pointList (pt 18900 -12900) (pt 18400 -12900))))
+(figure WIRE (path (pointList (pt 1900 -13300) (pt 1900 -13500))))
+(figure WIRE (path (pointList (pt 4400 -13300) (pt 4400 -13500))))
+(figure WIRE (path (pointList (pt 7700 -13300) (pt 7700 -13500))))
+(figure WIRE (path (pointList (pt 10300 -13300) (pt 10300 -13500))))
+(figure WIRE (path (pointList (pt 18900 -12200) (pt 18900 -12500))))
+(figure WIRE (path (pointList (pt 18600 -12500) (pt 18900 -12500) (pt 19200 -12500))))
+(figure WIRE (path (pointList (pt 18700 -12600) (pt 19100 -12600))))
+(figure WIRE (path (pointList (pt 18800 -12800) (pt 19000 -12800))))
+(figure WIRE (path (pointList (pt 18900 -12900) (pt 18900 -13000))))
+(figure WIRE (path (pointList (pt 37800 -5100) (pt 37800 -5300))))
+(figure WIRE (path (pointList (pt 40300 -5100) (pt 40300 -5300))))
+(figure WIRE (path (pointList (pt 36000 -10200) (pt 36000 -10300) (pt 36000 -10400))))
+(figure WIRE (path (pointList (pt 36000 -10100) (pt 36000 -10200))))
+(figure WIRE (path (pointList (pt 36000 -10300) (pt 36000 -10200))))
+(figure WIRE (path (pointList (pt 11600 -25200) (pt 12000 -25200))))
+(figure WIRE (path (pointList (pt 16300 -24400) (pt 15900 -24400))))
+(figure WIRE (path (pointList (pt 16300 -25200) (pt 15900 -25200))))
+(figure WIRE (path (pointList (pt 11600 -25200) (pt 11600 -25400))))
+(figure WIRE (path (pointList (pt 8200 -28400) (pt 8200 -28600))))
+(figure WIRE (path (pointList (pt 10800 -28400) (pt 10800 -28600))))
+(figure WIRE (path (pointList (pt 16300 -24400) (pt 16300 -24600))))
+(figure WIRE (path (pointList (pt 16300 -25200) (pt 16300 -25400))))
+(figure WIRE (path (pointList (pt 34600 -25200) (pt 35000 -25200))))
+(figure WIRE (path (pointList (pt 39300 -24400) (pt 38900 -24400))))
+(figure WIRE (path (pointList (pt 34600 -25200) (pt 34600 -25400))))
+(figure WIRE (path (pointList (pt 31200 -28400) (pt 31200 -28600))))
+(figure WIRE (path (pointList (pt 33800 -28400) (pt 33800 -28600))))
+(figure WIRE (path (pointList (pt 39300 -24400) (pt 39300 -24600))))
+(figure WIRE (dot (pt 10800 -28600)))
+(figure WIRE (dot (pt 31200 -28600)))
+(figure WIRE (dot (pt 16300 -25400)))
+(figure WIRE (dot (pt 33800 -28600)))
+(figure WIRE (dot (pt 40300 -5300)))
+(figure WIRE (dot (pt 36000 -10200)))
+(figure WIRE (dot (pt 18900 -12500)))
+(figure WIRE (dot (pt 36000 -10400)))
+(figure WIRE (dot (pt 16300 -24600)))
+(figure WIRE (dot (pt 7700 -13500)))
+(figure WIRE (dot (pt 11600 -25400)))
+(figure WIRE (dot (pt 37800 -5300)))
+(figure WIRE (dot (pt 4400 -13500)))
+(figure WIRE (dot (pt 39300 -24600)))
+(figure WIRE (dot (pt 12600 -8000)))
+(figure WIRE (dot (pt 1900 -13500)))
+(figure WIRE (dot (pt 18900 -13000)))
+(figure WIRE (dot (pt 34600 -25400)))
+(figure WIRE (dot (pt 10700 -9800)))
+(figure WIRE (dot (pt 8200 -28600)))
+(figure WIRE (dot (pt 10300 -13500)))
+(figure WIRE (dot (pt 11300 -7200)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "GND_F"))
+(figure WIRE (path (pointList (pt 35900 -10100) (pt 36000 -10100))))
+(figure WIRE (dot (pt 36000 -10100)))
+(figure WIRE (path (pointList (pt 35900 -10300) (pt 36000 -10300))))
+(figure WIRE (dot (pt 36000 -10300))))
+(net
+(rename
+X_VGL_SRC
+(stringDisplay
+"VGL_SRC"
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 8500 -9400)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 5900 -18900)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 28900 -18900)))))
+(joined (portRef X_1 (instanceRef X_NT800)) (portRef X_1 (instanceRef X_R807)) (portRef X_1 (instanceRef X_R847)))
+(figure WIRE (path (pointList (pt 9300 -9500) (pt 8500 -9500))))
+(figure WIRE (path (pointList (pt 6800 -19000) (pt 5900 -19000))))
+(figure WIRE (path (pointList (pt 29800 -19000) (pt 28900 -19000))))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "VGL_SRC")))
+(net
+(rename
+X_F_3V3
+(stringDisplay
+"F_3V3"
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 7700 -11200)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 10300 -11200)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 12500 -12500)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 19300 -11100)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 37800 -3000)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 40300 -3000)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 37400 -6200)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 40800 -6200)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 36300 -7700)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 8200 -26300)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 10800 -26300)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 11000 -24300)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 17400 -19500)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 31200 -26300)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 33800 -26300)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 34000 -24300)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 40400 -19500)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 39700 -25100)))))
+(joined
+(portRef X_1 (instanceRef X_U810))
+(portRef X_1 (instanceRef X_C812))
+(portRef X_1 (instanceRef X_C813))
+(portRef X_1 (instanceRef X_R810))
+(portRef X_14 (instanceRef X_U830))
+(portRef X_1 (instanceRef X_C832))
+(portRef X_1 (instanceRef X_C833))
+(portRef X_1 (instanceRef X_R832))
+(portRef X_1 (instanceRef X_R833))
+(portRef X_6 (instanceRef X_U820))
+(portRef X_1 (instanceRef X_C820))
+(portRef X_1 (instanceRef X_C822))
+(portRef X_1 (instanceRef X_R822))
+(portRef X_6 (instanceRef X_U840))
+(portRef X_2 (instanceRef X_U840))
+(portRef X_1 (instanceRef X_C840))
+(portRef X_1 (instanceRef X_C842))
+(portRef X_1 (instanceRef X_R842)))
+(figure WIRE (path (pointList (pt 18900 -11200) (pt 18400 -11200))))
+(figure WIRE (path (pointList (pt 7700 -11300) (pt 7700 -11800))))
+(figure WIRE (path (pointList (pt 10300 -11300) (pt 10300 -11800))))
+(figure WIRE (path (pointList (pt 7700 -11300) (pt 10300 -11300))))
+(figure WIRE (path (pointList (pt 12700 -12600) (pt 12500 -12600))))
+(figure WIRE (path (pointList (pt 18900 -11200) (pt 19300 -11200))))
+(figure WIRE (path (pointList (pt 18900 -11200) (pt 19300 -11200) (pt 19400 -11200) (pt 19400 -9300) (pt 11200 -9300) (pt 11200 -11300) (pt 10300 -11300))))
+(figure WIRE (path (pointList (pt 36000 -7800) (pt 35600 -7800))))
+(figure WIRE (path (pointList (pt 37800 -3100) (pt 37800 -3600))))
+(figure WIRE (path (pointList (pt 40300 -3100) (pt 40300 -3600))))
+(figure WIRE (path (pointList (pt 37800 -3100) (pt 40300 -3100))))
+(figure WIRE (path (pointList (pt 37700 -6300) (pt 37400 -6300))))
+(figure WIRE (path (pointList (pt 41000 -6300) (pt 40800 -6300))))
+(figure WIRE (path (pointList (pt 36000 -7800) (pt 36300 -7800))))
+(figure WIRE (path (pointList (pt 40300 -3600) (pt 40300 -3100) (pt 37800 -3100) (pt 36700 -3100) (pt 36700 -7800) (pt 36300 -7800) (pt 36000 -7800))))
+(figure WIRE (path (pointList (pt 11600 -24400) (pt 12000 -24400))))
+(figure WIRE (path (pointList (pt 8200 -26400) (pt 8200 -26900))))
+(figure WIRE (path (pointList (pt 10800 -26400) (pt 10800 -26900))))
+(figure WIRE (path (pointList (pt 8200 -26400) (pt 10800 -26400))))
+(figure WIRE (path (pointList (pt 11600 -24400) (pt 11200 -24400) (pt 11000 -24400))))
+(figure WIRE (path (pointList (pt 17700 -19600) (pt 17400 -19600))))
+(figure WIRE (path (pointList (pt 10800 -26900) (pt 10800 -26400) (pt 11200 -26400) (pt 11200 -24400) (pt 11600 -24400))))
+(figure WIRE (path (pointList (pt 34600 -24400) (pt 35000 -24400))))
+(figure WIRE (path (pointList (pt 39300 -25200) (pt 38900 -25200))))
+(figure WIRE (path (pointList (pt 31200 -26400) (pt 31200 -26900))))
+(figure WIRE (path (pointList (pt 33800 -26400) (pt 33800 -26900))))
+(figure WIRE (path (pointList (pt 31200 -26400) (pt 33800 -26400))))
+(figure WIRE (path (pointList (pt 34600 -24400) (pt 34200 -24400) (pt 34000 -24400))))
+(figure WIRE (path (pointList (pt 40700 -19600) (pt 40400 -19600))))
+(figure WIRE (path (pointList (pt 39300 -25200) (pt 39700 -25200))))
+(figure WIRE (path (pointList (pt 33800 -26900) (pt 33800 -26400) (pt 34200 -26400) (pt 34200 -24400) (pt 34600 -24400))))
+(figure WIRE (dot (pt 33800 -26400)))
+(figure WIRE (dot (pt 10800 -26400)))
+(figure WIRE (dot (pt 11200 -24400)))
+(figure WIRE (dot (pt 37800 -3100)))
+(figure WIRE (dot (pt 10300 -11300)))
+(figure WIRE (dot (pt 34200 -24400)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "F_3V3")))
+(net
+(rename
+X_PG_F_3V3
+(stringDisplay "PG_F_3V3" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 12500 -13900))) (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 19300 -11600)))))
+(joined (portRef X_3 (instanceRef X_U810)) (portRef X_2 (instanceRef X_R810)))
+(figure WIRE (path (pointList (pt 18900 -11700) (pt 18400 -11700))))
+(figure WIRE (path (pointList (pt 12700 -14000) (pt 12500 -14000))))
+(figure WIRE (path (pointList (pt 18900 -11700) (pt 19300 -11700))))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "PG_F_3V3")))
+(net
+(rename
+X_CTRL_3V3
+(stringDisplay
+"CTRL_3V3"
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 25200 -3000)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 27600 -3000)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 26100 -6200)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 29200 -6200)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 30600 -7700)))))
+(joined (portRef X_3 (instanceRef X_U830)) (portRef X_1 (instanceRef X_C830)) (portRef X_1 (instanceRef X_C831)) (portRef X_1 (instanceRef X_R830)) (portRef X_1 (instanceRef X_R831)))
+(figure WIRE (path (pointList (pt 31000 -7800) (pt 31400 -7800))))
+(figure WIRE (path (pointList (pt 25200 -3100) (pt 25200 -3600))))
+(figure WIRE (path (pointList (pt 27600 -3100) (pt 27600 -3600))))
+(figure WIRE (path (pointList (pt 25200 -3100) (pt 27600 -3100))))
+(figure WIRE (path (pointList (pt 26300 -6300) (pt 26100 -6300))))
+(figure WIRE (path (pointList (pt 29400 -6300) (pt 29200 -6300))))
+(figure WIRE (path (pointList (pt 31000 -7800) (pt 30600 -7800))))
+(figure WIRE (path (pointList (pt 27600 -3600) (pt 27600 -3100) (pt 30200 -3100) (pt 30200 -7800) (pt 30600 -7800) (pt 31000 -7800))))
+(figure WIRE (dot (pt 27600 -3100)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "CTRL_3V3")))
+(net
+(rename X_I2C3_SDA (stringDisplay "I2C3_SDA" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 26000 -8400)))))
+(joined (portRef X_5 (instanceRef X_U830)) (portRef X_2 (instanceRef X_R830)))
+(figure WIRE (path (pointList (pt 31000 -8500) (pt 31400 -8500))))
+(figure WIRE (path (pointList (pt 26300 -7900) (pt 26300 -8500) (pt 31000 -8500))))
+(figure WIRE (path (pointList (pt 26300 -8500) (pt 26000 -8500))))
+(figure WIRE (dot (pt 26300 -8500)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "I2C3_SDA")))
+(net
+(rename X_I2C3_SCL (stringDisplay "I2C3_SCL" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 29100 -9300)))))
+(joined (portRef X_6 (instanceRef X_U830)) (portRef X_2 (instanceRef X_R831)))
+(figure WIRE (path (pointList (pt 31000 -9400) (pt 31400 -9400))))
+(figure WIRE (path (pointList (pt 29400 -7900) (pt 29400 -9400) (pt 31000 -9400))))
+(figure WIRE (path (pointList (pt 29400 -9400) (pt 29100 -9400))))
+(figure WIRE (dot (pt 29400 -9400)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "I2C3_SCL")))
+(net
+(rename
+X_I2C3_SDA_F
+(stringDisplay
+"I2C3_SDA_F"
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 38000 -8400)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 16700 -22700)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 39700 -22700)))))
+(joined (portRef X_12 (instanceRef X_U830)) (portRef X_2 (instanceRef X_R832)) (portRef X_4 (instanceRef X_U820)) (portRef X_4 (instanceRef X_U840)))
+(figure WIRE (path (pointList (pt 36000 -8500) (pt 35600 -8500))))
+(figure WIRE (path (pointList (pt 37700 -7900) (pt 37700 -8500) (pt 36000 -8500))))
+(figure WIRE (path (pointList (pt 37700 -8500) (pt 38000 -8500))))
+(figure WIRE (path (pointList (pt 16300 -22800) (pt 15900 -22800))))
+(figure WIRE (path (pointList (pt 16300 -22800) (pt 16700 -22800))))
+(figure WIRE (path (pointList (pt 39300 -22800) (pt 38900 -22800))))
+(figure WIRE (path (pointList (pt 39300 -22800) (pt 39700 -22800))))
+(figure WIRE (dot (pt 37700 -8500)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "I2C3_SDA_F")))
+(net
+(rename
+X_I2C3_SCL_F
+(stringDisplay
+"I2C3_SCL_F"
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 41300 -9300)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 16700 -23500)))
+(display S62_NETTEXT (justify CENTERLEFT) (origin (pt 39700 -23500)))))
+(joined (portRef X_11 (instanceRef X_U830)) (portRef X_2 (instanceRef X_R833)) (portRef X_5 (instanceRef X_U820)) (portRef X_5 (instanceRef X_U840)))
+(figure WIRE (path (pointList (pt 36000 -9400) (pt 35600 -9400))))
+(figure WIRE (path (pointList (pt 41000 -7900) (pt 41000 -9400) (pt 36000 -9400))))
+(figure WIRE (path (pointList (pt 41000 -9400) (pt 41300 -9400))))
+(figure WIRE (path (pointList (pt 16300 -23600) (pt 15900 -23600))))
+(figure WIRE (path (pointList (pt 16300 -23600) (pt 16700 -23600))))
+(figure WIRE (path (pointList (pt 39300 -23600) (pt 38900 -23600))))
+(figure WIRE (path (pointList (pt 39300 -23600) (pt 39700 -23600))))
+(figure WIRE (dot (pt 41000 -9400)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "I2C3_SCL_F")))
+(net
+(rename X_VGL1_DUT (stringDisplay "VGL1_DUT" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 9100 -18900)))))
+(joined (portRef X_2 (instanceRef X_R807)))
+(figure WIRE (path (pointList (pt 8200 -19000) (pt 9100 -19000))))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "VGL1_DUT")))
+(net
+(rename
+X_VGL1_SNS_SRC
+(stringDisplay "VGL1_SNS_SRC" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 6200 -19700))) (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 7100 -22700)))))
+(joined (portRef X_3 (instanceRef X_R807)) (portRef X_1 (instanceRef X_R821)))
+(figure WIRE (path (pointList (pt 7000 -19800) (pt 6200 -19800))))
+(figure WIRE (path (pointList (pt 7500 -22800) (pt 7100 -22800))))
+(figure WIRE (path (pointList (pt 7000 -19800) (pt 7000 -20800) (pt 5500 -20800) (pt 5500 -22800) (pt 7100 -22800) (pt 7500 -22800))))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "VGL1_SNS_SRC")))
+(net
+(rename
+X_VGL1_SNS_DUT
+(stringDisplay "VGL1_SNS_DUT" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 8800 -19700))) (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 7100 -21900)))))
+(joined (portRef X_4 (instanceRef X_R807)) (portRef X_1 (instanceRef X_R820)))
+(figure WIRE (path (pointList (pt 8000 -19800) (pt 8800 -19800))))
+(figure WIRE (path (pointList (pt 7500 -22000) (pt 7100 -22000))))
+(figure WIRE (path (pointList (pt 8000 -19800) (pt 8000 -20300) (pt 6000 -20300) (pt 6000 -22000) (pt 7100 -22000) (pt 7500 -22000))))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "VGL1_SNS_DUT")))
+(net
+(rename X__B8_INA_VGL1_INA_P (stringDisplay "VGL1_INA_P" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 9000 -21900)))))
+(joined (portRef X_10 (instanceRef X_U820)) (portRef X_2 (instanceRef X_R820)) (portRef X_1 (instanceRef X_C821)))
+(figure WIRE (path (pointList (pt 11600 -22000) (pt 12000 -22000))))
+(figure WIRE (path (pointList (pt 9000 -22000) (pt 10200 -22000) (pt 11600 -22000))))
+(figure WIRE (path (pointList (pt 10200 -23400) (pt 10200 -22000) (pt 11600 -22000))))
+(figure WIRE (dot (pt 10200 -22000)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "/B8_INA/VGL1_INA_P")))
+(net
+(rename X__B8_INA_VGL1_INA_N (stringDisplay "VGL1_INA_N" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 9000 -22700)))))
+(joined (portRef X_9 (instanceRef X_U820)) (portRef X_2 (instanceRef X_R821)) (portRef X_2 (instanceRef X_C821)))
+(figure WIRE (path (pointList (pt 11600 -22800) (pt 12000 -22800))))
+(figure WIRE (path (pointList (pt 9000 -22800) (pt 10700 -22800) (pt 11600 -22800))))
+(figure WIRE (path (pointList (pt 10200 -24900) (pt 10700 -24900) (pt 10700 -22800) (pt 11600 -22800))))
+(figure WIRE (dot (pt 10700 -22800)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "/B8_INA/VGL1_INA_N")))
+(net
+(rename X_ALERT_VGL1_N (stringDisplay "ALERT_VGL1_N" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 18000 -21900)))))
+(joined (portRef X_3 (instanceRef X_U820)) (portRef X_2 (instanceRef X_R822)))
+(figure WIRE (path (pointList (pt 16300 -22000) (pt 15900 -22000))))
+(figure WIRE (path (pointList (pt 17700 -21100) (pt 17700 -22000) (pt 16300 -22000))))
+(figure WIRE (path (pointList (pt 17700 -22000) (pt 18000 -22000))))
+(figure WIRE (dot (pt 17700 -22000)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "ALERT_VGL1_N")))
+(net
+(rename X_VGL2_DUT (stringDisplay "VGL2_DUT" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 32100 -18900)))))
+(joined (portRef X_2 (instanceRef X_R847)))
+(figure WIRE (path (pointList (pt 31200 -19000) (pt 32100 -19000))))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "VGL2_DUT")))
+(net
+(rename
+X_VGL2_SNS_SRC
+(stringDisplay "VGL2_SNS_SRC" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 29300 -19700))) (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 30100 -22700)))))
+(joined (portRef X_3 (instanceRef X_R847)) (portRef X_1 (instanceRef X_R841)))
+(figure WIRE (path (pointList (pt 30000 -19800) (pt 29300 -19800))))
+(figure WIRE (path (pointList (pt 30500 -22800) (pt 30100 -22800))))
+(figure WIRE (path (pointList (pt 30000 -19800) (pt 30000 -20800) (pt 28500 -20800) (pt 28500 -22800) (pt 30100 -22800) (pt 30500 -22800))))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "VGL2_SNS_SRC")))
+(net
+(rename
+X_VGL2_SNS_DUT
+(stringDisplay "VGL2_SNS_DUT" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 31800 -19700))) (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 30100 -21900)))))
+(joined (portRef X_4 (instanceRef X_R847)) (portRef X_1 (instanceRef X_R840)))
+(figure WIRE (path (pointList (pt 31100 -19800) (pt 31800 -19800))))
+(figure WIRE (path (pointList (pt 30500 -22000) (pt 30100 -22000))))
+(figure WIRE (path (pointList (pt 31100 -19800) (pt 31100 -20300) (pt 29000 -20300) (pt 29000 -22000) (pt 30100 -22000) (pt 30500 -22000))))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "VGL2_SNS_DUT")))
+(net
+(rename X__B8_VGL2_VGL2_INA_P (stringDisplay "VGL2_INA_P" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 32000 -21900)))))
+(joined (portRef X_10 (instanceRef X_U840)) (portRef X_2 (instanceRef X_R840)) (portRef X_1 (instanceRef X_C841)))
+(figure WIRE (path (pointList (pt 34600 -22000) (pt 35000 -22000))))
+(figure WIRE (path (pointList (pt 32000 -22000) (pt 33200 -22000) (pt 34600 -22000))))
+(figure WIRE (path (pointList (pt 33200 -23400) (pt 33200 -22000) (pt 34600 -22000))))
+(figure WIRE (dot (pt 33200 -22000)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "/B8_VGL2/VGL2_INA_P")))
+(net
+(rename X__B8_VGL2_VGL2_INA_N (stringDisplay "VGL2_INA_N" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 32000 -22700)))))
+(joined (portRef X_9 (instanceRef X_U840)) (portRef X_2 (instanceRef X_R841)) (portRef X_2 (instanceRef X_C841)))
+(figure WIRE (path (pointList (pt 34600 -22800) (pt 35000 -22800))))
+(figure WIRE (path (pointList (pt 32000 -22800) (pt 33700 -22800) (pt 34600 -22800))))
+(figure WIRE (path (pointList (pt 33200 -24900) (pt 33700 -24900) (pt 33700 -22800) (pt 34600 -22800))))
+(figure WIRE (dot (pt 33700 -22800)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "/B8_VGL2/VGL2_INA_N")))
+(net
+(rename X_ALERT_VGL2_N (stringDisplay "ALERT_VGL2_N" (display S62_NETTEXT (justify CENTERLEFT) (origin (pt 41000 -21900)))))
+(joined (portRef X_3 (instanceRef X_U840)) (portRef X_2 (instanceRef X_R842)))
+(figure WIRE (path (pointList (pt 39300 -22000) (pt 38900 -22000))))
+(figure WIRE (path (pointList (pt 40700 -21100) (pt 40700 -22000) (pt 39300 -22000))))
+(figure WIRE (path (pointList (pt 40700 -22000) (pt 41000 -22000))))
+(figure WIRE (dot (pt 40700 -22000)))
+(property (rename X_SourceNativeNet "SourceNativeNet") (string "ALERT_VGL2_N")))
+(instance
+PWR_P09_VGL_GND_01
+(viewRef NORMAL (cellRef R2_POWER_GND))
+(transform (orientation R0) (origin (pt 2000 -5800)))
+(designator "PWR_P09_VGL_GND_01")
+(property (rename X_Value "Value") (string "GND"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_02
+(viewRef NORMAL (cellRef R2_POWER_GND))
+(transform (orientation R0) (origin (pt 4300 -5800)))
+(designator "PWR_P09_VGL_GND_02")
+(property (rename X_Value "Value") (string "GND"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_03
+(viewRef NORMAL (cellRef R2_POWER_GND))
+(transform (orientation R0) (origin (pt 6900 -7200)))
+(designator "PWR_P09_VGL_GND_03")
+(property (rename X_Value "Value") (string "GND"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_04
+(viewRef NORMAL (cellRef R2_POWER_GND))
+(transform (orientation R0) (origin (pt 11600 -23800)))
+(designator "PWR_P09_VGL_GND_04")
+(property (rename X_Value "Value") (string "GND"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_05
+(viewRef NORMAL (cellRef R2_POWER_GND))
+(transform (orientation R0) (origin (pt 25200 -5300)))
+(designator "PWR_P09_VGL_GND_05")
+(property (rename X_Value "Value") (string "GND"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_06
+(viewRef NORMAL (cellRef R2_POWER_GND))
+(transform (orientation R0) (origin (pt 27600 -5300)))
+(designator "PWR_P09_VGL_GND_06")
+(property (rename X_Value "Value") (string "GND"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_07
+(viewRef NORMAL (cellRef R2_POWER_GND))
+(transform (orientation R0) (origin (pt 31000 -10400)))
+(designator "PWR_P09_VGL_GND_07")
+(property (rename X_Value "Value") (string "GND"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_08
+(viewRef NORMAL (cellRef R2_POWER_GND))
+(transform (orientation R0) (origin (pt 34600 -23800)))
+(designator "PWR_P09_VGL_GND_08")
+(property (rename X_Value "Value") (string "GND"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_01
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 1900 -13500)))
+(designator "PWR_P09_VGL_GND_F_01")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_02
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 4400 -13500)))
+(designator "PWR_P09_VGL_GND_F_02")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_03
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 7700 -13500)))
+(designator "PWR_P09_VGL_GND_F_03")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_04
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 8200 -28600)))
+(designator "PWR_P09_VGL_GND_F_04")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_05
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 10300 -13500)))
+(designator "PWR_P09_VGL_GND_F_05")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_06
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 10700 -9800)))
+(designator "PWR_P09_VGL_GND_F_06")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_07
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 10800 -28600)))
+(designator "PWR_P09_VGL_GND_F_07")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_08
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 11300 -7200)))
+(designator "PWR_P09_VGL_GND_F_08")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_09
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 11600 -25400)))
+(designator "PWR_P09_VGL_GND_F_09")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_10
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 12600 -8000)))
+(designator "PWR_P09_VGL_GND_F_10")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_11
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 16300 -25400)))
+(designator "PWR_P09_VGL_GND_F_11")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_12
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 16300 -24600)))
+(designator "PWR_P09_VGL_GND_F_12")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_13
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R270) (origin (pt 18400 -12200)))
+(designator "PWR_P09_VGL_GND_F_13")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_14
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 18900 -13000)))
+(designator "PWR_P09_VGL_GND_F_14")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_15
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 31200 -28600)))
+(designator "PWR_P09_VGL_GND_F_15")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_16
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 33800 -28600)))
+(designator "PWR_P09_VGL_GND_F_16")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_17
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 34600 -25400)))
+(designator "PWR_P09_VGL_GND_F_17")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_18
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 36000 -10400)))
+(designator "PWR_P09_VGL_GND_F_18")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_19
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 37800 -5300)))
+(designator "PWR_P09_VGL_GND_F_19")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_20
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 39300 -24600)))
+(designator "PWR_P09_VGL_GND_F_20")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(instance
+PWR_P09_VGL_GND_F_21
+(viewRef NORMAL (cellRef R2_POWER_GND_F))
+(transform (orientation R0) (origin (pt 40300 -5300)))
+(designator "PWR_P09_VGL_GND_F_21")
+(property (rename X_Value "Value") (string "GND_F"))
+(property Population (string "VIRTUAL_POWER_SYMBOL"))
+(property SourceRole (string "GLOBAL_SYMBOL_NOT_A_PCB_COMPONENT")))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 18800 -13300) (pt 19000 -13100)))) (figure GRAPHIC (path (pointList (pt 18800 -13100) (pt 19000 -13300)))))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 18800 -13800) (pt 19000 -13600)))) (figure GRAPHIC (path (pointList (pt 18800 -13600) (pt 19000 -13800)))))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 18800 -14300) (pt 19000 -14100)))) (figure GRAPHIC (path (pointList (pt 18800 -14100) (pt 19000 -14300)))))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 30900 -11100) (pt 31100 -10900)))) (figure GRAPHIC (path (pointList (pt 30900 -10900) (pt 31100 -11100)))))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 30900 -11900) (pt 31100 -11700)))) (figure GRAPHIC (path (pointList (pt 30900 -11700) (pt 31100 -11900)))))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 30900 -12800) (pt 31100 -12600)))) (figure GRAPHIC (path (pointList (pt 30900 -12600) (pt 31100 -12800)))))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 35900 -11100) (pt 36100 -10900)))) (figure GRAPHIC (path (pointList (pt 35900 -10900) (pt 36100 -11100)))))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 35900 -11900) (pt 36100 -11700)))) (figure GRAPHIC (path (pointList (pt 35900 -11700) (pt 36100 -11900)))))
+(commentGraphics (figure GRAPHIC (path (pointList (pt 35900 -12800) (pt 36100 -12600)))) (figure GRAPHIC (path (pointList (pt 35900 -12600) (pt 36100 -12800))))))))))
+(design P09_VGL (cellRef X_P09_VGL (libraryRef DDI_CONSOLIDATED))))

@@ -1,0 +1,2804 @@
+{
+  "root_uuid": "a9bd6cee-aef4-589b-8a21-31694bfdda0d",
+  "sheets": {
+    "B1": "e9c78ab5-ab34-558a-82aa-ecaf29192292",
+    "B2": "bf2bc58b-44fe-5161-af36-e2b939c4dbd0",
+    "B3": "3dbb4ea2-54ac-58fb-9853-adef856802a2",
+    "B4": "99862bbe-9615-51da-8c5c-777bded52195",
+    "B5_DIG": "78e8303e-ec4d-5419-ac61-65d2d311f019",
+    "B5_VCI": "eb56dddd-f423-5d55-90cf-a6f08d1e6d7e",
+    "B5_VDDI": "d9f27c0e-db0f-5c2e-9ee5-1c793046ca89",
+    "B6_IO": "08881687-9118-5603-9ab3-503185658c42",
+    "B6_SYS": "81c7ce89-e171-5c6f-bd05-b6f144c3afbe",
+    "B7_AVDDH1": "81b6006e-9b3e-5154-a025-938a17026b06",
+    "B7_AVDDH2": "a90d0a5f-f212-55d5-9924-bc2c9c642590",
+    "B7_VCI": "51303d2e-045d-5f2e-9ef0-494fb59b318d",
+    "B7_VDDI": "7924c83a-bedd-5402-871f-c894e89ec24e",
+    "B7_VDDI_DIG": "507753fd-ee3c-5843-9749-912dc5b5326f",
+    "B7_VGH": "9cc667ec-388e-5a05-9495-a4d3ce83d2f3",
+    "B8_INA": "5c98ec39-ed39-583e-8927-5c42cf2a548d",
+    "B8_ISO": "859e63e0-e4c4-585a-9e36-b7cfa4b88741",
+    "B8_PWR": "97934f17-282f-5833-b3b6-fb42028b0663",
+    "B9": "e84fd163-571a-5559-b3e1-fcd5337d4ca6",
+    "B10_A": "9f740d62-6e36-5fb7-9716-7a202bf5c6ff",
+    "B10_B": "7ca48226-e302-5daa-a84d-26d53bf824f0",
+    "B11_CLOCK": "4b9ca367-7828-524a-bef7-01ba022d10a6",
+    "B11_CORE": "c92148e0-cc1c-54c2-8f01-0b29f9035d5c",
+    "B11_DEBUG": "d50ced4f-1dcb-5a83-845f-4493d4187eb1",
+    "B11_POWER": "c8ec69d0-ce48-54d0-bf96-8a1881017ebf",
+    "B12_CONNECTOR": "8392bcd7-f522-5a93-9e1b-0494ac915427",
+    "B12_ISOLATOR": "84d7daa6-920a-506a-a4e5-8949e71b7b08",
+    "B13": "923cf662-6d3a-53ed-b80f-49883e78ee6b",
+    "B14": "96b57a5a-fede-5cec-9dfe-cdb00745a871",
+    "B15": "84bedaf7-b91d-5f8e-bae9-f54a72484436",
+    "B7_AVDDH2_GM": "16b8f505-a6c6-58d5-98aa-4df69c9374d8",
+    "B7_VGH2": "ab935068-fe15-53e4-8d86-b3796948cbca",
+    "B7_VDDI_LPDP": "adea5ad2-cef2-5d64-bf05-dc3a00bf497f",
+    "B7_VDDI_OSC": "63fbe424-14d6-56a2-98ed-3090be193e03",
+    "B8_VGL2": "43c40bfe-fe14-59ba-b669-0cd434f4fa4a",
+    "B13_I2C": "aa1c489d-e9eb-5390-80d2-9b218c57f40f"
+  },
+  "reference_sheet": {
+    "U100": "B1",
+    "J100": "B1",
+    "C100": "B1",
+    "C104": "B1",
+    "C102": "B1",
+    "C103": "B1",
+    "D100": "B1",
+    "R100": "B1",
+    "R101": "B1",
+    "R102": "B1",
+    "R103": "B1",
+    "R104": "B1",
+    "C101": "B1",
+    "#FLG0100": "B1",
+    "#FLG0101": "B1",
+    "#FLG0102": "B1",
+    "TP1000": "B10_A",
+    "TP1001": "B10_A",
+    "TP1002": "B10_A",
+    "TP1003": "B10_A",
+    "TP1004": "B10_A",
+    "TP1005": "B10_A",
+    "TP1006": "B10_A",
+    "TP1007": "B10_A",
+    "TP1008": "B10_A",
+    "TP1009": "B10_A",
+    "TP1010": "B10_A",
+    "TP1011": "B10_A",
+    "TP1012": "B10_A",
+    "TP1013": "B10_A",
+    "TP1014": "B10_A",
+    "TP1015": "B10_A",
+    "TP1016": "B10_A",
+    "TP1017": "B10_A",
+    "TP1018": "B10_A",
+    "TP1019": "B10_A",
+    "TP1020": "B10_A",
+    "TP1021": "B10_A",
+    "TP1022": "B10_A",
+    "TP1023": "B10_A",
+    "TP1024": "B10_A",
+    "TP1025": "B10_A",
+    "TP1026": "B10_A",
+    "TP1027": "B10_A",
+    "TP1028": "B10_A",
+    "TP1029": "B10_A",
+    "TP1030": "B10_A",
+    "TP1031": "B10_A",
+    "TP1032": "B10_A",
+    "TP1033": "B10_A",
+    "TP1034": "B10_A",
+    "TP1035": "B10_B",
+    "TP1036": "B10_B",
+    "TP1037": "B10_B",
+    "TP1038": "B10_B",
+    "TP1039": "B10_B",
+    "TP1040": "B10_B",
+    "TP1041": "B10_B",
+    "TP1042": "B10_B",
+    "TP1043": "B10_B",
+    "TP1044": "B10_B",
+    "TP1045": "B10_B",
+    "TP1046": "B10_B",
+    "TP1047": "B10_B",
+    "TP1048": "B10_B",
+    "TP1049": "B10_B",
+    "TP1050": "B10_B",
+    "TP1051": "B10_B",
+    "TP1052": "B10_B",
+    "TP1053": "B10_B",
+    "TP1054": "B10_B",
+    "TP1055": "B10_B",
+    "TP1056": "B10_B",
+    "TP1057": "B10_B",
+    "TP1058": "B10_B",
+    "TP1059": "B10_B",
+    "TP1060": "B10_B",
+    "TP1061": "B10_B",
+    "TP1062": "B10_B",
+    "TP1063": "B10_B",
+    "TP1064": "B10_B",
+    "TP1065": "B10_B",
+    "TP1066": "B10_B",
+    "TP1067": "B10_B",
+    "TP1068": "B10_B",
+    "TP1069": "B10_B",
+    "Y1100": "B11_CLOCK",
+    "R1102": "B11_CLOCK",
+    "C1107": "B11_CLOCK",
+    "C1108": "B11_CLOCK",
+    "U1100": "B11_CORE",
+    "J1100": "B11_DEBUG",
+    "R1100": "B11_DEBUG",
+    "C1109": "B11_DEBUG",
+    "SW1100": "B11_DEBUG",
+    "R1104": "B11_DEBUG",
+    "R1105": "B11_DEBUG",
+    "C1100": "B11_POWER",
+    "C1101": "B11_POWER",
+    "C1102": "B11_POWER",
+    "C1103": "B11_POWER",
+    "C1104": "B11_POWER",
+    "R1103": "B11_POWER",
+    "C1105": "B11_POWER",
+    "C1106": "B11_POWER",
+    "#FLG1100": "B11_POWER",
+    "C1110": "B11_POWER",
+    "J1200": "B12_CONNECTOR",
+    "U1201": "B12_CONNECTOR",
+    "R1200": "B12_CONNECTOR",
+    "R1201": "B12_CONNECTOR",
+    "R1206": "B12_CONNECTOR",
+    "C1205": "B12_CONNECTOR",
+    "U1202": "B12_CONNECTOR",
+    "U1203": "B12_CONNECTOR",
+    "U1204": "B12_CONNECTOR",
+    "#FLG1200": "B12_CONNECTOR",
+    "#FLG1201": "B12_CONNECTOR",
+    "U1200": "B12_ISOLATOR",
+    "R1202": "B12_ISOLATOR",
+    "R1203": "B12_ISOLATOR",
+    "R1204": "B12_ISOLATOR",
+    "R1205": "B12_ISOLATOR",
+    "R1207": "B12_ISOLATOR",
+    "C1200": "B12_ISOLATOR",
+    "C1201": "B12_ISOLATOR",
+    "C1202": "B12_ISOLATOR",
+    "C1203": "B12_ISOLATOR",
+    "C1204": "B12_ISOLATOR",
+    "U1300": "B13",
+    "C1300": "B13",
+    "C1301": "B13",
+    "R1300": "B13",
+    "R1302": "B13",
+    "R1304": "B13",
+    "U1310": "B13_I2C",
+    "J1310": "B13_I2C",
+    "J1311": "B13_I2C",
+    "J1312": "B13_I2C",
+    "C1310": "B13_I2C",
+    "C1311": "B13_I2C",
+    "R1310": "B13_I2C",
+    "R1311": "B13_I2C",
+    "R1312": "B13_I2C",
+    "R1313": "B13_I2C",
+    "TP1310": "B13_I2C",
+    "TP1311": "B13_I2C",
+    "J1400": "B14",
+    "J1401": "B14",
+    "J1403": "B14",
+    "J1402": "B14",
+    "J1404": "B14",
+    "R1500": "B15",
+    "D1500": "B15",
+    "R1501": "B15",
+    "D1501": "B15",
+    "R1502": "B15",
+    "D1502": "B15",
+    "H1500": "B15",
+    "H1501": "B15",
+    "H1502": "B15",
+    "H1503": "B15",
+    "LOGO1500": "B15",
+    "TP1500": "B15",
+    "TP1502": "B15",
+    "TP1503": "B15",
+    "TP1504": "B15",
+    "TP1505": "B15",
+    "TP1507": "B15",
+    "TP1508": "B15",
+    "U200": "B2",
+    "L200": "B2",
+    "C200": "B2",
+    "C201": "B2",
+    "C202": "B2",
+    "C203": "B2",
+    "C204": "B2",
+    "R200": "B2",
+    "R201": "B2",
+    "R202": "B2",
+    "R203": "B2",
+    "C205": "B2",
+    "#FLG0200": "B2",
+    "U300": "B3",
+    "L300": "B3",
+    "C300": "B3",
+    "C301": "B3",
+    "C302": "B3",
+    "C303": "B3",
+    "C304": "B3",
+    "R300": "B3",
+    "R301": "B3",
+    "R302": "B3",
+    "R303": "B3",
+    "R304": "B3",
+    "R305": "B3",
+    "C305": "B3",
+    "#FLG0300": "B3",
+    "U400": "B4",
+    "C400": "B4",
+    "C401": "B4",
+    "C402": "B4",
+    "C403": "B4",
+    "C404": "B4",
+    "R400": "B4",
+    "R401": "B4",
+    "R402": "B4",
+    "R404": "B4",
+    "C405": "B4",
+    "C406": "B4",
+    "U500": "B5_DIG",
+    "C500": "B5_DIG",
+    "C502": "B5_DIG",
+    "C503": "B5_DIG",
+    "C504": "B5_DIG",
+    "R507": "B5_DIG",
+    "R500": "B5_DIG",
+    "R502": "B5_DIG",
+    "R503": "B5_DIG",
+    "R504": "B5_DIG",
+    "R505": "B5_DIG",
+    "R506": "B5_DIG",
+    "C505": "B5_DIG",
+    "C506": "B5_DIG",
+    "U540": "B5_VCI",
+    "C540": "B5_VCI",
+    "C542": "B5_VCI",
+    "C543": "B5_VCI",
+    "C544": "B5_VCI",
+    "R547": "B5_VCI",
+    "R540": "B5_VCI",
+    "R541": "B5_VCI",
+    "R542": "B5_VCI",
+    "R543": "B5_VCI",
+    "R544": "B5_VCI",
+    "R545": "B5_VCI",
+    "R546": "B5_VCI",
+    "C545": "B5_VCI",
+    "C546": "B5_VCI",
+    "U520": "B5_VDDI",
+    "C520": "B5_VDDI",
+    "C522": "B5_VDDI",
+    "C523": "B5_VDDI",
+    "C524": "B5_VDDI",
+    "R527": "B5_VDDI",
+    "R520": "B5_VDDI",
+    "R521": "B5_VDDI",
+    "R522": "B5_VDDI",
+    "R523": "B5_VDDI",
+    "R524": "B5_VDDI",
+    "R525": "B5_VDDI",
+    "R526": "B5_VDDI",
+    "C525": "B5_VDDI",
+    "C526": "B5_VDDI",
+    "U600": "B6_IO",
+    "C600": "B6_IO",
+    "C602": "B6_IO",
+    "C603": "B6_IO",
+    "C604": "B6_IO",
+    "R600": "B6_IO",
+    "R602": "B6_IO",
+    "R603": "B6_IO",
+    "R604": "B6_IO",
+    "C605": "B6_IO",
+    "C606": "B6_IO",
+    "U620": "B6_SYS",
+    "C620": "B6_SYS",
+    "C622": "B6_SYS",
+    "C623": "B6_SYS",
+    "C624": "B6_SYS",
+    "R620": "B6_SYS",
+    "R621": "B6_SYS",
+    "R622": "B6_SYS",
+    "R623": "B6_SYS",
+    "R624": "B6_SYS",
+    "C625": "B6_SYS",
+    "C626": "B6_SYS",
+    "U730": "B7_AVDDH1",
+    "C730": "B7_AVDDH1",
+    "C732": "B7_AVDDH1",
+    "R737": "B7_AVDDH1",
+    "R730": "B7_AVDDH1",
+    "R731": "B7_AVDDH1",
+    "R732": "B7_AVDDH1",
+    "C731": "B7_AVDDH1",
+    "U740": "B7_AVDDH2",
+    "C740": "B7_AVDDH2",
+    "C742": "B7_AVDDH2",
+    "R747": "B7_AVDDH2",
+    "R740": "B7_AVDDH2",
+    "R741": "B7_AVDDH2",
+    "R742": "B7_AVDDH2",
+    "C741": "B7_AVDDH2",
+    "U760": "B7_AVDDH2_GM",
+    "C760": "B7_AVDDH2_GM",
+    "C762": "B7_AVDDH2_GM",
+    "R767": "B7_AVDDH2_GM",
+    "R760": "B7_AVDDH2_GM",
+    "R761": "B7_AVDDH2_GM",
+    "R762": "B7_AVDDH2_GM",
+    "C761": "B7_AVDDH2_GM",
+    "U720": "B7_VCI",
+    "C720": "B7_VCI",
+    "C722": "B7_VCI",
+    "R720": "B7_VCI",
+    "R721": "B7_VCI",
+    "R722": "B7_VCI",
+    "C721": "B7_VCI",
+    "U710": "B7_VDDI",
+    "C710": "B7_VDDI",
+    "C712": "B7_VDDI",
+    "R710": "B7_VDDI",
+    "R711": "B7_VDDI",
+    "R712": "B7_VDDI",
+    "C711": "B7_VDDI",
+    "U700": "B7_VDDI_DIG",
+    "C700": "B7_VDDI_DIG",
+    "C702": "B7_VDDI_DIG",
+    "R700": "B7_VDDI_DIG",
+    "R701": "B7_VDDI_DIG",
+    "R702": "B7_VDDI_DIG",
+    "C701": "B7_VDDI_DIG",
+    "R708": "B7_VDDI_DIG",
+    "R709": "B7_VDDI_DIG",
+    "U780": "B7_VDDI_LPDP",
+    "C780": "B7_VDDI_LPDP",
+    "C782": "B7_VDDI_LPDP",
+    "R787": "B7_VDDI_LPDP",
+    "R780": "B7_VDDI_LPDP",
+    "R781": "B7_VDDI_LPDP",
+    "R782": "B7_VDDI_LPDP",
+    "C781": "B7_VDDI_LPDP",
+    "U790": "B7_VDDI_OSC",
+    "C790": "B7_VDDI_OSC",
+    "C792": "B7_VDDI_OSC",
+    "R797": "B7_VDDI_OSC",
+    "R790": "B7_VDDI_OSC",
+    "R791": "B7_VDDI_OSC",
+    "R792": "B7_VDDI_OSC",
+    "C791": "B7_VDDI_OSC",
+    "U750": "B7_VGH",
+    "C750": "B7_VGH",
+    "C752": "B7_VGH",
+    "R757": "B7_VGH",
+    "R750": "B7_VGH",
+    "R751": "B7_VGH",
+    "R752": "B7_VGH",
+    "C751": "B7_VGH",
+    "U770": "B7_VGH2",
+    "C770": "B7_VGH2",
+    "C772": "B7_VGH2",
+    "R777": "B7_VGH2",
+    "R770": "B7_VGH2",
+    "R771": "B7_VGH2",
+    "R772": "B7_VGH2",
+    "C771": "B7_VGH2",
+    "U820": "B8_INA",
+    "C820": "B8_INA",
+    "C822": "B8_INA",
+    "R807": "B8_INA",
+    "R820": "B8_INA",
+    "R821": "B8_INA",
+    "R822": "B8_INA",
+    "C821": "B8_INA",
+    "U830": "B8_ISO",
+    "C830": "B8_ISO",
+    "C831": "B8_ISO",
+    "C832": "B8_ISO",
+    "C833": "B8_ISO",
+    "R830": "B8_ISO",
+    "R831": "B8_ISO",
+    "R832": "B8_ISO",
+    "R833": "B8_ISO",
+    "U800": "B8_PWR",
+    "U810": "B8_PWR",
+    "C800": "B8_PWR",
+    "C801": "B8_PWR",
+    "C810": "B8_PWR",
+    "C811": "B8_PWR",
+    "C812": "B8_PWR",
+    "C813": "B8_PWR",
+    "R800": "B8_PWR",
+    "NT800": "B8_PWR",
+    "R810": "B8_PWR",
+    "#FLG0800": "B8_PWR",
+    "R847": "B8_VGL2",
+    "U840": "B8_VGL2",
+    "R840": "B8_VGL2",
+    "R841": "B8_VGL2",
+    "R842": "B8_VGL2",
+    "C840": "B8_VGL2",
+    "C841": "B8_VGL2",
+    "C842": "B8_VGL2",
+    "U900": "B9"
+  },
+  "actual_placements": {
+    "U100": {
+      "sheet": "B1",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "J100": {
+      "sheet": "B1",
+      "x_mm": 302.26,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C100": {
+      "sheet": "B1",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C104": {
+      "sheet": "B1",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C102": {
+      "sheet": "B1",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C103": {
+      "sheet": "B1",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "D100": {
+      "sheet": "B1",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R100": {
+      "sheet": "B1",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R101": {
+      "sheet": "B1",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R102": {
+      "sheet": "B1",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R103": {
+      "sheet": "B1",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R104": {
+      "sheet": "B1",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C101": {
+      "sheet": "B1",
+      "x_mm": 40.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "#FLG0100": {
+      "sheet": "B1",
+      "x_mm": 104.14,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "#FLG0101": {
+      "sheet": "B1",
+      "x_mm": 167.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "#FLG0102": {
+      "sheet": "B1",
+      "x_mm": 231.14,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "TP1000": {
+      "sheet": "B10_A",
+      "x_mm": 38.1,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1001": {
+      "sheet": "B10_A",
+      "x_mm": 114.3,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1002": {
+      "sheet": "B10_A",
+      "x_mm": 190.5,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1003": {
+      "sheet": "B10_A",
+      "x_mm": 266.7,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1004": {
+      "sheet": "B10_A",
+      "x_mm": 342.9,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1005": {
+      "sheet": "B10_A",
+      "x_mm": 38.1,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1006": {
+      "sheet": "B10_A",
+      "x_mm": 114.3,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1007": {
+      "sheet": "B10_A",
+      "x_mm": 190.5,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1008": {
+      "sheet": "B10_A",
+      "x_mm": 266.7,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1009": {
+      "sheet": "B10_A",
+      "x_mm": 342.9,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1010": {
+      "sheet": "B10_A",
+      "x_mm": 38.1,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1011": {
+      "sheet": "B10_A",
+      "x_mm": 114.3,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1012": {
+      "sheet": "B10_A",
+      "x_mm": 190.5,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1013": {
+      "sheet": "B10_A",
+      "x_mm": 266.7,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1014": {
+      "sheet": "B10_A",
+      "x_mm": 342.9,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1015": {
+      "sheet": "B10_A",
+      "x_mm": 38.1,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1016": {
+      "sheet": "B10_A",
+      "x_mm": 114.3,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1017": {
+      "sheet": "B10_A",
+      "x_mm": 190.5,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1018": {
+      "sheet": "B10_A",
+      "x_mm": 266.7,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1019": {
+      "sheet": "B10_A",
+      "x_mm": 342.9,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1020": {
+      "sheet": "B10_A",
+      "x_mm": 38.1,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1021": {
+      "sheet": "B10_A",
+      "x_mm": 114.3,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1022": {
+      "sheet": "B10_A",
+      "x_mm": 190.5,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1023": {
+      "sheet": "B10_A",
+      "x_mm": 266.7,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1024": {
+      "sheet": "B10_A",
+      "x_mm": 342.9,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1025": {
+      "sheet": "B10_A",
+      "x_mm": 38.1,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1026": {
+      "sheet": "B10_A",
+      "x_mm": 114.3,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1027": {
+      "sheet": "B10_A",
+      "x_mm": 190.5,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1028": {
+      "sheet": "B10_A",
+      "x_mm": 266.7,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1029": {
+      "sheet": "B10_A",
+      "x_mm": 342.9,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1030": {
+      "sheet": "B10_A",
+      "x_mm": 38.1,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1031": {
+      "sheet": "B10_A",
+      "x_mm": 114.3,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1032": {
+      "sheet": "B10_A",
+      "x_mm": 190.5,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1033": {
+      "sheet": "B10_A",
+      "x_mm": 266.7,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1034": {
+      "sheet": "B10_A",
+      "x_mm": 342.9,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1035": {
+      "sheet": "B10_B",
+      "x_mm": 38.1,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1036": {
+      "sheet": "B10_B",
+      "x_mm": 114.3,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1037": {
+      "sheet": "B10_B",
+      "x_mm": 190.5,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1038": {
+      "sheet": "B10_B",
+      "x_mm": 266.7,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1039": {
+      "sheet": "B10_B",
+      "x_mm": 342.9,
+      "y_mm": 68.58,
+      "rotation": 0
+    },
+    "TP1040": {
+      "sheet": "B10_B",
+      "x_mm": 38.1,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1041": {
+      "sheet": "B10_B",
+      "x_mm": 114.3,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1042": {
+      "sheet": "B10_B",
+      "x_mm": 190.5,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1043": {
+      "sheet": "B10_B",
+      "x_mm": 266.7,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1044": {
+      "sheet": "B10_B",
+      "x_mm": 342.9,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "TP1045": {
+      "sheet": "B10_B",
+      "x_mm": 38.1,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1046": {
+      "sheet": "B10_B",
+      "x_mm": 114.3,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1047": {
+      "sheet": "B10_B",
+      "x_mm": 190.5,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1048": {
+      "sheet": "B10_B",
+      "x_mm": 266.7,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1049": {
+      "sheet": "B10_B",
+      "x_mm": 342.9,
+      "y_mm": 119.38,
+      "rotation": 0
+    },
+    "TP1050": {
+      "sheet": "B10_B",
+      "x_mm": 38.1,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1051": {
+      "sheet": "B10_B",
+      "x_mm": 114.3,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1052": {
+      "sheet": "B10_B",
+      "x_mm": 190.5,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1053": {
+      "sheet": "B10_B",
+      "x_mm": 266.7,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1054": {
+      "sheet": "B10_B",
+      "x_mm": 342.9,
+      "y_mm": 144.78,
+      "rotation": 0
+    },
+    "TP1055": {
+      "sheet": "B10_B",
+      "x_mm": 38.1,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1056": {
+      "sheet": "B10_B",
+      "x_mm": 114.3,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1057": {
+      "sheet": "B10_B",
+      "x_mm": 190.5,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1058": {
+      "sheet": "B10_B",
+      "x_mm": 266.7,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1059": {
+      "sheet": "B10_B",
+      "x_mm": 342.9,
+      "y_mm": 170.18,
+      "rotation": 0
+    },
+    "TP1060": {
+      "sheet": "B10_B",
+      "x_mm": 38.1,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1061": {
+      "sheet": "B10_B",
+      "x_mm": 114.3,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1062": {
+      "sheet": "B10_B",
+      "x_mm": 190.5,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1063": {
+      "sheet": "B10_B",
+      "x_mm": 266.7,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1064": {
+      "sheet": "B10_B",
+      "x_mm": 342.9,
+      "y_mm": 195.58,
+      "rotation": 0
+    },
+    "TP1065": {
+      "sheet": "B10_B",
+      "x_mm": 38.1,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1066": {
+      "sheet": "B10_B",
+      "x_mm": 114.3,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1067": {
+      "sheet": "B10_B",
+      "x_mm": 190.5,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1068": {
+      "sheet": "B10_B",
+      "x_mm": 266.7,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "TP1069": {
+      "sheet": "B10_B",
+      "x_mm": 342.9,
+      "y_mm": 220.98,
+      "rotation": 0
+    },
+    "Y1100": {
+      "sheet": "B11_CLOCK",
+      "x_mm": 100.33,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "R1102": {
+      "sheet": "B11_CLOCK",
+      "x_mm": 43.18,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "C1107": {
+      "sheet": "B11_CLOCK",
+      "x_mm": 137.16,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "C1108": {
+      "sheet": "B11_CLOCK",
+      "x_mm": 231.14,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "U1100": {
+      "sheet": "B11_CORE",
+      "x_mm": 101.6,
+      "y_mm": 142.24,
+      "rotation": 0
+    },
+    "J1100": {
+      "sheet": "B11_DEBUG",
+      "x_mm": 101.6,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "R1100": {
+      "sheet": "B11_DEBUG",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C1109": {
+      "sheet": "B11_DEBUG",
+      "x_mm": 139.7,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "SW1100": {
+      "sheet": "B11_DEBUG",
+      "x_mm": 228.6,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R1104": {
+      "sheet": "B11_DEBUG",
+      "x_mm": 317.5,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R1105": {
+      "sheet": "B11_DEBUG",
+      "x_mm": 406.4,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C1100": {
+      "sheet": "B11_POWER",
+      "x_mm": 50.8,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "C1101": {
+      "sheet": "B11_POWER",
+      "x_mm": 139.7,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "C1102": {
+      "sheet": "B11_POWER",
+      "x_mm": 228.6,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "C1103": {
+      "sheet": "B11_POWER",
+      "x_mm": 317.5,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "C1104": {
+      "sheet": "B11_POWER",
+      "x_mm": 406.4,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "R1103": {
+      "sheet": "B11_POWER",
+      "x_mm": 495.3,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "C1105": {
+      "sheet": "B11_POWER",
+      "x_mm": 50.8,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "C1106": {
+      "sheet": "B11_POWER",
+      "x_mm": 139.7,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "#FLG1100": {
+      "sheet": "B11_POWER",
+      "x_mm": 228.6,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "C1110": {
+      "sheet": "B11_POWER",
+      "x_mm": 317.5,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "J1200": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 100.33,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "U1201": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 295.91,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "R1200": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 43.18,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "R1201": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 137.16,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "R1206": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 231.14,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "C1205": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 325.12,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "U1202": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 43.18,
+      "y_mm": 193.04,
+      "rotation": 0
+    },
+    "U1203": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 137.16,
+      "y_mm": 193.04,
+      "rotation": 0
+    },
+    "U1204": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 231.14,
+      "y_mm": 193.04,
+      "rotation": 0
+    },
+    "#FLG1200": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 325.12,
+      "y_mm": 193.04,
+      "rotation": 0
+    },
+    "#FLG1201": {
+      "sheet": "B12_CONNECTOR",
+      "x_mm": 43.18,
+      "y_mm": 226.06,
+      "rotation": 0
+    },
+    "U1200": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 100.33,
+      "y_mm": 93.98,
+      "rotation": 0
+    },
+    "R1202": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 43.18,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "R1203": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 137.16,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "R1204": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 231.14,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "R1205": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 325.12,
+      "y_mm": 160.02,
+      "rotation": 0
+    },
+    "R1207": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 43.18,
+      "y_mm": 193.04,
+      "rotation": 0
+    },
+    "C1200": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 137.16,
+      "y_mm": 193.04,
+      "rotation": 0
+    },
+    "C1201": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 231.14,
+      "y_mm": 193.04,
+      "rotation": 0
+    },
+    "C1202": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 325.12,
+      "y_mm": 193.04,
+      "rotation": 0
+    },
+    "C1203": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 43.18,
+      "y_mm": 226.06,
+      "rotation": 0
+    },
+    "C1204": {
+      "sheet": "B12_ISOLATOR",
+      "x_mm": 137.16,
+      "y_mm": 226.06,
+      "rotation": 0
+    },
+    "U1300": {
+      "sheet": "B13",
+      "x_mm": 101.6,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C1300": {
+      "sheet": "B13",
+      "x_mm": 50.8,
+      "y_mm": 147.32,
+      "rotation": 0
+    },
+    "C1301": {
+      "sheet": "B13",
+      "x_mm": 139.7,
+      "y_mm": 147.32,
+      "rotation": 0
+    },
+    "R1300": {
+      "sheet": "B13",
+      "x_mm": 228.6,
+      "y_mm": 147.32,
+      "rotation": 0
+    },
+    "R1302": {
+      "sheet": "B13",
+      "x_mm": 317.5,
+      "y_mm": 147.32,
+      "rotation": 0
+    },
+    "R1304": {
+      "sheet": "B13",
+      "x_mm": 406.4,
+      "y_mm": 147.32,
+      "rotation": 0
+    },
+    "U1310": {
+      "sheet": "B13_I2C",
+      "x_mm": 101.6,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "J1310": {
+      "sheet": "B13_I2C",
+      "x_mm": 287.02,
+      "y_mm": 88.9,
+      "rotation": 0
+    },
+    "J1311": {
+      "sheet": "B13_I2C",
+      "x_mm": 472.44,
+      "y_mm": 88.9,
+      "rotation": 0
+    },
+    "J1312": {
+      "sheet": "B13_I2C",
+      "x_mm": 101.6,
+      "y_mm": 149.86,
+      "rotation": 0
+    },
+    "C1310": {
+      "sheet": "B13_I2C",
+      "x_mm": 50.8,
+      "y_mm": 203.2,
+      "rotation": 0
+    },
+    "C1311": {
+      "sheet": "B13_I2C",
+      "x_mm": 139.7,
+      "y_mm": 203.2,
+      "rotation": 0
+    },
+    "R1310": {
+      "sheet": "B13_I2C",
+      "x_mm": 228.6,
+      "y_mm": 203.2,
+      "rotation": 0
+    },
+    "R1311": {
+      "sheet": "B13_I2C",
+      "x_mm": 317.5,
+      "y_mm": 203.2,
+      "rotation": 0
+    },
+    "R1312": {
+      "sheet": "B13_I2C",
+      "x_mm": 406.4,
+      "y_mm": 203.2,
+      "rotation": 0
+    },
+    "R1313": {
+      "sheet": "B13_I2C",
+      "x_mm": 495.3,
+      "y_mm": 203.2,
+      "rotation": 0
+    },
+    "TP1310": {
+      "sheet": "B13_I2C",
+      "x_mm": 50.8,
+      "y_mm": 259.08,
+      "rotation": 0
+    },
+    "TP1311": {
+      "sheet": "B13_I2C",
+      "x_mm": 139.7,
+      "y_mm": 259.08,
+      "rotation": 0
+    },
+    "J1400": {
+      "sheet": "B14",
+      "x_mm": 101.6,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "J1401": {
+      "sheet": "B14",
+      "x_mm": 287.02,
+      "y_mm": 88.9,
+      "rotation": 0
+    },
+    "J1403": {
+      "sheet": "B14",
+      "x_mm": 472.44,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "J1402": {
+      "sheet": "B14",
+      "x_mm": 50.8,
+      "y_mm": 157.48,
+      "rotation": 0
+    },
+    "J1404": {
+      "sheet": "B14",
+      "x_mm": 139.7,
+      "y_mm": 157.48,
+      "rotation": 0
+    },
+    "R1500": {
+      "sheet": "B15",
+      "x_mm": 50.8,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "D1500": {
+      "sheet": "B15",
+      "x_mm": 139.7,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "R1501": {
+      "sheet": "B15",
+      "x_mm": 228.6,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "D1501": {
+      "sheet": "B15",
+      "x_mm": 317.5,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "R1502": {
+      "sheet": "B15",
+      "x_mm": 406.4,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "D1502": {
+      "sheet": "B15",
+      "x_mm": 495.3,
+      "y_mm": 76.2,
+      "rotation": 0
+    },
+    "H1500": {
+      "sheet": "B15",
+      "x_mm": 50.8,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "H1501": {
+      "sheet": "B15",
+      "x_mm": 139.7,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "H1502": {
+      "sheet": "B15",
+      "x_mm": 228.6,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "H1503": {
+      "sheet": "B15",
+      "x_mm": 317.5,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "LOGO1500": {
+      "sheet": "B15",
+      "x_mm": 406.4,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "TP1500": {
+      "sheet": "B15",
+      "x_mm": 495.3,
+      "y_mm": 132.08,
+      "rotation": 0
+    },
+    "TP1502": {
+      "sheet": "B15",
+      "x_mm": 50.8,
+      "y_mm": 187.96,
+      "rotation": 0
+    },
+    "TP1503": {
+      "sheet": "B15",
+      "x_mm": 139.7,
+      "y_mm": 187.96,
+      "rotation": 0
+    },
+    "TP1504": {
+      "sheet": "B15",
+      "x_mm": 228.6,
+      "y_mm": 187.96,
+      "rotation": 0
+    },
+    "TP1505": {
+      "sheet": "B15",
+      "x_mm": 317.5,
+      "y_mm": 187.96,
+      "rotation": 0
+    },
+    "TP1507": {
+      "sheet": "B15",
+      "x_mm": 406.4,
+      "y_mm": 187.96,
+      "rotation": 0
+    },
+    "TP1508": {
+      "sheet": "B15",
+      "x_mm": 495.3,
+      "y_mm": 187.96,
+      "rotation": 0
+    },
+    "U200": {
+      "sheet": "B2",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "L200": {
+      "sheet": "B2",
+      "x_mm": 279.4,
+      "y_mm": 66.04,
+      "rotation": 90
+    },
+    "C200": {
+      "sheet": "B2",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C201": {
+      "sheet": "B2",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C202": {
+      "sheet": "B2",
+      "x_mm": 101.6,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C203": {
+      "sheet": "B2",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C204": {
+      "sheet": "B2",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R200": {
+      "sheet": "B2",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R201": {
+      "sheet": "B2",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R202": {
+      "sheet": "B2",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R203": {
+      "sheet": "B2",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C205": {
+      "sheet": "B2",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "#FLG0200": {
+      "sheet": "B2",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U300": {
+      "sheet": "B3",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "L300": {
+      "sheet": "B3",
+      "x_mm": 279.4,
+      "y_mm": 66.04,
+      "rotation": 90
+    },
+    "C300": {
+      "sheet": "B3",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C301": {
+      "sheet": "B3",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C302": {
+      "sheet": "B3",
+      "x_mm": 101.6,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C303": {
+      "sheet": "B3",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C304": {
+      "sheet": "B3",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R300": {
+      "sheet": "B3",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R301": {
+      "sheet": "B3",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R302": {
+      "sheet": "B3",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R303": {
+      "sheet": "B3",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R304": {
+      "sheet": "B3",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R305": {
+      "sheet": "B3",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C305": {
+      "sheet": "B3",
+      "x_mm": 40.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "#FLG0300": {
+      "sheet": "B3",
+      "x_mm": 104.14,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "U400": {
+      "sheet": "B4",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C400": {
+      "sheet": "B4",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C401": {
+      "sheet": "B4",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C402": {
+      "sheet": "B4",
+      "x_mm": 101.6,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C403": {
+      "sheet": "B4",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C404": {
+      "sheet": "B4",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R400": {
+      "sheet": "B4",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R401": {
+      "sheet": "B4",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R402": {
+      "sheet": "B4",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R404": {
+      "sheet": "B4",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C405": {
+      "sheet": "B4",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C406": {
+      "sheet": "B4",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U500": {
+      "sheet": "B5_DIG",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C500": {
+      "sheet": "B5_DIG",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C502": {
+      "sheet": "B5_DIG",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C503": {
+      "sheet": "B5_DIG",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C504": {
+      "sheet": "B5_DIG",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R507": {
+      "sheet": "B5_DIG",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R500": {
+      "sheet": "B5_DIG",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R502": {
+      "sheet": "B5_DIG",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R503": {
+      "sheet": "B5_DIG",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R504": {
+      "sheet": "B5_DIG",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R505": {
+      "sheet": "B5_DIG",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R506": {
+      "sheet": "B5_DIG",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C505": {
+      "sheet": "B5_DIG",
+      "x_mm": 40.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "C506": {
+      "sheet": "B5_DIG",
+      "x_mm": 104.14,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "U540": {
+      "sheet": "B5_VCI",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C540": {
+      "sheet": "B5_VCI",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C542": {
+      "sheet": "B5_VCI",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C543": {
+      "sheet": "B5_VCI",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C544": {
+      "sheet": "B5_VCI",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R547": {
+      "sheet": "B5_VCI",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R540": {
+      "sheet": "B5_VCI",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R541": {
+      "sheet": "B5_VCI",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R542": {
+      "sheet": "B5_VCI",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R543": {
+      "sheet": "B5_VCI",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R544": {
+      "sheet": "B5_VCI",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R545": {
+      "sheet": "B5_VCI",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R546": {
+      "sheet": "B5_VCI",
+      "x_mm": 40.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "C545": {
+      "sheet": "B5_VCI",
+      "x_mm": 104.14,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "C546": {
+      "sheet": "B5_VCI",
+      "x_mm": 167.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "U520": {
+      "sheet": "B5_VDDI",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C520": {
+      "sheet": "B5_VDDI",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C522": {
+      "sheet": "B5_VDDI",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C523": {
+      "sheet": "B5_VDDI",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C524": {
+      "sheet": "B5_VDDI",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R527": {
+      "sheet": "B5_VDDI",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R520": {
+      "sheet": "B5_VDDI",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R521": {
+      "sheet": "B5_VDDI",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R522": {
+      "sheet": "B5_VDDI",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R523": {
+      "sheet": "B5_VDDI",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R524": {
+      "sheet": "B5_VDDI",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R525": {
+      "sheet": "B5_VDDI",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R526": {
+      "sheet": "B5_VDDI",
+      "x_mm": 40.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "C525": {
+      "sheet": "B5_VDDI",
+      "x_mm": 104.14,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "C526": {
+      "sheet": "B5_VDDI",
+      "x_mm": 167.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "U600": {
+      "sheet": "B6_IO",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C600": {
+      "sheet": "B6_IO",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C602": {
+      "sheet": "B6_IO",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C603": {
+      "sheet": "B6_IO",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C604": {
+      "sheet": "B6_IO",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R600": {
+      "sheet": "B6_IO",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R602": {
+      "sheet": "B6_IO",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R603": {
+      "sheet": "B6_IO",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R604": {
+      "sheet": "B6_IO",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C605": {
+      "sheet": "B6_IO",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C606": {
+      "sheet": "B6_IO",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U620": {
+      "sheet": "B6_SYS",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C620": {
+      "sheet": "B6_SYS",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C622": {
+      "sheet": "B6_SYS",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C623": {
+      "sheet": "B6_SYS",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C624": {
+      "sheet": "B6_SYS",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R620": {
+      "sheet": "B6_SYS",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R621": {
+      "sheet": "B6_SYS",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R622": {
+      "sheet": "B6_SYS",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R623": {
+      "sheet": "B6_SYS",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R624": {
+      "sheet": "B6_SYS",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C625": {
+      "sheet": "B6_SYS",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C626": {
+      "sheet": "B6_SYS",
+      "x_mm": 40.64,
+      "y_mm": 236.22,
+      "rotation": 0
+    },
+    "U730": {
+      "sheet": "B7_AVDDH1",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C730": {
+      "sheet": "B7_AVDDH1",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C732": {
+      "sheet": "B7_AVDDH1",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R737": {
+      "sheet": "B7_AVDDH1",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R730": {
+      "sheet": "B7_AVDDH1",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R731": {
+      "sheet": "B7_AVDDH1",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R732": {
+      "sheet": "B7_AVDDH1",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C731": {
+      "sheet": "B7_AVDDH1",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U740": {
+      "sheet": "B7_AVDDH2",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C740": {
+      "sheet": "B7_AVDDH2",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C742": {
+      "sheet": "B7_AVDDH2",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R747": {
+      "sheet": "B7_AVDDH2",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R740": {
+      "sheet": "B7_AVDDH2",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R741": {
+      "sheet": "B7_AVDDH2",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R742": {
+      "sheet": "B7_AVDDH2",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C741": {
+      "sheet": "B7_AVDDH2",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U760": {
+      "sheet": "B7_AVDDH2_GM",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C760": {
+      "sheet": "B7_AVDDH2_GM",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C762": {
+      "sheet": "B7_AVDDH2_GM",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R767": {
+      "sheet": "B7_AVDDH2_GM",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R760": {
+      "sheet": "B7_AVDDH2_GM",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R761": {
+      "sheet": "B7_AVDDH2_GM",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R762": {
+      "sheet": "B7_AVDDH2_GM",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C761": {
+      "sheet": "B7_AVDDH2_GM",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U720": {
+      "sheet": "B7_VCI",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C720": {
+      "sheet": "B7_VCI",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C722": {
+      "sheet": "B7_VCI",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R720": {
+      "sheet": "B7_VCI",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R721": {
+      "sheet": "B7_VCI",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R722": {
+      "sheet": "B7_VCI",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C721": {
+      "sheet": "B7_VCI",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U710": {
+      "sheet": "B7_VDDI",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C710": {
+      "sheet": "B7_VDDI",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C712": {
+      "sheet": "B7_VDDI",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R710": {
+      "sheet": "B7_VDDI",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R711": {
+      "sheet": "B7_VDDI",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R712": {
+      "sheet": "B7_VDDI",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C711": {
+      "sheet": "B7_VDDI",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U700": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C700": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C702": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R700": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R701": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R702": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C701": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R708": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 294.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R709": {
+      "sheet": "B7_VDDI_DIG",
+      "x_mm": 358.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U780": {
+      "sheet": "B7_VDDI_LPDP",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C780": {
+      "sheet": "B7_VDDI_LPDP",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C782": {
+      "sheet": "B7_VDDI_LPDP",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R787": {
+      "sheet": "B7_VDDI_LPDP",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R780": {
+      "sheet": "B7_VDDI_LPDP",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R781": {
+      "sheet": "B7_VDDI_LPDP",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R782": {
+      "sheet": "B7_VDDI_LPDP",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C781": {
+      "sheet": "B7_VDDI_LPDP",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U790": {
+      "sheet": "B7_VDDI_OSC",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C790": {
+      "sheet": "B7_VDDI_OSC",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C792": {
+      "sheet": "B7_VDDI_OSC",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R797": {
+      "sheet": "B7_VDDI_OSC",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R790": {
+      "sheet": "B7_VDDI_OSC",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R791": {
+      "sheet": "B7_VDDI_OSC",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R792": {
+      "sheet": "B7_VDDI_OSC",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C791": {
+      "sheet": "B7_VDDI_OSC",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U750": {
+      "sheet": "B7_VGH",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C750": {
+      "sheet": "B7_VGH",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C752": {
+      "sheet": "B7_VGH",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R757": {
+      "sheet": "B7_VGH",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R750": {
+      "sheet": "B7_VGH",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R751": {
+      "sheet": "B7_VGH",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R752": {
+      "sheet": "B7_VGH",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C751": {
+      "sheet": "B7_VGH",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U770": {
+      "sheet": "B7_VGH2",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C770": {
+      "sheet": "B7_VGH2",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C772": {
+      "sheet": "B7_VGH2",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R777": {
+      "sheet": "B7_VGH2",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R770": {
+      "sheet": "B7_VGH2",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R771": {
+      "sheet": "B7_VGH2",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R772": {
+      "sheet": "B7_VGH2",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C771": {
+      "sheet": "B7_VGH2",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U820": {
+      "sheet": "B8_INA",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C820": {
+      "sheet": "B8_INA",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C822": {
+      "sheet": "B8_INA",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R807": {
+      "sheet": "B8_INA",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "R820": {
+      "sheet": "B8_INA",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R821": {
+      "sheet": "B8_INA",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R822": {
+      "sheet": "B8_INA",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C821": {
+      "sheet": "B8_INA",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U830": {
+      "sheet": "B8_ISO",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C830": {
+      "sheet": "B8_ISO",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C831": {
+      "sheet": "B8_ISO",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C832": {
+      "sheet": "B8_ISO",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C833": {
+      "sheet": "B8_ISO",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R830": {
+      "sheet": "B8_ISO",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R831": {
+      "sheet": "B8_ISO",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R832": {
+      "sheet": "B8_ISO",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R833": {
+      "sheet": "B8_ISO",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "U800": {
+      "sheet": "B8_PWR",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "U810": {
+      "sheet": "B8_PWR",
+      "x_mm": 297.18,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "C800": {
+      "sheet": "B8_PWR",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C801": {
+      "sheet": "B8_PWR",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C810": {
+      "sheet": "B8_PWR",
+      "x_mm": 172.72,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C811": {
+      "sheet": "B8_PWR",
+      "x_mm": 198.12,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C812": {
+      "sheet": "B8_PWR",
+      "x_mm": 294.64,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C813": {
+      "sheet": "B8_PWR",
+      "x_mm": 320.04,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "R800": {
+      "sheet": "B8_PWR",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "NT800": {
+      "sheet": "B8_PWR",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R810": {
+      "sheet": "B8_PWR",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "#FLG0800": {
+      "sheet": "B8_PWR",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R847": {
+      "sheet": "B8_VGL2",
+      "x_mm": 302.26,
+      "y_mm": 96.52,
+      "rotation": 0
+    },
+    "U840": {
+      "sheet": "B8_VGL2",
+      "x_mm": 139.7,
+      "y_mm": 91.44,
+      "rotation": 0
+    },
+    "R840": {
+      "sheet": "B8_VGL2",
+      "x_mm": 40.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R841": {
+      "sheet": "B8_VGL2",
+      "x_mm": 104.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "R842": {
+      "sheet": "B8_VGL2",
+      "x_mm": 167.64,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C840": {
+      "sheet": "B8_VGL2",
+      "x_mm": 50.8,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "C841": {
+      "sheet": "B8_VGL2",
+      "x_mm": 231.14,
+      "y_mm": 200.66,
+      "rotation": 0
+    },
+    "C842": {
+      "sheet": "B8_VGL2",
+      "x_mm": 76.2,
+      "y_mm": 154.94,
+      "rotation": 0
+    },
+    "U900": {
+      "sheet": "B9",
+      "x_mm": 101.6,
+      "y_mm": 96.52,
+      "rotation": 0
+    }
+  },
+  "status": "R012 coordinates read back from current schematic"
+}

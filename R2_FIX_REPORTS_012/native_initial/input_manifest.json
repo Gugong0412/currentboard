@@ -1,0 +1,294 @@
+{
+  "B1.kicad_sch": {
+    "size": 49955,
+    "sha256": "710a05ab7a84f351ca06f1c27ebfca45602c90a3d0c229bc234904b0857b2a45"
+  },
+  "B10_A.kicad_sch": {
+    "size": 71127,
+    "sha256": "043d522b9aff427eab7c0c9534d077cf8063c3d1a23ca7826405bef6073f0f9e"
+  },
+  "B10_B.kicad_sch": {
+    "size": 71111,
+    "sha256": "680ff032781ea9a7062b76ad73e92711e658a243e8a8c8fc374b5987a72f2ee9"
+  },
+  "B11_CLOCK.kicad_sch": {
+    "size": 13654,
+    "sha256": "f985b5cfa7c08e82c3a52513831dc081b72b2dec10cf346c669ccfead2b8090f"
+  },
+  "B11_CORE.kicad_sch": {
+    "size": 26556,
+    "sha256": "e1f79940d3dc12fb4104e0bd82774ee61494206357137026da2665fc28bf983b"
+  },
+  "B11_DEBUG.kicad_sch": {
+    "size": 22433,
+    "sha256": "db2b46977d3553528140ad3e078af066e0633599c011c7d851e2cb654f97681e"
+  },
+  "B11_POWER.kicad_sch": {
+    "size": 30459,
+    "sha256": "90a88f85c82d5b65e310f7b9ee102e0c595dae01739a2486b263e944bee80112"
+  },
+  "B12_CONNECTOR.kicad_sch": {
+    "size": 37810,
+    "sha256": "7ca9b543ba683a8a7bbab0a8380cc683e047bd4162a306f60a7f438dedbd3bdb"
+  },
+  "B12_ISOLATOR.kicad_sch": {
+    "size": 35658,
+    "sha256": "197b40dc6311cd92052eea495710875a7d0b3d7f19ac4936a23306e269bcafce"
+  },
+  "B13.kicad_sch": {
+    "size": 21848,
+    "sha256": "673f16c5fabd7041670c5b6893a2ee83c27ca5c08486b2fa4c625ac0b2eec39c"
+  },
+  "B13_I2C.kicad_sch": {
+    "size": 41241,
+    "sha256": "3e7e4391e0d056743728bf69ab8f3ea03ff520a73c9a1205fd778efbdd056027"
+  },
+  "B14.kicad_sch": {
+    "size": 28257,
+    "sha256": "1c179c5288e7ca57f841af2fb17519a4810b8feb53a03741934f3ed736edda49"
+  },
+  "B15.kicad_sch": {
+    "size": 47217,
+    "sha256": "fccffdd17151ced6ac7baa70c845cdf216e8c45df1a150bf9b8e1f656c73d00a"
+  },
+  "B2.kicad_sch": {
+    "size": 41578,
+    "sha256": "b340ca4d0ba62d0594d9e83471d40b794b263644c3400f8b947c43c97fdcfabd"
+  },
+  "B3.kicad_sch": {
+    "size": 46135,
+    "sha256": "21a13742bdb57e4a4db2e5f11099490dcab15b4e0b4cef1d9030cf920f17e16e"
+  },
+  "B4.kicad_sch": {
+    "size": 35215,
+    "sha256": "a47044ab0055a03b50a70e64f33fae88e36f2983ec3d13b403377a789f623846"
+  },
+  "B5_DIG.kicad_sch": {
+    "size": 43165,
+    "sha256": "e0291072194b4ad8b2934da67793b469dea27fd69c9eb66d511a5b93b7ec2288"
+  },
+  "B5_VCI.kicad_sch": {
+    "size": 45166,
+    "sha256": "e1c2bc63acb64c7f90cfcbd264b72cf5a3352a2615fc9c54a9a2c18ffc87a5c2"
+  },
+  "B5_VDDI.kicad_sch": {
+    "size": 45358,
+    "sha256": "4de36d10c06863403a47ead8d881b2951d13014cc4928aac7b22f6d741604016"
+  },
+  "B6_IO.kicad_sch": {
+    "size": 32826,
+    "sha256": "dcab2d709106c55a74dfeae4a6740f7ef4f117334a04e0187f6eee81ca642715"
+  },
+  "B6_SYS.kicad_sch": {
+    "size": 35042,
+    "sha256": "a8faced45c3a9e7ae9293349c26e1c1a8f3a79c62fefa22708b7ae935b73e994"
+  },
+  "B7_AVDDH1.kicad_sch": {
+    "size": 28071,
+    "sha256": "8bc1453ba573cf221d979c41e939366062e86ea1275d284a9ead34ead22c8b27"
+  },
+  "B7_AVDDH2.kicad_sch": {
+    "size": 28022,
+    "sha256": "454545def65acfb9215d9722f13850aa4fc5b784b5084dd3cb4d37d68eb04205"
+  },
+  "B7_AVDDH2_GM.kicad_sch": {
+    "size": 28011,
+    "sha256": "78047bc5e3ff469798851e6ab35501e9b1778878f80e7322ff0f3407cccf2c0b"
+  },
+  "B7_VCI.kicad_sch": {
+    "size": 23276,
+    "sha256": "b252ef494e8a89219d9a4040f0e605cc9ffda752033bbdd824918fb3e901703f"
+  },
+  "B7_VDDI.kicad_sch": {
+    "size": 23290,
+    "sha256": "4a84f3a53857b20b133d1c5de25ff5eaa79bd52329716daf3a1ef1876b159171"
+  },
+  "B7_VDDI_DIG.kicad_sch": {
+    "size": 28305,
+    "sha256": "9f8eaa0e3ef4a7ef16ffa6052572d433b49db2dbd310cbfb864b360ea406e279"
+  },
+  "B7_VDDI_LPDP.kicad_sch": {
+    "size": 27999,
+    "sha256": "072d8cbcde147de93aeb75260f9054685c86eaa48047dc23478d5d782e548fdf"
+  },
+  "B7_VDDI_OSC.kicad_sch": {
+    "size": 27988,
+    "sha256": "9eec946aeffa0ef5e692027fc2cd896f5c087932f1026293917254c8161b77d8"
+  },
+  "B7_VGH.kicad_sch": {
+    "size": 28039,
+    "sha256": "9c6c5791f7dc9d4176dbb9acd27ebbdac9395a1a3f62dd7ced963489176e4adc"
+  },
+  "B7_VGH2.kicad_sch": {
+    "size": 28039,
+    "sha256": "08a4d960e125a13deb825e4964abb9b98fa9f2fcde3e2dbee07bb0672673e3d6"
+  },
+  "B8_INA.kicad_sch": {
+    "size": 28106,
+    "sha256": "59f329816154f98967e53bb475fc8de5f75caa4f24d077ab8edd3fa282669d8f"
+  },
+  "B8_ISO.kicad_sch": {
+    "size": 31008,
+    "sha256": "fca2158f6acb4a95b07966ef9083e374e6ccc0f3b9065be7cb3c92411cc18d6f"
+  },
+  "B8_PWR.kicad_sch": {
+    "size": 36925,
+    "sha256": "205b703c1355e3e0785419f6b9ffa7d659a695ded1468941bce9d328c3d9ba7a"
+  },
+  "B8_VGL2.kicad_sch": {
+    "size": 23146,
+    "sha256": "2444b998d5d4aa1e04f0f97e228ae9e2ad9c9b0359f693260a2ba4c820caf740"
+  },
+  "B9.kicad_sch": {
+    "size": 8527,
+    "sha256": "73c28483cef46e56aabc6788785feed3d85117e72bd60e30d27591333c529577"
+  },
+  "BOM.csv": {
+    "size": 67426,
+    "sha256": "3d300634ad93124b52a50ba6029fa97f605028f20032792c1aeb8cc75c0af3d4"
+  },
+  "DDI_Phase2_2_R2.kicad_prl": {
+    "size": 2302,
+    "sha256": "db1c82ab6c61c737d887ab42b81af8ed8349deeeb28a2af49d784d3dc95fdcf0"
+  },
+  "DDI_Phase2_2_R2.kicad_pro": {
+    "size": 637,
+    "sha256": "62876b4d31c33969021716252a2ba0a51ea91f5d79d09e575a73f206c9e36878"
+  },
+  "DDI_Phase2_2_R2.kicad_sch": {
+    "size": 22622,
+    "sha256": "6c21e97765cc2bb779c3634eaeb64a79fe451061bf0a2a6196637744b6ccd55f"
+  },
+  "DDI_Project.kicad_sym": {
+    "size": 114594,
+    "sha256": "90c56619ccfba11c0b01e1a8889dd654a8d93be8090a8362fd69a280449d3fca"
+  },
+  "DDI_R2_Local.pretty/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_S1.kicad_mod": {
+    "size": 6866,
+    "sha256": "c27934d33853cb50f0483cacada87a7a57d936ece8d1f1aa336d10770d971d57"
+  },
+  "DDI_Verified.pretty/BarrelJack_CUI_PJ-102AH_Horizontal.kicad_mod": {
+    "size": 6346,
+    "sha256": "c0a9c223851faa8888c36633fe3c9266a72b63abb1adae55d21f4036bf4f9500"
+  },
+  "DDI_Verified.pretty/C_0603_1608Metric.kicad_mod": {
+    "size": 3698,
+    "sha256": "cb77dd7fe32d4edf273d7bde468841743c430354037a75be0c07e65fa4694f86"
+  },
+  "DDI_Verified.pretty/C_1210_3225Metric.kicad_mod": {
+    "size": 3700,
+    "sha256": "7b4c335f37e6ddff4e87ae9d06749e1611984312a4afedcae6b7fcc21457b4b7"
+  },
+  "DDI_Verified.pretty/D_SMB.kicad_mod": {
+    "size": 4632,
+    "sha256": "53e5a8e5f205af2dbc1c7d4e2b8e7ea5ce0ae294f60d3ec32810885d5deb677c"
+  },
+  "DDI_Verified.pretty/LQFP-48_7x7mm_P0.5mm.kicad_mod": {
+    "size": 11809,
+    "sha256": "45081ea5c4d19be9769235d5791edc54fc2336b9c31622722b4313e61d975027"
+  },
+  "DDI_Verified.pretty/NetTie-2_SMD_Pad0.5mm.kicad_mod": {
+    "size": 1707,
+    "sha256": "ab305e0868a34f8d442e370cbd8409eff8a08e3dff45f8126658df3016d3c119"
+  },
+  "DDI_Verified.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod": {
+    "size": 3129,
+    "sha256": "6a7dba97d6e733fd9d5f12d2d57f2cde29e8393e15b08d8b3e41bf2b430d83ed"
+  },
+  "DDI_Verified.pretty/R_0603_1608Metric.kicad_mod": {
+    "size": 3731,
+    "sha256": "edc7209daba328d12059edbed06806395a7ec97aaa428aa0029967d58b6d55eb"
+  },
+  "DDI_Verified.pretty/R_2512_6332Metric.kicad_mod": {
+    "size": 3717,
+    "sha256": "3832879c76f8898c6f55cc115530460208ae78864c8d7d3ae7b16a4fb49e2d39"
+  },
+  "DDI_Verified.pretty/SOIC-16W_7.5x10.3mm_P1.27mm.kicad_mod": {
+    "size": 5168,
+    "sha256": "5d89461b7be9aba257e4fe1999d0a2bab4ef1472a38a8eb61ae0be6f21968320"
+  },
+  "DDI_Verified.pretty/TestPoint_Pad_D1.5mm.kicad_mod": {
+    "size": 1843,
+    "sha256": "d6f31a114e83bbf57812ac0c3a131b24749964cb3b079c2d71150e955d28ffd0"
+  },
+  "DDI_Verified.pretty/Texas_S-PDSO-N10_EP1.2x2mm.kicad_mod": {
+    "size": 4203,
+    "sha256": "e50e17a3c6cceeeccbdd96434bcf81546ca52942ee044be44f23d0cc04e91dad"
+  },
+  "DDI_Verified.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias.kicad_mod": {
+    "size": 6542,
+    "sha256": "94a6a60d167cc4d3ea2d44d675036dea496480223e0a0a262e5f384d4378c358"
+  },
+  "DDI_Verified.pretty/VSSOP-10_3x3mm_P0.5mm.kicad_mod": {
+    "size": 3789,
+    "sha256": "523164dceffb8f40d756700520efbc2c63a50472cd1b7b3d3f2b3934c4b44ebf"
+  },
+  "DDI_Verified.pretty/VSSOP-8_2.3x2mm_P0.5mm.kicad_mod": {
+    "size": 4343,
+    "sha256": "86c45430902f81c684c44234069616fc5b91e77178e928437c9a103bd4bcaf35"
+  },
+  "Firmware_Definitions.h": {
+    "size": 2057,
+    "sha256": "a5bccc000baa189f2474dc37ace8a1ea61b128034554a7a0959a144e3758fe40"
+  },
+  "firmware_definitions.json": {
+    "size": 17733,
+    "sha256": "e2345c79570bf1448bb918bd813e8c54345c2c3d4df31a3145337dd44d1d7c3c"
+  },
+  "fp-lib-table": {
+    "size": 360,
+    "sha256": "03842b6b9c6195b3b70fcad8692d3edfc7a56022ff8405f722a81e4e3c656616"
+  },
+  "J1200_FOOTPRINT_PROVENANCE.txt": {
+    "size": 1063,
+    "sha256": "1dcb36b83323c8587c45a65e90e169365dd504cc897d791f84f0517435502eb3"
+  },
+  "KiCad_Footprints_LICENSE.md": {
+    "size": 2101,
+    "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+  },
+  "pending_footprints.json": {
+    "size": 4651,
+    "sha256": "85240ad17330629a2fc66bd4f304d129090434c88070260715d871490914b3c9"
+  },
+  "placement_manifest.json": {
+    "size": 75338,
+    "sha256": "47b32d052bada4ecb30152fa3fa814e307d9527cda3b30b1168fa7a4caeaa8d7"
+  },
+  "R2_VALIDATION_STATUS.json": {
+    "size": 591,
+    "sha256": "b6ea84d20b70daed060a56f5f06e92750a0f05632ad38ce72a6e4eac34017cb6"
+  },
+  "README_KO.txt": {
+    "size": 2689,
+    "sha256": "225e6a9a516b8e30e98059a459d96ae82fb93514ce4b16a03d980549ab154f9e"
+  },
+  "README_R009_KO.md": {
+    "size": 1461,
+    "sha256": "0957e132352f4b347e0366a2a998a424b2a3d22d3139f07402b81c5e9208bfa8"
+  },
+  "README_R010_KO.md": {
+    "size": 1145,
+    "sha256": "49b4c2cb2003e7d0700419b36870fa9de616b81e77adc83c1ad16e864b93b6f6"
+  },
+  "README_R011_KO.md": {
+    "size": 978,
+    "sha256": "2419b6cf5d03d13ed63e095a5ef6613bf746a20f228125ec1db90a40318447e9"
+  },
+  "README_R2_PENDING_VALIDATION.txt": {
+    "size": 2567,
+    "sha256": "76a51ec03b466e4de55c1156711a401005c2750d8156f41f910587d545ee8d3c"
+  },
+  "schematic_additions.json": {
+    "size": 4278,
+    "sha256": "bd07724fb95aa22a3f84443fc08e5ae352da78b035dc73b79958fa8af086405d"
+  },
+  "source_contract.json": {
+    "size": 378003,
+    "sha256": "b526f5fd7739399accd9445b48a016b4cc54e8f96fd9033591b2e1c408ab337e"
+  },
+  "sym-lib-table": {
+    "size": 192,
+    "sha256": "df40e3c204174a322e4f90472fcb1fbca4d0871944692077278a9d85a7fc2b99"
+  }
+}

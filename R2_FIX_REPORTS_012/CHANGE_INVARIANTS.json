@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "mcu_critical_physical_pins": 22,
+  "translator_physical_pins": 8,
+  "headers_mutually_separate": true,
+  "ddi_reset_removed": true,
+  "measurement_components_preserved": 160,
+  "measurement_channels": 12,
+  "firmware_channel_math_preserved": true,
+  "original011_files_unchanged": 108,
+  "native_checks": 8599,
+  "erc_violations": 0,
+  "hardware_test": false,
+  "executable_firmware": false
+}

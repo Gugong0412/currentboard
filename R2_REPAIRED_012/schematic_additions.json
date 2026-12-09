@@ -1,0 +1,200 @@
+[
+  {
+    "block": "B1",
+    "ref": "#FLG0100",
+    "function": "ERC 전원 구동 선언",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "전기적 부품 아님",
+    "Population": "VIRTUAL",
+    "Note": "BOM/PCB 제외",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "VIN_12V_RAW",
+        "type": "power_out"
+      }
+    ]
+  },
+  {
+    "block": "B1",
+    "ref": "#FLG0101",
+    "function": "ERC 전원 구동 선언",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "전기적 부품 아님",
+    "Population": "VIRTUAL",
+    "Note": "BOM/PCB 제외",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "GND",
+        "type": "power_out"
+      }
+    ]
+  },
+  {
+    "block": "B1",
+    "ref": "#FLG0102",
+    "function": "ERC 전원 구동 선언",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "전기적 부품 아님",
+    "Population": "VIRTUAL",
+    "Note": "BOM/PCB 제외",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "PWR_RTN",
+        "type": "power_out"
+      }
+    ]
+  },
+  {
+    "block": "B2",
+    "ref": "#FLG0200",
+    "function": "ERC 전원 구동 선언",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "전기적 부품 아님",
+    "Population": "VIRTUAL",
+    "Note": "BOM/PCB 제외",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "AUX_5V",
+        "type": "power_out"
+      }
+    ]
+  },
+  {
+    "block": "B3",
+    "ref": "#FLG0300",
+    "function": "ERC 전원 구동 선언",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "전기적 부품 아님",
+    "Population": "VIRTUAL",
+    "Note": "BOM/PCB 제외",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "VBAT",
+        "type": "power_out"
+      }
+    ]
+  },
+  {
+    "block": "B8",
+    "ref": "#FLG0800",
+    "function": "ERC 전원 구동 선언",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "전기적 부품 아님",
+    "Population": "VIRTUAL",
+    "Note": "BOM/PCB 제외",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "GND_F",
+        "type": "power_out"
+      }
+    ]
+  },
+  {
+    "block": "B12",
+    "ref": "#FLG1200",
+    "function": "ERC 구동 선언",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "",
+    "Population": "VIRTUAL",
+    "Note": "BOM/PCB 제외",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "USB_VBUS",
+        "type": "power_out"
+      }
+    ]
+  },
+  {
+    "block": "B12",
+    "ref": "#FLG1201",
+    "function": "ERC 구동 선언",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "",
+    "Population": "VIRTUAL",
+    "Note": "BOM/PCB 제외",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "USB_GND",
+        "type": "power_out"
+      }
+    ]
+  },
+  {
+    "block": "B11",
+    "ref": "#FLG1100",
+    "function": "VREF power declaration",
+    "Value": "PWR_FLAG",
+    "MPN": "N/A",
+    "Manufacturer": "N/A",
+    "Symbol": "power:PWR_FLAG",
+    "Footprint": "N/A",
+    "Rating": "ERC-only",
+    "Population": "VIRTUAL",
+    "Note": "R012: ERC power declaration after R1103 VREF supply link",
+    "Unit_USD": null,
+    "pins": [
+      {
+        "number": "1",
+        "name": "pwr",
+        "net": "MCU_VREF",
+        "type": "power_out"
+      }
+    ]
+  }
+]

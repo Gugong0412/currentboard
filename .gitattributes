@@ -33,3 +33,9 @@ R2_REPAIRED_011/** -text whitespace=cr-at-eol
 R2_FIX_REPORTS_011/** -text whitespace=cr-at-eol
 R2_CAPTURE_SRC_014/** -text whitespace=cr-at-eol
 R2_REPAIRED_011/svg/*.svg whitespace=-blank-at-eol,cr-at-eol
+
+# R012/015 exact evidence bytes.
+R2_REPAIRED_012/** -text whitespace=cr-at-eol
+R2_FIX_REPORTS_012/** -text whitespace=cr-at-eol
+R2_CAPTURE_MCU_015/** -text whitespace=cr-at-eol
+R2_REPAIRED_012/svg/*.svg whitespace=-blank-at-eol,cr-at-eol

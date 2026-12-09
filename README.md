@@ -1,8 +1,16 @@
 # DDI Current Board · R2 최종 작업본
 
-검증된 **12채널** 회로도와 전원·측정·ALERT 연결을 모은 브랜치입니다. 현재 회로 기준은 `R2_REPAIRED_011`이며 VGL1·2는 절연 I2C2 polling을 유지합니다.
+검증된 **12채널** 회로도와 전원·측정·ALERT 연결을 모은 브랜치입니다. 현재 회로 기준은 `R2_REPAIRED_012`이며 VGL1·2는 절연 I2C3 polling을 유지합니다.
 
-## 최신본 — KiCad011 / Capture014
+## 최신본 — KiCad012 / Capture015
+
+**STM32G0B1CBT6로 교체해 I²C3개를 분리**했습니다. I2C1=일반INA22810개, I2C2=MOSCATO1.8V변환·MCU/외부선택헤더, I2C3=절연VGL1·2 polling. **DDI RESET 삭제**, MCU자체NRST는유지합니다. DIG5Ω/VCI/VDDI SRC피드백과12채널유지, 원본011/014보존.
+
+[KiCad012 ZIP](R2_KiCad_MCU3_012.zip) · [Capture015 ZIP](R2_Capture17_MCU3_015.zip) · [전체 EDIF](R2_CAPTURE_MCU_015/R2_ALL_MCU_015.edf) · [사용법](R2_CAPTURE_MCU_015/README_KO.md) · [014/015 비교](R2_CAPTURE_MCU_015/COMPARE.html) · [MCU 핀·점퍼 안내](R2_REPAIRED_012/MCU_PIN_GUIDE_KO.md) · [SVG37페이지](R2_REPAIRED_012/svg) · [변경·검증보고서](R2_FIX_REPORTS_012/README_KO.md)
+
+KiCad 새넷리스트8,599항목 통과/ERC0. Capture385부품·1,058핀·14페이지·100mil대조통과. 실제Capture17.2/PCB/실물은미검증이며 **새MCU 실행펌웨어는이식필요, 제작HOLD 유지**.
+
+## 이전본 — KiCad011 / Capture014
 
 VCI를 **SRC 피드백(R545 DNP / R546 FIT)**으로 변경했습니다. DIG5Ω SRC와 VDDI SRC 유지. MCU48핀 용도 문서와 CSV, KiCad 전체36페이지 SVG를 포함합니다. 기존010/013은 보존했습니다.
 
