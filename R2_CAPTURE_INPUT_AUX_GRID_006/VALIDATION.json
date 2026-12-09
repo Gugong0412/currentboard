@@ -1,0 +1,67 @@
+{
+  "status": "STATIC_PASS_CAPTURE_17_2_IMPORT_AND_EDIT_TEST_PENDING",
+  "grid_mil": 50,
+  "parts": 25,
+  "pins": 81,
+  "pages": 1,
+  "before": {
+    "absolute_pins": {
+      "total": 81,
+      "off_grid": 81
+    },
+    "symbol_pin_offsets": {
+      "total": 81,
+      "off_grid": 81
+    },
+    "instance_origins": {
+      "total": 25,
+      "off_grid": 25
+    },
+    "wire_vertices": {
+      "total": 281,
+      "off_grid": 281
+    },
+    "label_anchors": {
+      "total": 45,
+      "off_grid": 45
+    }
+  },
+  "after": {
+    "absolute_pins": {
+      "total": 81,
+      "off_grid": 0
+    },
+    "symbol_pin_offsets": {
+      "total": 81,
+      "off_grid": 0
+    },
+    "instance_origins": {
+      "total": 25,
+      "off_grid": 0
+    },
+    "wire_vertices": {
+      "total": 281,
+      "off_grid": 0
+    },
+    "label_anchors": {
+      "total": 45,
+      "off_grid": 0
+    }
+  },
+  "connectivity_unchanged": true,
+  "properties_unchanged": true,
+  "port_definitions_unchanged": true,
+  "value_displays_unchanged": true,
+  "drawn_geometry": {
+    "segments": 155,
+    "labels": 45,
+    "pins": 76
+  },
+  "negative_controls": [
+    "disconnected pin rejected",
+    "different net short rejected"
+  ],
+  "source_sha256": "2f0696667c6e190ac13d078b280df479810ce69ace46785b8e574c6a53bfbf59",
+  "output_sha256": "e72226350b5a9ea2ae4ece861f2c0c619f75a3438f3e47a225d8b49a874556dc",
+  "source_unchanged": true
+}
