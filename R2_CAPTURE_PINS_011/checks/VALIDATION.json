@@ -1,0 +1,14 @@
+{
+  "status": "PASS_STATIC_INDIVIDUAL_PINS_CAPTURE_IMPORT_PENDING",
+  "groups": 23,
+  "changed_pins": 58,
+  "parts": 379,
+  "physical_pins": 1035,
+  "channels": 12,
+  "nc_pins": 19,
+  "grid_mil": 100,
+  "connectivity_and_properties_unchanged": true,
+  "unaffected_pin_coordinates_unchanged": true,
+  "source_files_unchanged": 231,
+  "edif_sha256": "57a742d7ffc62c55a02758d797ae54100d3c30351f354c4ab3a7eb6ce553188c"
+}
