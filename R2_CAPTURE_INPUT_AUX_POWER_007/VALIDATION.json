@@ -1,0 +1,50 @@
+{
+  "status": "STATIC_PASS_CAPTURE17_GLOBAL_SYMBOL_RECOGNITION_PENDING",
+  "original_components": 25,
+  "original_pins": 81,
+  "power_symbol_instances": 23,
+  "power_symbol_cells": 2,
+  "removed_decorative_wire_segments": 30,
+  "ground_domains_separate": true,
+  "physical_connections_unchanged": true,
+  "physical_component_definitions_unchanged": true,
+  "physical_pin_coordinates_unchanged": true,
+  "grid_mil": 50,
+  "grid": {
+    "absolute_pins": {
+      "total": 104,
+      "off_grid": 0
+    },
+    "symbol_pin_offsets": {
+      "total": 104,
+      "off_grid": 0
+    },
+    "instance_origins": {
+      "total": 48,
+      "off_grid": 0
+    },
+    "wire_vertices": {
+      "total": 224,
+      "off_grid": 0
+    },
+    "label_anchors": {
+      "total": 22,
+      "off_grid": 0
+    }
+  },
+  "drawn_geometry": {
+    "segments": 127,
+    "labels": 45,
+    "pins": 99
+  },
+  "negative_tests": [
+    "incorrect global name rejected",
+    "detached power symbol rejected"
+  ],
+  "source_sha256": "e72226350b5a9ea2ae4ece861f2c0c619f75a3438f3e47a225d8b49a874556dc",
+  "edif_sha256": "43751814d2cbc774560101455aa71b2fdb0678eda2311ec091de954a182a9d00",
+  "source_unchanged": true,
+  "capture17_runtime_tested": false,
+  "reference": "https://www.scribd.com/document/97429610/DXL1702",
+  "reference_limit": "Legacy translator documentation; target 17.2 import configuration/runtime recognition unverified"
+}
