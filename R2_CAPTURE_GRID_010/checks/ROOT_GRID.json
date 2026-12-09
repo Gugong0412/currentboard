@@ -1,0 +1,22 @@
+{
+  "absolute_pins": {
+    "total": 230,
+    "off_grid": 0
+  },
+  "symbol_pin_offsets": {
+    "total": 230,
+    "off_grid": 0
+  },
+  "instance_origins": {
+    "total": 12,
+    "off_grid": 0
+  },
+  "wire_vertices": {
+    "total": 460,
+    "off_grid": 0
+  },
+  "label_anchors": {
+    "total": 230,
+    "off_grid": 0
+  }
+}

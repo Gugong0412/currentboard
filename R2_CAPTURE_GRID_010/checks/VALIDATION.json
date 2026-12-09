@@ -1,0 +1,16 @@
+{
+  "status": "PASS_STATIC_100MIL_CAPTURE_IMPORT_PENDING",
+  "grid_mil": 100,
+  "uniform_scale": 2,
+  "total_pages": 13,
+  "physical_parts": 379,
+  "physical_pins": 1035,
+  "power_symbols": 214,
+  "nc_pins": 19,
+  "channels": 12,
+  "connectivity_and_properties_unchanged": true,
+  "inverse_transform_identical": true,
+  "capture_drc": false,
+  "source_files_unchanged": 252,
+  "edif_sha256": "bc9af586a36a8ac08bcc668186fa984720a0b32bbf701c3c76f62a89e7c1b284"
+}

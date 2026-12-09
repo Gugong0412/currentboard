@@ -1,0 +1,386 @@
+[
+  {
+    "Page": "P01_INPUT_AUX",
+    "Grid": {
+      "absolute_pins": {
+        "total": 98,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 98,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 42,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 245,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 28,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 148,
+      "labels": 45,
+      "pins": 93
+    },
+    "WidthInch": 46.8,
+    "HeightInch": 33.2
+  },
+  {
+    "Page": "P02_VBAT_CTRL",
+    "Grid": {
+      "absolute_pins": {
+        "total": 97,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 97,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 47,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 232,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 29,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 135,
+      "labels": 50,
+      "pins": 97
+    },
+    "WidthInch": 46.8,
+    "HeightInch": 33.1
+  },
+  {
+    "Page": "P03_DIG",
+    "Grid": {
+      "absolute_pins": {
+        "total": 77,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 77,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 35,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 156,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 21,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 97,
+      "labels": 33,
+      "pins": 77
+    },
+    "WidthInch": 33.1,
+    "HeightInch": 23.4
+  },
+  {
+    "Page": "P04_VDDI_GROUP",
+    "Grid": {
+      "absolute_pins": {
+        "total": 133,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 133,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 56,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 341,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 56,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 209,
+      "labels": 74,
+      "pins": 133
+    },
+    "WidthInch": 46.8,
+    "HeightInch": 33.1
+  },
+  {
+    "Page": "P05_VCI",
+    "Grid": {
+      "absolute_pins": {
+        "total": 74,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 74,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 33,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 144,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 20,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 90,
+      "labels": 31,
+      "pins": 74
+    },
+    "WidthInch": 33.1,
+    "HeightInch": 23.4
+  },
+  {
+    "Page": "P06_IO_SYS",
+    "Grid": {
+      "absolute_pins": {
+        "total": 113,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 113,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 57,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 277,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 36,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 157,
+      "labels": 61,
+      "pins": 113
+    },
+    "WidthInch": 46.8,
+    "HeightInch": 33.1
+  },
+  {
+    "Page": "P07_ANALOG",
+    "Grid": {
+      "absolute_pins": {
+        "total": 99,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 99,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 37,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 318,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 60,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 186,
+      "labels": 72,
+      "pins": 99
+    },
+    "WidthInch": 46.8,
+    "HeightInch": 33.1
+  },
+  {
+    "Page": "P08_VGH",
+    "Grid": {
+      "absolute_pins": {
+        "total": 58,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 58,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 22,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 188,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 36,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 112,
+      "labels": 42,
+      "pins": 58
+    },
+    "WidthInch": 23.4,
+    "HeightInch": 33.2
+  },
+  {
+    "Page": "P09_VGL",
+    "Grid": {
+      "absolute_pins": {
+        "total": 144,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 144,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 65,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 399,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 58,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 236,
+      "labels": 87,
+      "pins": 135
+    },
+    "WidthInch": 46.8,
+    "HeightInch": 33.1
+  },
+  {
+    "Page": "P10_MCU",
+    "Grid": {
+      "absolute_pins": {
+        "total": 144,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 144,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 66,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 441,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 87,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 249,
+      "labels": 112,
+      "pins": 141
+    },
+    "WidthInch": 46.9,
+    "HeightInch": 33.2
+  },
+  {
+    "Page": "P11_USB",
+    "Grid": {
+      "absolute_pins": {
+        "total": 87,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 87,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 37,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 204,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 20,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 116,
+      "labels": 37,
+      "pins": 85
+    },
+    "WidthInch": 46.8,
+    "HeightInch": 33.1
+  },
+  {
+    "Page": "P12_DUT_TEST",
+    "Grid": {
+      "absolute_pins": {
+        "total": 125,
+        "off_grid": 0
+      },
+      "symbol_pin_offsets": {
+        "total": 125,
+        "off_grid": 0
+      },
+      "instance_origins": {
+        "total": 96,
+        "off_grid": 0
+      },
+      "wire_vertices": {
+        "total": 304,
+        "off_grid": 0
+      },
+      "label_anchors": {
+        "total": 83,
+        "off_grid": 0
+      }
+    },
+    "Geometry": {
+      "segments": 154,
+      "labels": 104,
+      "pins": 125
+    },
+    "WidthInch": 46.9,
+    "HeightInch": 33.1
+  }
+]
