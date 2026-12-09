@@ -1,0 +1,24 @@
+{
+  "status": "PASS_NATIVE_CONNECTIVITY_AND_DRAWN_WIRES_CAPTURE_IMPORT_PENDING",
+  "parts": 379,
+  "pins": 1035,
+  "functional_pages": 12,
+  "total_pages": 13,
+  "previous_total_pages": 36,
+  "named_nets": 181,
+  "nc_pins": 19,
+  "channels": 12,
+  "source_files_unchanged": 66,
+  "value_displays": 379,
+  "hierarchical_ports": 230,
+  "edif_sha256": "097c2ca936aad4adb12a8b73ad5108b9061e8e791d1945738eda125937705f5d",
+  "negative_tests": [
+    "disconnected hierarchical port detected",
+    "different nets short detected"
+  ],
+  "limitations": [
+    "Actual Capture 17.2 import/DSN netlist/DRC pending",
+    "MOSCATO remains original public placeholder",
+    "No KiCad electrical or PCB changes"
+  ]
+}

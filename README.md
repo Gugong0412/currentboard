@@ -2,6 +2,14 @@
 
 검증된 **12채널** 회로도와 전원·측정·ALERT 연결을 모은 브랜치입니다. 현재 회로 기준은 `R2_REPAIRED_008`이며 VGL1·2는 절연 I2C2 polling을 유지합니다.
 
+## Capture 17.2 최신 통합 회로도 — 005
+
+**실제 페이지 통합 적용: 기존 36페이지 → 기능별 12페이지 + 최상위 1장.** 전원·션트·측정부와 관련 외장 부품을 연결 배치했습니다. 이전 004는 Value 표시 수정본이며 페이지 통합본은 아래 005입니다.
+
+[다운로드 ZIP](R2_Capture17_Consolidated_005.zip) · [사용법·페이지 구성·검증](R2_CAPTURE_CONSOLIDATED_005/README.md) · [전체 통합 EDIF](R2_CAPTURE_CONSOLIDATED_005/R2_ALL_CONSOLIDATED.edf) · [비교 HTML](R2_CAPTURE_CONSOLIDATED_005/COMPARE.html)
+
+전체 EDIF 하나로 가져옵니다. 379개 부품·1,035개 핀·부품 값·12채널 구조를 보존하고 원본 넷리스트와 대조했습니다. 005의 실제 Capture 가져오기/DSN DRC는 확인 전입니다.
+
 ## 2026-12-06 2차 승인 변경 — 008
 
 **VCI SRC 피드백: R545 DNP / R546 FIT**, SRC 설정 약3.0V 유지. 평균 구간은 전원 안정화 이후~종료 전이며 전원 켜기·끄기를 제외합니다. 구간 내 슬립↔동작은 포함합니다. DUT VCI 캡은2.2µF 또는4.7µF로 미확정이며 C545는 유지했습니다.

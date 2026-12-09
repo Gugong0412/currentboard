@@ -1,0 +1,436 @@
+[
+  {
+    "name": "P01_INPUT_AUX",
+    "title": "01 / 12 V protection + AUX 5 V",
+    "width": 23386,
+    "height": 16535,
+    "parts": 25,
+    "pins": 81,
+    "originals": [
+      "B1",
+      "B2"
+    ],
+    "modules": [
+      {
+        "title": "12 V INPUT / PROTECTION",
+        "box": [
+          400,
+          800,
+          10880,
+          7888
+        ]
+      },
+      {
+        "title": "AUX 5 V BUCK",
+        "box": [
+          11900,
+          800,
+          10880,
+          7888
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P02_VBAT_CTRL",
+    "title": "02 / VBAT + CTRL 3.3 V",
+    "width": 23386,
+    "height": 16535,
+    "parts": 26,
+    "pins": 76,
+    "originals": [
+      "B3",
+      "B4"
+    ],
+    "modules": [
+      {
+        "title": "VBAT BUCK",
+        "box": [
+          400,
+          800,
+          10880,
+          7888
+        ]
+      },
+      {
+        "title": "CTRL 3.3 V LDO",
+        "box": [
+          11900,
+          800,
+          10880,
+          9384
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P03_DIG",
+    "title": "03 / DIG supply + current measurement",
+    "width": 16535,
+    "height": 11693,
+    "parts": 23,
+    "pins": 65,
+    "originals": [
+      "B5_DIG",
+      "B7_VDDI_DIG"
+    ],
+    "modules": [
+      {
+        "title": "DIG / LDO + SHUNT + INA228",
+        "box": [
+          0,
+          0,
+          16535,
+          11693
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P04_VDDI_GROUP",
+    "title": "04 / VDDI supply + VDDI / LPDP / OSC measurements",
+    "width": 23386,
+    "height": 16535,
+    "parts": 38,
+    "pins": 115,
+    "originals": [
+      "B5_VDDI",
+      "B7_VDDI",
+      "B7_VDDI_LPDP",
+      "B7_VDDI_OSC"
+    ],
+    "modules": [
+      {
+        "title": "VDDI / LDO + SHUNT + INA228",
+        "box": [
+          400,
+          800,
+          10913,
+          7717
+        ]
+      },
+      {
+        "title": "VDDI LPDP",
+        "box": [
+          11900,
+          800,
+          10560,
+          6864
+        ]
+      },
+      {
+        "title": "VDDI OSC",
+        "box": [
+          11900,
+          8600,
+          10560,
+          6864
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P05_VCI",
+    "title": "05 / VCI supply + current measurement",
+    "width": 16535,
+    "height": 11693,
+    "parts": 22,
+    "pins": 63,
+    "originals": [
+      "B5_VCI",
+      "B7_VCI"
+    ],
+    "modules": [
+      {
+        "title": "VCI / LDO + SHUNT + INA228",
+        "box": [
+          0,
+          0,
+          16535,
+          11693
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P06_IO_SYS",
+    "title": "06 / IO 1.2 V + SYS 1.8 V + level translation",
+    "width": 23386,
+    "height": 16535,
+    "parts": 32,
+    "pins": 88,
+    "originals": [
+      "B13",
+      "B6_IO",
+      "B6_SYS"
+    ],
+    "modules": [
+      {
+        "title": "IO 1.2 V LDO",
+        "box": [
+          400,
+          800,
+          9600,
+          8280
+        ]
+      },
+      {
+        "title": "SYS 1.8 V LDO",
+        "box": [
+          11900,
+          800,
+          9600,
+          8280
+        ]
+      },
+      {
+        "title": "CONTROL LEVEL TRANSLATION",
+        "box": [
+          400,
+          9600,
+          9600,
+          6360
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P07_ANALOG",
+    "title": "07 / MOSCATO interface + AVDDH measurements",
+    "width": 23386,
+    "height": 16535,
+    "parts": 25,
+    "pins": 87,
+    "originals": [
+      "B7_AVDDH1",
+      "B7_AVDDH2",
+      "B7_AVDDH2_GM",
+      "B9"
+    ],
+    "modules": [
+      {
+        "title": "MOSCATO PLACEHOLDER",
+        "box": [
+          400,
+          800,
+          9920,
+          5270
+        ]
+      },
+      {
+        "title": "AVDDH1",
+        "box": [
+          11900,
+          800,
+          9920,
+          6448
+        ]
+      },
+      {
+        "title": "AVDDH2 S/O",
+        "box": [
+          400,
+          8200,
+          9920,
+          6448
+        ]
+      },
+      {
+        "title": "AVDDH2 GM",
+        "box": [
+          11900,
+          8200,
+          9920,
+          6448
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P08_VGH",
+    "title": "08 / VGH1 + VGH2 measurements",
+    "width": 11693,
+    "height": 16535,
+    "parts": 16,
+    "pins": 52,
+    "originals": [
+      "B7_VGH",
+      "B7_VGH2"
+    ],
+    "modules": [
+      {
+        "title": "VGH1",
+        "box": [
+          400,
+          800,
+          10880,
+          7072
+        ]
+      },
+      {
+        "title": "VGH2",
+        "box": [
+          400,
+          8600,
+          10880,
+          7072
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P09_VGL",
+    "title": "09 / Floating power + isolated I2C + VGL1 / VGL2",
+    "width": 23386,
+    "height": 16535,
+    "parts": 36,
+    "pins": 115,
+    "originals": [
+      "B8_INA",
+      "B8_ISO",
+      "B8_PWR",
+      "B8_VGL2"
+    ],
+    "modules": [
+      {
+        "title": "FLOATING POWER / GND_F",
+        "box": [
+          400,
+          800,
+          9920,
+          6944
+        ]
+      },
+      {
+        "title": "I2C ISOLATION",
+        "box": [
+          11900,
+          800,
+          9920,
+          6696
+        ]
+      },
+      {
+        "title": "VGL1 / POLLING",
+        "box": [
+          400,
+          8300,
+          9920,
+          6448
+        ]
+      },
+      {
+        "title": "VGL2 / POLLING",
+        "box": [
+          11900,
+          8300,
+          9920,
+          6448
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P10_MCU",
+    "title": "10 / MCU + decoupling + clock + reset / SWD + indicators",
+    "width": 23386,
+    "height": 16535,
+    "parts": 41,
+    "pins": 119,
+    "originals": [
+      "B11_CLOCK",
+      "B11_CORE",
+      "B11_DEBUG",
+      "B11_POWER",
+      "B15"
+    ],
+    "modules": [
+      {
+        "title": "MCU / POWER / CLOCK / DEBUG",
+        "box": [
+          400,
+          800,
+          13200,
+          11605
+        ]
+      },
+      {
+        "title": "INDICATORS / SERVICE POINTS",
+        "box": [
+          14300,
+          800,
+          8800,
+          7260
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P11_USB",
+    "title": "11 / USB-C + protection + ADuM4160 isolation",
+    "width": 23386,
+    "height": 16535,
+    "parts": 20,
+    "pins": 70,
+    "originals": [
+      "B12_CONNECTOR",
+      "B12_ISOLATOR"
+    ],
+    "modules": [
+      {
+        "title": "USB-C / ESD / ISOLATION / MCU INTERFACE",
+        "box": [
+          400,
+          800,
+          22000,
+          15000
+        ]
+      }
+    ]
+  },
+  {
+    "name": "P12_DUT_TEST",
+    "title": "12 / DUT connectors + test point index",
+    "width": 23386,
+    "height": 16535,
+    "parts": 75,
+    "pins": 104,
+    "originals": [
+      "B10_A",
+      "B10_B",
+      "B14"
+    ],
+    "modules": [
+      {
+        "title": "DUT CONNECTORS",
+        "box": [
+          400,
+          800,
+          10560,
+          10560
+        ]
+      },
+      {
+        "title": "TEST POINTS / NET INDEX",
+        "box": [
+          11900,
+          800,
+          10560,
+          10560
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ROOT",
+    "title": "ROOT / 12 functional pages",
+    "width": 46772,
+    "height": 33110,
+    "parts": 379,
+    "pins": 1035,
+    "originals": [
+      "DDI_Phase2_2_R2"
+    ],
+    "modules": []
+  }
+]

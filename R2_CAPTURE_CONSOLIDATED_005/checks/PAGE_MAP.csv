@@ -1,0 +1,13 @@
+﻿Page,Title,OriginalSheets,Parts,Pins
+P01_INPUT_AUX,01 / 12 V protection + AUX 5 V,B1;B2,25,81
+P02_VBAT_CTRL,02 / VBAT + CTRL 3.3 V,B3;B4,26,76
+P03_DIG,03 / DIG supply + current measurement,B5_DIG;B7_VDDI_DIG,23,65
+P04_VDDI_GROUP,04 / VDDI supply + VDDI / LPDP / OSC measurements,B5_VDDI;B7_VDDI;B7_VDDI_LPDP;B7_VDDI_OSC,38,115
+P05_VCI,05 / VCI supply + current measurement,B5_VCI;B7_VCI,22,63
+P06_IO_SYS,06 / IO 1.2 V + SYS 1.8 V + level translation,B13;B6_IO;B6_SYS,32,88
+P07_ANALOG,07 / MOSCATO interface + AVDDH measurements,B7_AVDDH1;B7_AVDDH2;B7_AVDDH2_GM;B9,25,87
+P08_VGH,08 / VGH1 + VGH2 measurements,B7_VGH;B7_VGH2,16,52
+P09_VGL,09 / Floating power + isolated I2C + VGL1 / VGL2,B8_INA;B8_ISO;B8_PWR;B8_VGL2,36,115
+P10_MCU,10 / MCU + decoupling + clock + reset / SWD + indicators,B11_CLOCK;B11_CORE;B11_DEBUG;B11_POWER;B15,41,119
+P11_USB,11 / USB-C + protection + ADuM4160 isolation,B12_CONNECTOR;B12_ISOLATOR,20,70
+P12_DUT_TEST,12 / DUT connectors + test point index,B10_A;B10_B;B14,75,104
