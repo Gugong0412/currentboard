@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "pages": [
+    "P01_INPUT_AUX",
+    "P02_VBAT_CTRL",
+    "P03_DIG",
+    "P04_VDDI_GROUP",
+    "P05_VCI",
+    "P06_IO_SYS",
+    "P07_ANALOG",
+    "P08_VGH",
+    "P09_VGL",
+    "P10_MCU",
+    "P11_USB",
+    "P12_DUT_TEST",
+    "ROOT"
+  ],
+  "imagesDecoded": 26,
+  "linksExist": true,
+  "comparisonToggle": true,
+  "zoom": true,
+  "javascriptErrors": []
+}

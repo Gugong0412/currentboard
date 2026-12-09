@@ -1,0 +1,54 @@
+[
+  {
+    "name": "P01_INPUT_AUX",
+    "title": "01 / 12 V protection + AUX 5 V"
+  },
+  {
+    "name": "P02_VBAT_CTRL",
+    "title": "02 / VBAT + CTRL 3.3 V"
+  },
+  {
+    "name": "P03_DIG",
+    "title": "03 / DIG supply + current measurement"
+  },
+  {
+    "name": "P04_VDDI_GROUP",
+    "title": "04 / VDDI supply + VDDI / LPDP / OSC measurements"
+  },
+  {
+    "name": "P05_VCI",
+    "title": "05 / VCI supply + current measurement"
+  },
+  {
+    "name": "P06_IO_SYS",
+    "title": "06 / IO 1.2 V + SYS 1.8 V + level translation"
+  },
+  {
+    "name": "P07_ANALOG",
+    "title": "07 / MOSCATO interface + AVDDH measurements"
+  },
+  {
+    "name": "P08_VGH",
+    "title": "08 / VGH1 + VGH2 measurements"
+  },
+  {
+    "name": "P09_VGL",
+    "title": "09 / Floating power + isolated I2C + VGL1 / VGL2"
+  },
+  {
+    "name": "P10_MCU",
+    "title": "10 / MCU + decoupling + clock + reset / SWD + indicators"
+  },
+  {
+    "name": "P11_USB",
+    "title": "11 / USB-C + protection + ADuM4160 isolation"
+  },
+  {
+    "name": "P12_DUT_TEST",
+    "title": "12 / DUT connectors + test point index"
+  },
+  {
+    "name": "ROOT",
+    "title": "ROOT / 12 functional pages"
+  }
+]

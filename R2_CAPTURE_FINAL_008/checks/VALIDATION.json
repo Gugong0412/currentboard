@@ -1,0 +1,37 @@
+{
+  "status": "PASS_STATIC_FULL_DESIGN_TARGET_CAPTURE_IMPORT_PENDING",
+  "physical_parts": 379,
+  "physical_pins": 1035,
+  "measurement_channels": 12,
+  "functional_pages": 12,
+  "total_pages": 13,
+  "power_symbols": 214,
+  "power_domains": [
+    "GND",
+    "GND_F",
+    "USB_GND"
+  ],
+  "pwr_rtn_power_symbols": 0,
+  "pwr_rtn_label_only": true,
+  "grid_mil": 50,
+  "connectivity_unchanged": true,
+  "component_properties_unchanged": true,
+  "source_files_unchanged": 206,
+  "removed_ground_strokes": 546,
+  "root_geometry": {
+    "segments": 230,
+    "labels": 230,
+    "pins": 230
+  },
+  "negative_tests": [
+    "hierarchy open rejected",
+    "GND to PWR_RTN short rejected"
+  ],
+  "edif_sha256": "47b9a0c0736c55587e63cbf2003dead610f9ce642d5d7cc3ef8678b59954a707",
+  "capture_runtime": "User reported INPUT_AUX 007 working; complete 008 import not yet verified",
+  "limitations": [
+    "Capture 17.2 DSN/netlist/DRC pending",
+    "No electrical design changes",
+    "MOSCATO public placeholder unchanged"
+  ]
+}
