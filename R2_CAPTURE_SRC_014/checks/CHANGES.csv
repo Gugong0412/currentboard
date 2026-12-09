@@ -1,0 +1,15 @@
+﻿Reference,Field,Before,After
+R546,Value,0R [DNP],0R
+R546,Population,DNP,FIT
+R546,DNP,yes,no
+R546,Note,R009: SRC feedback DNP; DUT link fitted. Fit exactly one link; change only with power off.,R011: SRC feedback fitted; R545 DUT DNP. Fit exactly one link; change only with power off.
+R546,MPN,,%54869%%51064% %54596%%50836%: %51648%%51221%%44050%%183%%51221%%44201% %44396%%47588%%54408%
+R546,Manufacturer,,YAGEO %54980%%48372%
+R546,Rating,,"jumper; %8804%50m%937% %47785%%54364%, %8805%0.1W"
+R545,Value,0R,0R [DNP]
+R545,Population,FIT,DNP
+R545,DNP,no,yes
+R545,Note,R009: DUT feedback fitted; SRC link DNP. Fit exactly one link; change only with power off.,R011: DUT feedback DNP; R546 SRC fitted. Fit exactly one link; change only with power off.
+R545,MPN,,%54869%%51064% %54596%%50836%: %51648%%51221%%44050%%183%%51221%%44201% %44396%%47588%%54408%
+R545,Manufacturer,,YAGEO %54980%%48372%
+R545,Rating,,"jumper; %8804%50m%937% %47785%%54364%, %8805%0.1W"

@@ -1,0 +1,23 @@
+{
+  "status": "PASS_STATIC_CAPTURE_IMPORT_PENDING_HARDWARE_HOLD",
+  "parts": 379,
+  "physical_pins": 1035,
+  "channels": 12,
+  "nc_pins": 19,
+  "pages": 13,
+  "grid_mil": 100,
+  "changed_parts": [
+    "R545",
+    "R546"
+  ],
+  "native_net_graph_unchanged": true,
+  "geometry_unchanged": true,
+  "negative_tests": [
+    "both links fitted rejected",
+    "neither link fitted rejected"
+  ],
+  "native_sha256": "3c63bee42df65d9e58130718750d1147822b49e219f100636d7ca21eecf28d8e",
+  "edif_sha256": "4d2eda67b98bfa44a01ea054491be6beda2d645a3adb8a07e9c38a6fdd939b2f",
+  "power_symbols": 214,
+  "pwr_rtn_label_only": true
+}
