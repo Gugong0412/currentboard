@@ -1,0 +1,1036 @@
+﻿Reference,Value,Pin,ContractPinName,ActualEDIFNet,Scope
+J100,12V INPUT,1,CENTER,VIN_12V_RAW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J100,12V INPUT,2,SLEEVE,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J100,12V INPUT,3,SWITCH,unconnected-(J100-SWITCH-Pad3),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,1,IN,VIN_12V_RAW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,2,IN,VIN_12V_RAW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,3,UVLO,/B1/PWR_UVLO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,4,NC,unconnected-(U100-NC-Pad4),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,5,OVP,/B1/PWR_OVP,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,6,MODE,PWR_RTN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,7,SHDN,unconnected-(U100-SHDN-Pad7),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,8,RTN,PWR_RTN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,9,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,10,IMON,unconnected-(U100-IMON-Pad10),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,11,ILIM,/B1/PWR_ILIM,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,12,DVDT,/B1/PWR_DVDT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,13,NC,unconnected-(U100-NC-Pad13),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,14,FLT,PWR_FLT_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,15,OUT,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,16,OUT,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U100,TPS26600PWPR,17,EP_RTN,PWR_RTN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C100,100n,1,1,VIN_12V_RAW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C100,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C104,4.7u,1,1,VIN_12V_RAW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C104,4.7u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+D100,18V BIDIR,1,A1,VIN_12V_RAW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+D100,18V BIDIR,2,A2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C102,47u,1,+,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C102,47u,2,-,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C103,100n,1,1,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C103,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R100,110k,1,1,VIN_12V_RAW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R100,110k,2,2,/B1/PWR_UVLO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R101,4.99k,1,1,/B1/PWR_UVLO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R101,4.99k,2,2,/B1/PWR_OVP,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R102,10k,1,1,/B1/PWR_OVP,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R102,10k,2,2,PWR_RTN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C101,100n,1,1,/B1/PWR_DVDT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C101,100n,2,2,PWR_RTN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R103,8.06k,1,1,/B1/PWR_ILIM,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R103,8.06k,2,2,PWR_RTN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R104,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R104,10k,2,2,PWR_FLT_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,1,SW,/B2/AUX_5V_SW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,2,SW,/B2/AUX_5V_SW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,3,SW,/B2/AUX_5V_SW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,4,PG,PG_AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,5,FB,/B2/AUX_5V_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,6,AGND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,7,FSW,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,8,DEF,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,9,SS_TR,/B2/AUX_5V_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,10,AVIN,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,11,PVIN,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,12,PVIN,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,13,EN,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,14,VOS,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,15,PGND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,16,PGND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U200,TPS62130ARGTR,17,EP_GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C200,10u,1,1,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C200,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C201,10u,1,1,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C201,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C202,100n,1,1,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C202,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+L200,2.2uH,1,1,/B2/AUX_5V_SW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+L200,2.2uH,2,2,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C203,22u,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C203,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C204,22u,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C204,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R200,523k,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R200,523k,2,2,/B2/AUX_5V_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R201,2k,1,1,/B2/AUX_5V_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R201,2k,2,2,/B2/AUX_5V_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R202,100k,1,1,/B2/AUX_5V_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R202,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C205,3.3n,1,1,/B2/AUX_5V_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C205,3.3n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R203,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R203,10k,2,2,PG_AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,1,SW,/B3/VBAT_SW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,2,SW,/B3/VBAT_SW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,3,SW,/B3/VBAT_SW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,4,PG,PG_VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,5,FB,/B3/VBAT_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,6,AGND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,7,FSW,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,8,DEF,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,9,SS_TR,/B3/VBAT_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,10,AVIN,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,11,PVIN,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,12,PVIN,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,13,EN,EN_VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,14,VOS,VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,15,PGND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,16,PGND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U300,TPS62130ARGTR,17,EP_GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C300,10u,1,1,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C300,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C301,10u,1,1,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C301,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C302,100n,1,1,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C302,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+L300,2.2uH,1,1,/B3/VBAT_SW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+L300,2.2uH,2,2,VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C303,22u,1,1,VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C303,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C304,22u,1,1,VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C304,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R300,374k,1,1,VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R300,374k,2,2,/B3/VBAT_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R301,1k,1,1,/B3/VBAT_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R301,1k,2,2,/B3/VBAT_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R302,100k,1,1,/B3/VBAT_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R302,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C305,3.3n,1,1,/B3/VBAT_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C305,3.3n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R303,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R303,10k,2,2,PG_VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R304,100k,1,1,EN_VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R304,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R305,1k,1,1,VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R305,1k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,1,OUT,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,2,OUT,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,3,FB,/B4/CTRL_3V3_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,5,PG,PG_CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,6,SS_CTRL,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,7,EN,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,8,NR_SS,/B4/CTRL_3V3_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,9,IN,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,10,IN,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U400,TPS7A9001DSKR,11,EP_GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C400,22u,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C400,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C401,22u,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C401,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C402,100n,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C402,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C403,22u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C403,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C404,22u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C404,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C405,100n,1,1,/B4/CTRL_3V3_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C405,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R404,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R404,10k,2,2,PG_CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R400,464k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R400,464k,2,2,/B4/CTRL_3V3_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R401,4.75k,1,1,/B4/CTRL_3V3_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R401,4.75k,2,2,/B4/CTRL_3V3_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R402,150k,1,1,/B4/CTRL_3V3_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R402,150k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C406,100p [DNP],1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C406,100p [DNP],2,2,/B4/CTRL_3V3_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,1,OUT,VDDI_DIG_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,2,OUT,VDDI_DIG_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,3,FB,/B5_DIG/VDDI_DIG_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,5,PG,PG_VDDI_DIG,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,6,SS_CTRL,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,7,EN,EN_VDDI_DIG,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,8,NR_SS,/B5_DIG/VDDI_DIG_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,9,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,10,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U500,TPS7A9001DSKR,11,EP_GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C500,10u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C500,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C502,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C502,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C503,22u,1,1,VDDI_DIG_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C503,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C504,22u,1,1,VDDI_DIG_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C504,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R507,20R,1,FORCE_SRC,VDDI_DIG_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R507,20R,2,FORCE_DUT,VDDI_DIG_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R507,20R,3,SENSE_SRC,VDDI_DIG_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R507,20R,4,SENSE_DUT,VDDI_DIG_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R506,0R,1,1,VDDI_DIG_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R506,0R,2,2,/B5_DIG/VDDI_DIG_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R505,0R [DNP],1,1,VDDI_DIG_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R505,0R [DNP],2,2,/B5_DIG/VDDI_DIG_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R500,82.5k,1,1,/B5_DIG/VDDI_DIG_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R500,82.5k,2,2,/B5_DIG/VDDI_DIG_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R502,150k,1,1,/B5_DIG/VDDI_DIG_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R502,150k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C506,100p [DNP],1,1,/B5_DIG/VDDI_DIG_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C506,100p [DNP],2,2,/B5_DIG/VDDI_DIG_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R503,100k,1,1,EN_VDDI_DIG,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R503,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R504,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R504,10k,2,2,PG_VDDI_DIG,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C505,100n,1,1,/B5_DIG/VDDI_DIG_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C505,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R700,0R,1,1,VDDI_DIG_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R700,0R,2,2,/B7_VDDI_DIG/VDDI_DIG_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R701,0R,1,1,VDDI_DIG_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R701,0R,2,2,/B7_VDDI_DIG/VDDI_DIG_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C701,1n [DNP],1,1,/B7_VDDI_DIG/VDDI_DIG_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C701,1n [DNP],2,2,/B7_VDDI_DIG/VDDI_DIG_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,1,A1,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,2,A0,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,3,ALERT,ALERT_VDDI_DIG_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,8,VBUS,VDDI_DIG_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,9,IN_MINUS,/B7_VDDI_DIG/VDDI_DIG_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U700,INA228AIDGSR,10,IN_PLUS,/B7_VDDI_DIG/VDDI_DIG_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C700,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C700,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C702,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C702,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R702,4.7k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R702,4.7k,2,2,ALERT_VDDI_DIG_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R708,2.2k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R708,2.2k,2,2,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R709,2.2k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R709,2.2k,2,2,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,1,OUT,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,2,OUT,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,3,FB,/B5_VDDI/VDDI_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,5,PG,PG_VDDI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,6,SS_CTRL,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,7,EN,EN_VDDI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,8,NR_SS,/B5_VDDI/VDDI_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,9,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,10,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U520,TPS7A9001DSKR,11,EP_GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C520,10u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C520,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C522,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C522,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C523,22u,1,1,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C523,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C524,22u,1,1,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C524,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R527,20R,1,FORCE_SRC,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R527,20R,2,FORCE_DUT,VDDI_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R527,20R,3,SENSE_SRC,VDDI_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R527,20R,4,SENSE_DUT,VDDI_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R526,0R,1,1,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R526,0R,2,2,/B5_VDDI/VDDI_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R525,0R [DNP],1,1,VDDI_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R525,0R [DNP],2,2,/B5_VDDI/VDDI_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R520,187k,1,1,/B5_VDDI/VDDI_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R520,187k,2,2,/B5_VDDI/VDDI_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R521,499R,1,1,/B5_VDDI/VDDI_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R521,499R,2,2,/B5_VDDI/VDDI_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R522,150k,1,1,/B5_VDDI/VDDI_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R522,150k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C526,100p [DNP],1,1,/B5_VDDI/VDDI_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C526,100p [DNP],2,2,/B5_VDDI/VDDI_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R523,100k,1,1,EN_VDDI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R523,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R524,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R524,10k,2,2,PG_VDDI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C525,100n,1,1,/B5_VDDI/VDDI_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C525,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R710,0R,1,1,VDDI_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R710,0R,2,2,/B7_VDDI/VDDI_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R711,0R,1,1,VDDI_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R711,0R,2,2,/B7_VDDI/VDDI_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C711,1n [DNP],1,1,/B7_VDDI/VDDI_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C711,1n [DNP],2,2,/B7_VDDI/VDDI_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,1,A1,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,2,A0,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,3,ALERT,ALERT_VDDI_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,8,VBUS,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,9,IN_MINUS,/B7_VDDI/VDDI_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U710,INA228AIDGSR,10,IN_PLUS,/B7_VDDI/VDDI_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C710,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C710,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C712,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C712,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R712,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R712,10k,2,2,ALERT_VDDI_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R787,20R,1,FORCE_SRC,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R787,20R,2,FORCE_DUT,VDDI_LPDP_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R787,20R,3,SENSE_SRC,VDDI_LPDP_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R787,20R,4,SENSE_DUT,VDDI_LPDP_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,1,A1,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,2,A0,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,3,ALERT,ALERT_VDDI_LPDP_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,8,VBUS,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,9,IN_MINUS,/B7_VDDI_LPDP/VDDI_LPDP_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U780,INA228AIDGSR,10,IN_PLUS,/B7_VDDI_LPDP/VDDI_LPDP_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R780,0R,1,1,VDDI_LPDP_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R780,0R,2,2,/B7_VDDI_LPDP/VDDI_LPDP_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R781,0R,1,1,VDDI_LPDP_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R781,0R,2,2,/B7_VDDI_LPDP/VDDI_LPDP_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C781,1n [DNP],1,1,/B7_VDDI_LPDP/VDDI_LPDP_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C781,1n [DNP],2,2,/B7_VDDI_LPDP/VDDI_LPDP_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C780,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C780,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C782,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C782,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R782,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R782,10k,2,2,ALERT_VDDI_LPDP_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R797,20R,1,FORCE_SRC,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R797,20R,2,FORCE_DUT,VDDI_OSC_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R797,20R,3,SENSE_SRC,VDDI_OSC_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R797,20R,4,SENSE_DUT,VDDI_OSC_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,1,A1,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,2,A0,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,3,ALERT,ALERT_VDDI_OSC_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,8,VBUS,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,9,IN_MINUS,/B7_VDDI_OSC/VDDI_OSC_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U790,INA228AIDGSR,10,IN_PLUS,/B7_VDDI_OSC/VDDI_OSC_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R790,0R,1,1,VDDI_OSC_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R790,0R,2,2,/B7_VDDI_OSC/VDDI_OSC_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R791,0R,1,1,VDDI_OSC_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R791,0R,2,2,/B7_VDDI_OSC/VDDI_OSC_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C791,1n [DNP],1,1,/B7_VDDI_OSC/VDDI_OSC_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C791,1n [DNP],2,2,/B7_VDDI_OSC/VDDI_OSC_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C790,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C790,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C792,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C792,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R792,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R792,10k,2,2,ALERT_VDDI_OSC_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,1,OUT,VCI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,2,OUT,VCI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,3,FB,/B5_VCI/VCI_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,5,PG,PG_VCI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,6,SS_CTRL,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,7,EN,EN_VCI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,8,NR_SS,/B5_VCI/VCI_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,9,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,10,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U540,TPS7A9001DSKR,11,EP_GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C540,10u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C540,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C542,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C542,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C543,22u,1,1,VCI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C543,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C544,22u,1,1,VCI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C544,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R547,100R,1,FORCE_SRC,VCI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R547,100R,2,FORCE_DUT,VCI_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R547,100R,3,SENSE_SRC,VCI_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R547,100R,4,SENSE_DUT,VCI_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R546,0R,1,1,VCI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R546,0R,2,2,/B5_VCI/VCI_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R545,0R [DNP],1,1,VCI_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R545,0R [DNP],2,2,/B5_VCI/VCI_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R540,412k,1,1,/B5_VCI/VCI_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R540,412k,2,2,/B5_VCI/VCI_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R541,499R,1,1,/B5_VCI/VCI_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R541,499R,2,2,/B5_VCI/VCI_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R542,150k,1,1,/B5_VCI/VCI_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R542,150k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C546,100p [DNP],1,1,/B5_VCI/VCI_FB_SEL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C546,100p [DNP],2,2,/B5_VCI/VCI_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R543,100k,1,1,EN_VCI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R543,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R544,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R544,10k,2,2,PG_VCI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C545,100n,1,1,/B5_VCI/VCI_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C545,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R720,0R,1,1,VCI_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R720,0R,2,2,/B7_VCI/VCI_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R721,0R,1,1,VCI_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R721,0R,2,2,/B7_VCI/VCI_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C721,1n [DNP],1,1,/B7_VCI/VCI_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C721,1n [DNP],2,2,/B7_VCI/VCI_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,1,A1,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,2,A0,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,3,ALERT,ALERT_VCI_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,8,VBUS,VCI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,9,IN_MINUS,/B7_VCI/VCI_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U720,INA228AIDGSR,10,IN_PLUS,/B7_VCI/VCI_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C720,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C720,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C722,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C722,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R722,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R722,10k,2,2,ALERT_VCI_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,1,OUT,VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,2,OUT,VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,3,FB,/B6_IO/VDDIO1V2_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,5,PG,PG_VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,6,SS_CTRL,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,7,EN,EN_VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,8,NR_SS,/B6_IO/VDDIO1V2_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,9,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,10,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U600,TPS7A9001DSKR,11,EP_GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C600,10u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C600,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C602,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C602,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C603,22u,1,1,VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C603,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C604,22u,1,1,VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C604,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C605,100n,1,1,/B6_IO/VDDIO1V2_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C605,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R603,100k,1,1,EN_VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R603,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R604,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R604,10k,2,2,PG_VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R600,75k,1,1,VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R600,75k,2,2,/B6_IO/VDDIO1V2_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R602,150k,1,1,/B6_IO/VDDIO1V2_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R602,150k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C606,100p [DNP],1,1,VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C606,100p [DNP],2,2,/B6_IO/VDDIO1V2_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,1,OUT,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,2,OUT,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,3,FB,/B6_SYS/SYS_1V8_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,5,PG,PG_SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,6,SS_CTRL,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,7,EN,EN_SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,8,NR_SS,/B6_SYS/SYS_1V8_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,9,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,10,IN,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U620,TPS7A9001DSKR,11,EP_GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C620,10u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C620,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C622,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C622,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C623,22u,1,1,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C623,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C624,22u,1,1,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C624,22u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C625,100n,1,1,/B6_SYS/SYS_1V8_NR_SS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C625,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R623,100k,1,1,EN_SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R623,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R624,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R624,10k,2,2,PG_SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R620,187k,1,1,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R620,187k,2,2,/B6_SYS/SYS_1V8_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R621,499R,1,1,/B6_SYS/SYS_1V8_FB_MID,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R621,499R,2,2,/B6_SYS/SYS_1V8_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R622,150k,1,1,/B6_SYS/SYS_1V8_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R622,150k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C626,100p [DNP],1,1,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C626,100p [DNP],2,2,/B6_SYS/SYS_1V8_FB,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1300,SN74AXC2T45DCTR,1,VCCA,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1300,SN74AXC2T45DCTR,2,A1,MOSCATO_EN_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1300,SN74AXC2T45DCTR,3,A2,DDI_RESET_N_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1300,SN74AXC2T45DCTR,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1300,SN74AXC2T45DCTR,5,DIR,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1300,SN74AXC2T45DCTR,6,B2,/B13/DDI_RESET_N_B,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1300,SN74AXC2T45DCTR,7,B1,/B13/MOSCATO_EN_B,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1300,SN74AXC2T45DCTR,8,VCCB,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1300,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1300,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1301,100n,1,1,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1301,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1300,10k,1,1,MOSCATO_EN_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1300,10k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1301,10k,1,1,DDI_RESET_N_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1301,10k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1302,47R,1,1,/B13/MOSCATO_EN_B,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1302,47R,2,2,MOSCATO_EN_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1304,10k,1,1,MOSCATO_EN_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1304,10k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1303,47R,1,1,/B13/DDI_RESET_N_B,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1303,47R,2,2,DDI_RESET_N_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1305,10k,1,1,DDI_RESET_N_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1305,10k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,1,VBAT,VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,2,VDD1V8,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,3,VDDI_B,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,4,EN,MOSCATO_EN_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,5,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,6,AVDDH1,AVDDH1_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,7,AVDDH2,AVDDH2_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,8,VGH,VGH_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U900,MOSCATO_PLACEHOLDER,9,VGL,VGL_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R737,3.01R,1,FORCE_SRC,AVDDH1_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R737,3.01R,2,FORCE_DUT,AVDDH1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R737,3.01R,3,SENSE_SRC,AVDDH1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R737,3.01R,4,SENSE_DUT,AVDDH1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,1,A1,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,2,A0,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,3,ALERT,ALERT_AVDDH1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,8,VBUS,AVDDH1_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,9,IN_MINUS,/B7_AVDDH1/AVDDH1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U730,INA228AIDGSR,10,IN_PLUS,/B7_AVDDH1/AVDDH1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R730,0R,1,1,AVDDH1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R730,0R,2,2,/B7_AVDDH1/AVDDH1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R731,0R,1,1,AVDDH1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R731,0R,2,2,/B7_AVDDH1/AVDDH1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C731,1n [DNP],1,1,/B7_AVDDH1/AVDDH1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C731,1n [DNP],2,2,/B7_AVDDH1/AVDDH1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C730,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C730,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C732,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C732,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R732,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R732,10k,2,2,ALERT_AVDDH1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R747,3.01R,1,FORCE_SRC,AVDDH2_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R747,3.01R,2,FORCE_DUT,AVDDH2_S_O_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R747,3.01R,3,SENSE_SRC,AVDDH2_S_O_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R747,3.01R,4,SENSE_DUT,AVDDH2_S_O_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,1,A1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,2,A0,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,3,ALERT,ALERT_AVDDH2_S_O_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,8,VBUS,AVDDH2_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,9,IN_MINUS,/B7_AVDDH2/AVDDH2_S_O_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U740,INA228AIDGSR,10,IN_PLUS,/B7_AVDDH2/AVDDH2_S_O_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R740,0R,1,1,AVDDH2_S_O_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R740,0R,2,2,/B7_AVDDH2/AVDDH2_S_O_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R741,0R,1,1,AVDDH2_S_O_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R741,0R,2,2,/B7_AVDDH2/AVDDH2_S_O_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C741,1n [DNP],1,1,/B7_AVDDH2/AVDDH2_S_O_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C741,1n [DNP],2,2,/B7_AVDDH2/AVDDH2_S_O_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C740,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C740,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C742,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C742,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R742,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R742,10k,2,2,ALERT_AVDDH2_S_O_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R767,3.01R,1,FORCE_SRC,AVDDH2_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R767,3.01R,2,FORCE_DUT,AVDDH2_GM_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R767,3.01R,3,SENSE_SRC,AVDDH2_GM_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R767,3.01R,4,SENSE_DUT,AVDDH2_GM_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,1,A1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,2,A0,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,3,ALERT,ALERT_AVDDH2_GM_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,8,VBUS,AVDDH2_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,9,IN_MINUS,/B7_AVDDH2_GM/AVDDH2_GM_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U760,INA228AIDGSR,10,IN_PLUS,/B7_AVDDH2_GM/AVDDH2_GM_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R760,0R,1,1,AVDDH2_GM_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R760,0R,2,2,/B7_AVDDH2_GM/AVDDH2_GM_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R761,0R,1,1,AVDDH2_GM_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R761,0R,2,2,/B7_AVDDH2_GM/AVDDH2_GM_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C761,1n [DNP],1,1,/B7_AVDDH2_GM/AVDDH2_GM_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C761,1n [DNP],2,2,/B7_AVDDH2_GM/AVDDH2_GM_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C760,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C760,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C762,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C762,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R762,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R762,10k,2,2,ALERT_AVDDH2_GM_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R757,3.01R,1,FORCE_SRC,VGH_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R757,3.01R,2,FORCE_DUT,VGH1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R757,3.01R,3,SENSE_SRC,VGH1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R757,3.01R,4,SENSE_DUT,VGH1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,1,A1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,2,A0,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,3,ALERT,ALERT_VGH1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,8,VBUS,VGH_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,9,IN_MINUS,/B7_VGH/VGH1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U750,INA228AIDGSR,10,IN_PLUS,/B7_VGH/VGH1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R750,0R,1,1,VGH1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R750,0R,2,2,/B7_VGH/VGH1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R751,0R,1,1,VGH1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R751,0R,2,2,/B7_VGH/VGH1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C751,1n [DNP],1,1,/B7_VGH/VGH1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C751,1n [DNP],2,2,/B7_VGH/VGH1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C750,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C750,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C752,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C752,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R752,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R752,10k,2,2,ALERT_VGH1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R777,3.01R,1,FORCE_SRC,VGH_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R777,3.01R,2,FORCE_DUT,VGH2_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R777,3.01R,3,SENSE_SRC,VGH2_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R777,3.01R,4,SENSE_DUT,VGH2_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,1,A1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,2,A0,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,3,ALERT,ALERT_VGH2_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,4,SDA,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,5,SCL,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,6,VS,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,7,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,8,VBUS,VGH_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,9,IN_MINUS,/B7_VGH2/VGH2_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U770,INA228AIDGSR,10,IN_PLUS,/B7_VGH2/VGH2_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R770,0R,1,1,VGH2_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R770,0R,2,2,/B7_VGH2/VGH2_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R771,0R,1,1,VGH2_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R771,0R,2,2,/B7_VGH2/VGH2_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C771,1n [DNP],1,1,/B7_VGH2/VGH2_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C771,1n [DNP],2,2,/B7_VGH2/VGH2_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C770,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C770,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C772,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C772,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R772,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R772,10k,2,2,ALERT_VGH2_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U800,RFM-0505S,1,VIN_MINUS,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U800,RFM-0505S,2,VIN_PLUS,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U800,RFM-0505S,3,VOUT_MINUS,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U800,RFM-0505S,4,VOUT_PLUS,RAW_5V_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C800,10u,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C800,10u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C801,100n,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C801,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R800,220R,1,1,RAW_5V_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R800,220R,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+NT800,NET_TIE,1,1,VGL_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+NT800,NET_TIE,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,1,OUT,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,2,DNC,unconnected-(U810-DNC-Pad2),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,3,PG,PG_F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,4,GND,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,5,EN,RAW_5V_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,6,NC,unconnected-(U810-NC-Pad6),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,7,DELAY,unconnected-(U810-DELAY-Pad7),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,8,IN,RAW_5V_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U810,TPS7A1633DGNR,9,EP_GND,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C810,22u,1,1,RAW_5V_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C810,22u,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C811,100n,1,1,RAW_5V_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C811,100n,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C812,22u,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C812,22u,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C813,100n,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C813,100n,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R810,10k,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R810,10k,2,2,PG_F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,1,GND1,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,2,NC,unconnected-(U830-NC-Pad2),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,3,VCC1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,4,NC,unconnected-(U830-NC-Pad4),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,5,SDA1,I2C2_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,6,SCL1,I2C2_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,7,GND1,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,8,NC,unconnected-(U830-NC-Pad8),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,9,GND2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,10,NC,unconnected-(U830-NC-Pad10),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,11,SCL2,I2C2_SCL_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,12,SDA2,I2C2_SDA_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,13,NC,unconnected-(U830-NC-Pad13),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,14,VCC2,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,15,NC,unconnected-(U830-NC-Pad15),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U830,ISO1641DWR,16,GND2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C830,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C830,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C831,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C831,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C832,100n,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C832,100n,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C833,1u,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C833,1u,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R830,2.2k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R830,2.2k,2,2,I2C2_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R831,2.2k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R831,2.2k,2,2,I2C2_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R832,2.2k,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R832,2.2k,2,2,I2C2_SDA_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R833,2.2k,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R833,2.2k,2,2,I2C2_SCL_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R807,20R,1,FORCE_SRC,VGL_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R807,20R,2,FORCE_DUT,VGL1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R807,20R,3,SENSE_SRC,VGL1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R807,20R,4,SENSE_DUT,VGL1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,1,A1,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,2,A0,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,3,ALERT,ALERT_VGL1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,4,SDA,I2C2_SDA_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,5,SCL,I2C2_SCL_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,6,VS,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,7,GND,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,8,VBUS,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,9,IN_MINUS,/B8_INA/VGL1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U820,INA228AIDGSR,10,IN_PLUS,/B8_INA/VGL1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R820,0R,1,1,VGL1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R820,0R,2,2,/B8_INA/VGL1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R821,0R,1,1,VGL1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R821,0R,2,2,/B8_INA/VGL1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C821,1n [DNP],1,1,/B8_INA/VGL1_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C821,1n [DNP],2,2,/B8_INA/VGL1_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C820,100n,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C820,100n,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C822,1u,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C822,1u,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R822,10k,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R822,10k,2,2,ALERT_VGL1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R847,20R,1,FORCE_SRC,VGL_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R847,20R,2,FORCE_DUT,VGL2_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R847,20R,3,SENSE_SRC,VGL2_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R847,20R,4,SENSE_DUT,VGL2_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,1,A1,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,2,A0,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,3,ALERT,ALERT_VGL2_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,4,SDA,I2C2_SDA_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,5,SCL,I2C2_SCL_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,6,VS,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,7,GND,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,8,VBUS,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,9,IN_MINUS,/B8_VGL2/VGL2_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U840,INA228AIDGSR,10,IN_PLUS,/B8_VGL2/VGL2_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R840,0R,1,1,VGL2_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R840,0R,2,2,/B8_VGL2/VGL2_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R841,0R,1,1,VGL2_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R841,0R,2,2,/B8_VGL2/VGL2_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C841,1n [DNP],1,1,/B8_VGL2/VGL2_INA_P,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C841,1n [DNP],2,2,/B8_VGL2/VGL2_INA_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C840,100n,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C840,100n,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C842,1u,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C842,1u,2,2,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R842,10k,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R842,10k,2,2,ALERT_VGL2_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,1,VBAT,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,2,PC13,PG_CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,3,PC14,PG_AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,4,PC15,PWR_FLT_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,5,PF0_OSC_IN,HSE_IN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,6,PF1_OSC_OUT,HSE_OUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,7,NRST,MCU_NRST,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,8,VSSA,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,9,VDDA,MCU_VDDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,10,PA0,ALERT_VDDI_DIG_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,11,PA1,EN_VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,12,PA2,EN_VDDI_DIG,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,13,PA3,EN_VDDI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,14,PA4,EN_VCI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,15,PA5,EN_VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,16,PA6,EN_SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,17,PA7,MOSCATO_EN_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,18,PB0,DDI_RESET_N_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,19,PB1,USB_ATTACH_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,20,PB2,PG_VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,21,PB10,I2C2_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,22,PB11,I2C2_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,23,VSS,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,24,VDD,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,25,PB12,PG_VDDI_DIG,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,26,PB13,PG_VDDI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,27,PB14,PG_VCI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,28,PB15,PG_VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,29,PA8,PG_SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,30,PA9,ALERT_VDDI_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,31,PA10,ALERT_VCI_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,32,PA11,USB_DM_MCU,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,33,PA12,USB_DP_MCU,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,34,PA13,SWDIO_MCU,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,35,VSS,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,36,VDDIO2,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,37,PA14,SWCLK_MCU,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,38,PA15,ALERT_AVDDH1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,39,PB3,ALERT_AVDDH2_S_O_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,40,PB4,ALERT_VGH1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,41,PB5,LED_STATUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,42,PB6,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,43,PB7,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,44,BOOT0,MCU_BOOT0,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,45,PB8,LED_FAULT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,46,PB9,MCU_SPARE_PB9,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,47,VSS,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1100,STM32F072CBT6,48,VDD,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1100,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1100,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1101,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1101,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1102,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1102,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1103,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1103,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1104,4.7u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1104,4.7u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1103,0R,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1103,0R,2,2,MCU_VDDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1105,1u,1,1,MCU_VDDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1105,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1106,100n,1,1,MCU_VDDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1106,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+Y1100,8MHz / CL10pF,1,XTAL1,HSE_IN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+Y1100,8MHz / CL10pF,2,CASE,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+Y1100,8MHz / CL10pF,3,XTAL2,/B11_CLOCK/HSE_XTAL_OUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+Y1100,8MHz / CL10pF,4,CASE,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1102,0R,1,1,HSE_OUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1102,0R,2,2,/B11_CLOCK/HSE_XTAL_OUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1107,12p,1,1,HSE_IN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1107,12p,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1108,12p,1,1,/B11_CLOCK/HSE_XTAL_OUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1108,12p,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1100,10k,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1100,10k,2,2,MCU_NRST,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1109,100n,1,1,MCU_NRST,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1109,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+SW1100,RESET,1,1,MCU_NRST,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+SW1100,RESET,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1101,10k,1,1,MCU_BOOT0,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1101,10k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1101,BOOT SERVICE,1,BOOT0,MCU_BOOT0,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1101,BOOT SERVICE,2,3V3,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1104,33R,1,1,/B11_DEBUG/SWDIO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1104,33R,2,2,SWDIO_MCU,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1105,33R,1,1,/B11_DEBUG/SWCLK,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1105,33R,2,2,SWCLK_MCU,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,1,VTREF,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,2,SWDIO,/B11_DEBUG/SWDIO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,3,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,4,SWCLK,/B11_DEBUG/SWCLK,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,5,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,6,SWO_NA,unconnected-(J1100-SWO_NA-Pad6),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,7,KEY,unconnected-(J1100-KEY-Pad7),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,8,NC,unconnected-(J1100-NC-Pad8),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,9,GND_DETECT,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1100,ARM SWD 2x5 1.27,10,NRST,MCU_NRST,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1500,3.3k,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1500,3.3k,2,2,/B15/D1500_A,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+D1500,POWER GREEN,1,K,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+D1500,POWER GREEN,2,A,/B15/D1500_A,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1501,1.5k,1,1,LED_STATUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1501,1.5k,2,2,/B15/D1501_A,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+D1501,STATUS GREEN,1,K,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+D1501,STATUS GREEN,2,A,/B15/D1501_A,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1502,1.5k,1,1,LED_FAULT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1502,1.5k,2,2,/B15/D1502_A,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+D1502,FAULT RED,1,K,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+D1502,FAULT RED,2,A,/B15/D1502_A,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1500,MCU_NRST,1,1,MCU_NRST,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1501,MCU_BOOT0,1,1,MCU_BOOT0,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1502,MCU_VDDA,1,1,MCU_VDDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1503,MCU_SPARE_PB9,1,1,MCU_SPARE_PB9,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1504,USB_ATTACH_3V3,1,1,USB_ATTACH_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1505,MOSCATO_EN_1V8,1,1,MOSCATO_EN_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1506,DDI_RESET_N_1V8,1,1,DDI_RESET_N_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1507,USB_VBUS,1,1,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1508,USB_GND,1,1,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,A1,GND,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,A4,VBUS,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,A5,CC1,/B12_CONNECTOR/USB_CC1,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,A6,D+,USB_DP_CONN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,A7,D-,USB_DM_CONN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,A8,SBU,unconnected-(J1200-SBU-PadA8),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,A9,VBUS,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,A12,GND,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,B1,GND,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,B4,VBUS,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,B5,CC2,/B12_CONNECTOR/USB_CC2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,B6,D+,USB_DP_CONN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,B7,D-,USB_DM_CONN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,B8,SBU,unconnected-(J1200-SBU-PadB8),실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,B9,VBUS,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,B12,GND,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1200,USB-C USB2.0 DEVICE,S1,SHIELD_ALL_TABS,/B12_CONNECTOR/USB_SHIELD,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,1,VBUS1,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,2,GND1,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,3,VDD1,/B12_ISOLATOR/USB_3V3_LOCAL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,4,PDEN,/B12_ISOLATOR/USB_3V3_LOCAL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,5,SPU,/B12_ISOLATOR/USB_3V3_LOCAL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,6,UD_MINUS,/B12_ISOLATOR/USB_DM_UP,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,7,UD_PLUS,/B12_ISOLATOR/USB_DP_UP,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,8,GND1,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,9,GND2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,10,DD_PLUS,/B12_ISOLATOR/USB_DP_ISO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,11,DD_MINUS,/B12_ISOLATOR/USB_DM_ISO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,12,PIN,USB_ATTACH_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,13,SPD,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,14,VDD2,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,15,GND2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1200,ADuM4160BRWZ,16,VBUS2,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1201,TPD2EUSB30DRTR,1,D1_PLUS,USB_DP_CONN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1201,TPD2EUSB30DRTR,2,D1_MINUS,USB_DM_CONN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1201,TPD2EUSB30DRTR,3,GND,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1202,24R,1,1,USB_DP_CONN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1202,24R,2,2,/B12_ISOLATOR/USB_DP_UP,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1203,24R,1,1,USB_DM_CONN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1203,24R,2,2,/B12_ISOLATOR/USB_DM_UP,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1200,5.1k,1,1,/B12_CONNECTOR/USB_CC1,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1200,5.1k,2,2,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1201,5.1k,1,1,/B12_CONNECTOR/USB_CC2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1201,5.1k,2,2,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1202,TPD1E10B06DPYR,1,IO,/B12_CONNECTOR/USB_CC1,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1202,TPD1E10B06DPYR,2,IO_GND,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1203,TPD1E10B06DPYR,1,IO,/B12_CONNECTOR/USB_CC2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1203,TPD1E10B06DPYR,2,IO_GND,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1206,0R,1,1,/B12_CONNECTOR/USB_SHIELD,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1206,0R,2,2,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1205,1u,1,1,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1205,1u,2,2,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1204,TPD1E10B06DPYR,1,IO,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+U1204,TPD1E10B06DPYR,2,IO_GND,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1200,100n,1,1,USB_VBUS,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1200,100n,2,2,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1201,100n,1,1,/B12_ISOLATOR/USB_3V3_LOCAL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1201,100n,2,2,USB_GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1204,24R,1,1,/B12_ISOLATOR/USB_DP_ISO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1204,24R,2,2,USB_DP_MCU,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1205,24R,1,1,/B12_ISOLATOR/USB_DM_ISO,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1205,24R,2,2,USB_DM_MCU,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1207,100k,1,1,USB_ATTACH_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+R1207,100k,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1202,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1202,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1203,100n,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1203,100n,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1204,1u,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+C1204,1u,2,2,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,1,VDDI_DIG_DUT,VDDI_DIG_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,2,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,3,VDDI_DUT,VDDI_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,5,VCI_DUT,VCI_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,6,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,7,VDDIO1V2,VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,8,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,9,SYS_1V8,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,10,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,11,DDI_RESET_N_1V8,DDI_RESET_N_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1400,DIGITAL / 2x6,12,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1401,ANALOG POS / 2x3,1,AVDDH1_DUT,AVDDH1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1401,ANALOG POS / 2x3,2,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1401,ANALOG POS / 2x3,3,AVDDH2_DUT,AVDDH2_S_O_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1401,ANALOG POS / 2x3,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1401,ANALOG POS / 2x3,5,VGH_DUT,VGH1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1401,ANALOG POS / 2x3,6,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1402,ANALOG NEG / 1x2,1,VGL_DUT,VGL1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1402,ANALOG NEG / 1x2,2,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,1,VDDI_LPDP_DUT,VDDI_LPDP_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,2,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,3,VDDI_OSC_DUT,VDDI_OSC_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,4,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,5,AVDDH2_GM_DUT,AVDDH2_GM_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,6,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,7,VGH2_DUT,VGH2_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,8,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,9,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,10,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,11,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1403,EXPANSION / 2x6,12,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1404,VGL2 / 1x2,1,VGL2_DUT,VGL2_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+J1404,VGL2 / 1x2,2,GND,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1000,VIN_12V_RAW,1,1,VIN_12V_RAW,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1001,VIN_12V_PROT,1,1,VIN_12V_PROT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1002,PWR_RTN,1,1,PWR_RTN,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1003,GND,1,1,GND,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1004,AUX_5V,1,1,AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1005,VBAT,1,1,VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1006,CTRL_3V3,1,1,CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1007,VDDIO1V2,1,1,VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1008,SYS_1V8,1,1,SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1009,VDDI_DIG_SRC,1,1,VDDI_DIG_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1010,VDDI_DIG_DUT,1,1,VDDI_DIG_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1011,VDDI_DIG_SNS_SRC,1,1,VDDI_DIG_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1012,VDDI_DIG_SNS_DUT,1,1,VDDI_DIG_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1013,VDDI_SRC,1,1,VDDI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1014,VDDI_DUT,1,1,VDDI_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1015,VDDI_SNS_SRC,1,1,VDDI_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1016,VDDI_SNS_DUT,1,1,VDDI_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1017,VCI_SRC,1,1,VCI_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1018,VCI_DUT,1,1,VCI_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1019,VCI_SNS_SRC,1,1,VCI_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1020,VCI_SNS_DUT,1,1,VCI_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1021,AVDDH1_SRC,1,1,AVDDH1_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1022,AVDDH1_DUT,1,1,AVDDH1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1023,AVDDH1_SNS_SRC,1,1,AVDDH1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1024,AVDDH1_SNS_DUT,1,1,AVDDH1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1025,AVDDH2_SRC,1,1,AVDDH2_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1026,AVDDH2_S_O_DUT,1,1,AVDDH2_S_O_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1027,AVDDH2_S_O_SNS_SRC,1,1,AVDDH2_S_O_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1028,AVDDH2_S_O_SNS_DUT,1,1,AVDDH2_S_O_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1029,VGH_SRC,1,1,VGH_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1030,VGH1_DUT,1,1,VGH1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1031,VGH1_SNS_SRC,1,1,VGH1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1032,VGH1_SNS_DUT,1,1,VGH1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1033,VGL_SRC,1,1,VGL_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1034,VGL1_DUT,1,1,VGL1_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1035,VGL1_SNS_SRC,1,1,VGL1_SNS_SRC,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1036,VGL1_SNS_DUT,1,1,VGL1_SNS_DUT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1037,GND_F,1,1,GND_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1038,RAW_5V_F,1,1,RAW_5V_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1039,F_3V3,1,1,F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1040,PWR_FLT_N,1,1,PWR_FLT_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1041,PG_AUX_5V,1,1,PG_AUX_5V,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1042,PG_VBAT,1,1,PG_VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1043,PG_CTRL_3V3,1,1,PG_CTRL_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1044,PG_VDDI_DIG,1,1,PG_VDDI_DIG,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1045,PG_VDDI,1,1,PG_VDDI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1046,PG_VCI,1,1,PG_VCI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1047,PG_VDDIO1V2,1,1,PG_VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1048,PG_SYS_1V8,1,1,PG_SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1049,PG_F_3V3,1,1,PG_F_3V3,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1050,EN_VBAT,1,1,EN_VBAT,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1051,EN_VDDI_DIG,1,1,EN_VDDI_DIG,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1052,EN_VDDI,1,1,EN_VDDI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1053,EN_VCI,1,1,EN_VCI,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1054,EN_VDDIO1V2,1,1,EN_VDDIO1V2,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1055,EN_SYS_1V8,1,1,EN_SYS_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1056,MOSCATO_EN_1V8,1,1,MOSCATO_EN_1V8,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1057,I2C1_SDA,1,1,I2C1_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1058,I2C1_SCL,1,1,I2C1_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1059,I2C2_SDA,1,1,I2C2_SDA,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1060,I2C2_SCL,1,1,I2C2_SCL,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1061,I2C2_SDA_F,1,1,I2C2_SDA_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1062,I2C2_SCL_F,1,1,I2C2_SCL_F,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1063,ALERT_VDDI_DIG_N,1,1,ALERT_VDDI_DIG_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1064,ALERT_VDDI_N,1,1,ALERT_VDDI_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1065,ALERT_VCI_N,1,1,ALERT_VCI_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1066,ALERT_AVDDH1_N,1,1,ALERT_AVDDH1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1067,ALERT_AVDDH2_S_O_N,1,1,ALERT_AVDDH2_S_O_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1068,ALERT_VGH1_N,1,1,ALERT_VGH1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님
+TP1069,ALERT_VGL1_N,1,1,ALERT_VGL1_N,실제 EDIF 연결 추출; 모든 핀의 데이터시트 적합성 인증 아님

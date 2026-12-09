@@ -1,0 +1,19 @@
+﻿Check,References,Actual,Result
+CTRL divider,"R400,R401,R402",468750.0 / 150000.0,PASS
+DIG divider,"R500,R502",82500.0 / 150000.0,PASS
+VDDI divider,"R520,R521,R522",187499.0 / 150000.0,PASS
+VCI divider,"R540,R541,R542",412499.0 / 150000.0,PASS
+IO divider,"R600,R602",75000.0 / 150000.0,PASS
+SYS divider,"R620,R621,R622",187499.0 / 150000.0,PASS
+U700 shunt/config,R507,20.0 ohm / shunt-only,PASS
+U710 shunt/config,R527,20.0 ohm / shunt-only,PASS
+U720 shunt/config,R547,100.0 ohm / shunt-only,PASS
+U730 shunt/config,R737,3.01 ohm / shunt-only,PASS
+U740 shunt/config,R747,3.01 ohm / shunt-only,PASS
+U750 shunt/config,R757,3.01 ohm / shunt-only,PASS
+U820 shunt/config,R807,20.0 ohm / shunt-only,PASS
+U760 shunt/config,R767,3.01 ohm / shunt-only,PASS
+U770 shunt/config,R777,3.01 ohm / shunt-only,PASS
+U780 shunt/config,R787,20 ohm / shunt-only,PASS
+U790 shunt/config,R797,20 ohm / shunt-only,PASS
+U840 shunt/config,R847,20 ohm / shunt-only,PASS

@@ -1,0 +1,240 @@
+﻿Reference,Sheet,Value,MPN,Footprint,Issue
+U100,B1,TPS26600PWPR,TPS26600PWPR,,풋프린트 미지정
+C100,B1,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C104,B1,4.7u,확인 필요: 4.7µF/50V/X7R/1210 유효≥1µF,DDI_Verified:C_1210_3225Metric,MPN미확정
+C102,B1,47u,확인 필요: 35V low-ESR,,풋프린트 미지정; MPN미확정
+C103,B1,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R100,B1,110k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R101,B1,4.99k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R102,B1,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R103,B1,8.06k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R104,B1,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C101,B1,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R1102,B11_CLOCK,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C1107,B11_CLOCK,12p,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1108,B11_CLOCK,12p,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+J1101,B11_DEBUG,BOOT SERVICE,확인 필요: 1x2 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,MPN미확정
+R1100,B11_DEBUG,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C1109,B11_DEBUG,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+R1101,B11_DEBUG,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1104,B11_DEBUG,33R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1105,B11_DEBUG,33R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C1100,B11_POWER,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1101,B11_POWER,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1102,B11_POWER,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1103,B11_POWER,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1104,B11_POWER,4.7u,확인 필요: 유효용량·공차 구매품,Capacitor_SMD:C_0805_2012Metric,MPN미확정
+R1103,B11_POWER,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C1105,B11_POWER,1u,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1106,B11_POWER,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+U1201,B12_CONNECTOR,TPD2EUSB30DRTR,TPD2EUSB30DRTR,,풋프린트 미지정
+R1200,B12_CONNECTOR,5.1k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1201,B12_CONNECTOR,5.1k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1206,B12_CONNECTOR,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C1205,B12_CONNECTOR,1u,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+U1202,B12_CONNECTOR,TPD1E10B06DPYR,TPD1E10B06DPYR,,풋프린트 미지정
+U1203,B12_CONNECTOR,TPD1E10B06DPYR,TPD1E10B06DPYR,,풋프린트 미지정
+U1204,B12_CONNECTOR,TPD1E10B06DPYR,TPD1E10B06DPYR,,풋프린트 미지정
+R1202,B12_ISOLATOR,24R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1203,B12_ISOLATOR,24R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1204,B12_ISOLATOR,24R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1205,B12_ISOLATOR,24R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1207,B12_ISOLATOR,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C1200,B12_ISOLATOR,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1201,B12_ISOLATOR,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1202,B12_ISOLATOR,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1203,B12_ISOLATOR,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1204,B12_ISOLATOR,1u,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+U1300,B13,SN74AXC2T45DCTR,SN74AXC2T45DCTR,,풋프린트 미지정
+C1300,B13,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+C1301,B13,100n,확인 필요: 유효용량·공차 구매품,DDI_Verified:C_0603_1608Metric,MPN미확정
+R1300,B13,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1301,B13,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1302,B13,47R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1303,B13,47R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1304,B13,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1305,B13,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R1500,B15,3.3k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+D1500,B15,POWER GREEN,확인 필요: green 0603 LED,LED_SMD:LED_0603_1608Metric,MPN미확정
+R1501,B15,1.5k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+D1501,B15,STATUS GREEN,확인 필요: green 0603 LED,LED_SMD:LED_0603_1608Metric,MPN미확정
+R1502,B15,1.5k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+D1502,B15,FAULT RED,확인 필요: red 0603 LED,LED_SMD:LED_0603_1608Metric,MPN미확정
+L200,B2,2.2uH,XFL4020-222MEC,,풋프린트 미지정
+C200,B2,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C201,B2,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C202,B2,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C203,B2,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C204,B2,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+R200,B2,523k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R201,B2,2k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R202,B2,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R203,B2,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C205,B2,3.3n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+L300,B3,2.2uH,XFL4020-222MEC,,풋프린트 미지정
+C300,B3,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C301,B3,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C302,B3,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C303,B3,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C304,B3,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+R300,B3,374k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R301,B3,1k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R302,B3,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R303,B3,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R304,B3,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R305,B3,1k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C305,B3,3.3n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C400,B4,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C401,B4,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C402,B4,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C403,B4,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C404,B4,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+R400,B4,464k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R401,B4,4.75k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R402,B4,150k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R404,B4,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C405,B4,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C500,B5_DIG,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C502,B5_DIG,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C503,B5_DIG,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C504,B5_DIG,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+R507,B5_DIG,20R,RT2512BKD7W20RL,,풋프린트 미지정
+R500,B5_DIG,82.5k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R502,B5_DIG,150k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R503,B5_DIG,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R504,B5_DIG,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R506,B5_DIG,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C505,B5_DIG,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C540,B5_VCI,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C542,B5_VCI,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C543,B5_VCI,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C544,B5_VCI,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+R547,B5_VCI,100R,RT1206BRD07100RL,,풋프린트 미지정
+R540,B5_VCI,412k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R541,B5_VCI,499R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R542,B5_VCI,150k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R543,B5_VCI,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R544,B5_VCI,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R546,B5_VCI,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C545,B5_VCI,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C520,B5_VDDI,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C522,B5_VDDI,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C523,B5_VDDI,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C524,B5_VDDI,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+R527,B5_VDDI,20R,RT2512BKD7W20RL,,풋프린트 미지정
+R520,B5_VDDI,187k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R521,B5_VDDI,499R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R522,B5_VDDI,150k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R523,B5_VDDI,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R524,B5_VDDI,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R526,B5_VDDI,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C525,B5_VDDI,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C600,B6_IO,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C602,B6_IO,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C603,B6_IO,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C604,B6_IO,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+R600,B6_IO,75k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R602,B6_IO,150k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R603,B6_IO,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R604,B6_IO,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C605,B6_IO,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C620,B6_SYS,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C622,B6_SYS,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C623,B6_SYS,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C624,B6_SYS,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+R620,B6_SYS,187k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R621,B6_SYS,499R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R622,B6_SYS,150k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R623,B6_SYS,100k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R624,B6_SYS,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C625,B6_SYS,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C730,B7_AVDDH1,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C732,B7_AVDDH1,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R737,B7_AVDDH1,3.01R,RT1206BRD073R01L,,풋프린트 미지정
+R730,B7_AVDDH1,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R731,B7_AVDDH1,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R732,B7_AVDDH1,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C740,B7_AVDDH2,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C742,B7_AVDDH2,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R747,B7_AVDDH2,3.01R,RT1206BRD073R01L,,풋프린트 미지정
+R740,B7_AVDDH2,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R741,B7_AVDDH2,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R742,B7_AVDDH2,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C760,B7_AVDDH2_GM,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C762,B7_AVDDH2_GM,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R767,B7_AVDDH2_GM,3.01R,RT1206BRD073R01L,,풋프린트 미지정
+R760,B7_AVDDH2_GM,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R761,B7_AVDDH2_GM,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R762,B7_AVDDH2_GM,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C720,B7_VCI,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C722,B7_VCI,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R720,B7_VCI,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R721,B7_VCI,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R722,B7_VCI,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C710,B7_VDDI,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C712,B7_VDDI,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R710,B7_VDDI,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R711,B7_VDDI,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R712,B7_VDDI,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C700,B7_VDDI_DIG,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C702,B7_VDDI_DIG,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R700,B7_VDDI_DIG,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R701,B7_VDDI_DIG,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R702,B7_VDDI_DIG,4.7k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R708,B7_VDDI_DIG,2.2k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R709,B7_VDDI_DIG,2.2k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C780,B7_VDDI_LPDP,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C782,B7_VDDI_LPDP,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R787,B7_VDDI_LPDP,20R,RT2512BKD7W20RL,,풋프린트 미지정
+R780,B7_VDDI_LPDP,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R781,B7_VDDI_LPDP,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R782,B7_VDDI_LPDP,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C790,B7_VDDI_OSC,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C792,B7_VDDI_OSC,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R797,B7_VDDI_OSC,20R,RT2512BKD7W20RL,,풋프린트 미지정
+R790,B7_VDDI_OSC,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R791,B7_VDDI_OSC,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R792,B7_VDDI_OSC,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C750,B7_VGH,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C752,B7_VGH,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R757,B7_VGH,3.01R,RT1206BRD073R01L,,풋프린트 미지정
+R750,B7_VGH,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R751,B7_VGH,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R752,B7_VGH,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C770,B7_VGH2,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C772,B7_VGH2,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R777,B7_VGH2,3.01R,RT1206BRD073R01L,,풋프린트 미지정
+R770,B7_VGH2,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R771,B7_VGH2,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R772,B7_VGH2,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C820,B8_INA,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C822,B8_INA,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R807,B8_INA,20R,RT1206BRD0720RL,,풋프린트 미지정
+R820,B8_INA,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R821,B8_INA,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R822,B8_INA,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C830,B8_ISO,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C831,B8_ISO,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C832,B8_ISO,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C833,B8_ISO,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R830,B8_ISO,2.2k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R831,B8_ISO,2.2k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R832,B8_ISO,2.2k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R833,B8_ISO,2.2k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+U800,B8_PWR,RFM-0505S,RFM-0505S,,풋프린트 미지정
+U810,B8_PWR,TPS7A1633DGNR,TPS7A1633DGNR,,풋프린트 미지정
+C800,B8_PWR,10u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C801,B8_PWR,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C810,B8_PWR,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C811,B8_PWR,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C812,B8_PWR,22u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_1210_3225Metric,MPN미확정
+C813,B8_PWR,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+R800,B8_PWR,220R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_2512_6332Metric,MPN미확정
+R810,B8_PWR,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R847,B8_VGL2,20R,RT1206BRD0720RL,,풋프린트 미지정
+R840,B8_VGL2,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R841,B8_VGL2,0R,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+R842,B8_VGL2,10k,확인 필요: 지정값·정격 구매품,DDI_Verified:R_0603_1608Metric,MPN미확정
+C840,B8_VGL2,100n,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+C842,B8_VGL2,1u,확인 필요: 유효용량·누설 검증 후 선정,DDI_Verified:C_0603_1608Metric,MPN미확정
+U900,B9,MOSCATO_PLACEHOLDER,USER_PROVIDED,,풋프린트 미지정; MPN미확정; placeholder

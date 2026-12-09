@@ -1,0 +1,122 @@
+{
+  "tps2660": {
+    "title": "TPS2660 / SLVSDG2G",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2660.pdf",
+    "section": "§6, §7.5, §9.3, application/layout",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+    "local": "sources/tps2660.pdf"
+  },
+  "tps62130a": {
+    "title": "TPS6213x / SLVSAG7F",
+    "url": "https://www.ti.com/lit/ds/symlink/tps62130a.pdf",
+    "section": "§9.2.2, Table 9-2, layout",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "f9b1af285622c0cf1a5991f9641a6e64c5e6d899e52cc0b1632808742019579f",
+    "local": "sources/tps62130a.pdf"
+  },
+  "tps7a90": {
+    "title": "TPS7A90 / SBVS324B",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a90.pdf",
+    "section": "§5.3/5.5, §6.3.6, §7.1.1–7.1.3",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "80fb3962747ce1fd3ea2ec089e669abe6ad62212053ed8b383d8aad9c3fa712f",
+    "local": "sources/tps7a90.pdf"
+  },
+  "ina228": {
+    "title": "INA228 / SLYS021A",
+    "url": "https://www.ti.com/lit/ds/symlink/ina228.pdf",
+    "section": "p.2–5, §7.3, §7.6, §8.1.4, §10",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "a138d39eeee04f8388426fed204c2f4012e75d36e95b60b0751ef003cd277447",
+    "local": "sources/ina228.pdf"
+  },
+  "iso1641": {
+    "title": "ISO164x / SLLSFC2D",
+    "url": "https://www.ti.com/lit/ds/symlink/iso1641.pdf",
+    "section": "Table 5-1, §6, §8–10",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "5dc75560d1771a015ffc85d0bebbcf492f963a23a19eb6d2c7631ad2b01885a1",
+    "local": "sources/iso1641.pdf"
+  },
+  "tps7a16": {
+    "title": "TPS7A16 / SBVS171F",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a16.pdf",
+    "section": "pin functions, §7, §8–10",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "4e05cfdef8f64684f9f24b7d1f86e83badb7784c09c96f2ddbcbdbc0a3b48f80",
+    "local": "sources/tps7a16.pdf"
+  },
+  "rfm": {
+    "title": "RECOM RFM / Rev.0/2018",
+    "url": "https://recom-power.com/pdf/Econoline/RFM.pdf",
+    "section": "p.1–4",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "3d0cc896c0022d40f8915303131a42eba21d35dd55aeae2ffbb3264f4fe31ac6",
+    "local": "sources/rfm.pdf"
+  },
+  "sn74axc2t45": {
+    "title": "SN74AXC2T45 / Rev.D",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf",
+    "section": "pin functions, Ioff / VCC isolation, direction table",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "2fbbad36930a9d370e15affdf9378246188b43efc53ba338f79f36ea29564990",
+    "local": "sources/sn74axc2t45.pdf"
+  },
+  "tpd2eusb30": {
+    "title": "TPD2EUSB30 / SLVSAC2G",
+    "url": "https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf",
+    "section": "p.3 pin table; application/layout",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "0598c5db22020f75981a25648f963d7065f76d9a3635c2bacb98cbfc49884d33",
+    "local": "sources/tpd2eusb30.pdf"
+  },
+  "tpd1e10b06": {
+    "title": "TPD1E10B06",
+    "url": "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf",
+    "section": "pin table; electrical/application",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "77fb9c454aee5b14a220d256b7ee9fa9751572840478f80437393aeed2582f8d",
+    "local": "sources/tpd1e10b06.pdf"
+  },
+  "pj102": {
+    "title": "Same Sky PJ-102AH",
+    "url": "https://www.sameskydevices.com/product/resource/pj-102ah.pdf",
+    "section": "mechanical/pin drawing",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "8c3a897effa3dd6b156c3ca21154d7cf56ed4a04a5d533f825a840cabf60cdc6",
+    "local": "sources/pj102.pdf"
+  },
+  "adum4160": {
+    "title": "ADuM4160 / Rev.E",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf",
+    "section": "p.9 pin table; p.12 power supply/layout",
+    "status": "008 검토에서 제조사 웹 원문 재확인; 로컬 PDF 없음",
+    "sha256": null,
+    "local": null
+  },
+  "stm32": {
+    "title": "STM32F072x8/xB / DS9826 Rev.6",
+    "url": "https://www.st.com/resource/en/datasheet/stm32f072c8.pdf",
+    "section": "pinout, supply/USB, HSE oscillator",
+    "status": "008 검토에서 제조사 웹 원문 재확인; 로컬 PDF 없음",
+    "sha256": null,
+    "local": null
+  },
+  "yageo": {
+    "title": "YAGEO RT / V.17",
+    "url": "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L",
+    "section": "p.2 ordering; p.5–6 ratings/derating",
+    "status": "008 검토에서 제조사 웹 원문 재확인; 로컬 PDF 없음",
+    "sha256": null,
+    "local": null
+  },
+  "coilcraft": {
+    "title": "Coilcraft XFL4020",
+    "url": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xfl/xfl4020/",
+    "section": "XFL4020-222MEC row; manufacturer web table",
+    "status": "008 검토에서 제조사 웹 원문 재확인; 로컬 PDF 없음",
+    "sha256": null,
+    "local": null
+  }
+}

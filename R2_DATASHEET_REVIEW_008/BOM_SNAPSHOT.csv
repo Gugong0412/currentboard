@@ -1,0 +1,380 @@
+﻿Sheet,Reference,Value,Population,MPN,Manufacturer,Footprint,Rating,Note
+B1,U100,TPS26600PWPR,FIT,TPS26600PWPR,Texas Instruments,,4.2~60V; current limit 설정 약1.49A; PWP 패드17은 프로젝트 번호,"RTN≠GND: 내부 역극성 보호 기준. SHDN 내부2~3.4V bias로 default-on, 입력NC는 의도적."
+B1,J100,12V INPUT,FIT,PJ-102AH,Same Sky,DDI_Verified:BarrelJack_CUI_PJ-102AH_Horizontal,24V/5A 후보; mating plug 및 제조사 도면 확인,center-positive; 3번은 NC. 제품/심볼 switch mapping 최종 대조
+B1,C100,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,TVS와eFuse 바로 옆; 입력 역전 시 비극성
+B1,C104,4.7u,FIT,확인 필요: 4.7µF/50V/X7R/1210 유효≥1µF,Murata 후보,DDI_Verified:C_1210_3225Metric,50V X7R ±20%; actual DC/temperature/tolerance effective≥1µF,R1: U100 IN/GND directly adjacent; C100100n remains. Nominal4.7uF is not proof of effective capacitance; qualify vendor DC bias curve and surge waveform.
+B1,C102,47u,FIT,확인 필요: 35V low-ESR,Panasonic 후보,,35V ≥47µF ±20%; ripple/ESR 확인,
+B1,C103,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B1,D100,18V BIDIR,FIT,SMBJ18CA,Littelfuse,DDI_Verified:D_SMB,"VRWM18V, Vclamp29.2V@정격pulse,600W pulse; 연속전력 아님",양방향으로 역12V에서 순방향 쇼트 방지; 접속 단자는 극성 없음
+B1,R100,110k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V","F1: R100/R101/R102=110k/4.99k/10k; 0.1%, <=25ppm/C. Leakage and reference corners included in report."
+B1,R101,4.99k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V","F1: R100/R101/R102=110k/4.99k/10k; 0.1%, <=25ppm/C. Leakage and reference corners included in report."
+B1,R102,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V","F1: R100/R101/R102=110k/4.99k/10k; 0.1%, <=25ppm/C. Leakage and reference corners included in report."
+B1,R103,8.06k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B1,R104,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B1,C101,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V X7R ±10%,
+B10_A,TP1000,VIN_12V_RAW,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1001,VIN_12V_PROT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1002,PWR_RTN,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1003,GND,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1004,AUX_5V,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1005,VBAT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1006,CTRL_3V3,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1007,VDDIO1V2,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1008,SYS_1V8,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1009,VDDI_DIG_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1010,VDDI_DIG_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1011,VDDI_DIG_SNS_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1012,VDDI_DIG_SNS_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1013,VDDI_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1014,VDDI_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1015,VDDI_SNS_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1016,VDDI_SNS_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1017,VCI_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1018,VCI_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1019,VCI_SNS_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1020,VCI_SNS_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1021,AVDDH1_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1022,AVDDH1_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1023,AVDDH1_SNS_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1024,AVDDH1_SNS_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1025,AVDDH2_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1026,AVDDH2_S_O_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1027,AVDDH2_S_O_SNS_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1028,AVDDH2_S_O_SNS_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1029,VGH_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1030,VGH1_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1031,VGH1_SNS_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1032,VGH1_SNS_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_A,TP1033,VGL_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,전압/전류측정 부하효과 주의. GND_F는 일반 접지 clip 금지
+B10_A,TP1034,VGL1_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,전압/전류측정 부하효과 주의. GND_F는 일반 접지 clip 금지
+B10_B,TP1035,VGL1_SNS_SRC,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1036,VGL1_SNS_DUT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1037,GND_F,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,전압/전류측정 부하효과 주의. GND_F는 일반 접지 clip 금지
+B10_B,TP1038,RAW_5V_F,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,전압/전류측정 부하효과 주의. GND_F는 일반 접지 clip 금지
+B10_B,TP1039,F_3V3,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,전압/전류측정 부하효과 주의. GND_F는 일반 접지 clip 금지
+B10_B,TP1040,PWR_FLT_N,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1041,PG_AUX_5V,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1042,PG_VBAT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1043,PG_CTRL_3V3,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1044,PG_VDDI_DIG,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1045,PG_VDDI,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1046,PG_VCI,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1047,PG_VDDIO1V2,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1048,PG_SYS_1V8,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1049,PG_F_3V3,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1050,EN_VBAT,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1051,EN_VDDI_DIG,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1052,EN_VDDI,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1053,EN_VCI,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1054,EN_VDDIO1V2,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1055,EN_SYS_1V8,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1056,MOSCATO_EN_1V8,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1057,I2C1_SDA,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1058,I2C1_SCL,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1059,I2C2_SDA,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1060,I2C2_SCL,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1061,I2C2_SDA_F,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1062,I2C2_SCL_F,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1063,ALERT_VDDI_DIG_N,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1064,ALERT_VDDI_N,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1065,ALERT_VCI_N,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1066,ALERT_AVDDH1_N,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1067,ALERT_AVDDH2_S_O_N,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1068,ALERT_VGH1_N,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B10_B,TP1069,ALERT_VGL1_N,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,동박노출 pad1.5mm; BOM 제외,Sense test pad는 force 전류 경로에 포함시키지 않음
+B11_CLOCK,Y1100,8MHz / CL10pF,FIT,ABM3B-8.000MHZ-10-1-U-T,Abracon,Crystal:Crystal_SMD_5032-4Pin_5.0x3.2mm,"±10ppm initial, ±10ppm temperature(-10~60°C), aging ±5ppm first year; ESR≤200Ω; C0≤7pF","Cs=4pF 가정, C1107=C1108=12pF. Cs와 load pull은 실제 PCB에서 교정. 0~50°C 실험실 운용 가정."
+B11_CLOCK,R1102,0R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","drive 제한/기동 margin 조정용; 초기0Ω, 최종 drive≤100µW 실측"
+B11_CLOCK,C1107,12p,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,50V C0G ±1%,
+B11_CLOCK,C1108,12p,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,50V C0G ±1%,
+B11_CORE,U1100,STM32F072CBT6,FIT,STM32F072CBT6,STMicroelectronics,Package_QFP:LQFP-48_7x7mm_P0.5mm,2.0~3.6V; 48MHz; LQFP48,"DS9826 Rev6 Table14~16. pin36=VDDIO2, pin1=VBAT. Crystal/HSE + PLL for USB and timer."
+B11_DEBUG,J1101,BOOT SERVICE,FIT,확인 필요: 1x2 2.54mm,확인 필요,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3V, shunt 기본 미장착",커넥터 실장 FIT와 jumper short는 다름. 점퍼 없을 때 R1101이low.
+B11_DEBUG,J1100,ARM SWD 2x5 1.27,FIT,FTSH-105-01-L-DV-K,Samtec,Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD,1.27mm; footprint tail/land pattern 최종 대조,pin1은 debugger VTREF sense만; debugger 전원 출력 금지. M0 SWO 없음. pin7 NC/key 위치.
+B11_DEBUG,R1100,10k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",NRST 외부 pull-up; 내부 pull-up과 병렬
+B11_DEBUG,C1109,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B11_DEBUG,SW1100,RESET,FIT,B3U-1000P,Omron,Button_Switch_SMD:SW_SPST_B3U-1000P,접점 정격 원문 확인 필요,접점 누름=NRST low
+B11_DEBUG,R1101,10k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",기본 사용자 Flash boot
+B11_DEBUG,R1104,33R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B11_DEBUG,R1105,33R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B11_POWER,C1100,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,U1100 pin24 바로 옆
+B11_POWER,C1101,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,U1100 pin36 바로 옆
+B11_POWER,C1102,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,U1100 pin48 바로 옆
+B11_POWER,C1103,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,U1100 pin1 바로 옆
+B11_POWER,C1104,4.7u,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,Capacitor_SMD:C_0805_2012Metric,16V X7R ±10%,MCU 국부 bulk
+B11_POWER,R1103,0R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,jumper;≤50mΩ 목표; ≥0.1W,"R1: 0ohm link, not 1ohm RC filter; MCU_VDDA net name preserved."
+B11_POWER,C1105,1u,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B11_POWER,C1106,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B12_CONNECTOR,J1200,USB-C USB2.0 DEVICE,FIT,USB4105-GF-A,GCT,DDI_R2_Local:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_S1,"VBUS contacts collective5A, GND6.25A; 사용전류20mA이내","4개 shield stake는 같은 S1 pad number로 모두 USB_SHIELD. A6/B6 및A7/B7 각각 합침. USB PD 미사용, 5V sink only."
+B12_CONNECTOR,U1201,TPD2EUSB30DRTR,FIT,TPD2EUSB30DRTR,Texas Instruments,,"DRT3, Cio typ0.7pF; VBR/VRWM 원문 확인","커넥터 바로 뒤, R1202/1203 앞. 전류 경로는 USB_GND."
+B12_CONNECTOR,R1200,5.1k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",CC1 독립 Rd
+B12_CONNECTOR,R1201,5.1k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",CC2 독립 Rd; CC1과 합치지 않음
+B12_CONNECTOR,R1206,0R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",실드의 리턴은 host측만; GND 또는 GND_F에 연결 금지
+B12_CONNECTOR,C1205,1u,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,"host VBUS 총직접용량1.1uF, 10uF보다작음"
+B12_CONNECTOR,U1202,TPD1E10B06DPYR,FIT,TPD1E10B06DPYR,Texas Instruments,,6V standoff; 양방향; DPY2,두 단자 교환 가능. ESD 보호이며 지속 과전압/오접속 PD 전압 차단기가 아님.
+B12_CONNECTOR,U1203,TPD1E10B06DPYR,FIT,TPD1E10B06DPYR,Texas Instruments,,6V standoff; 양방향; DPY2,두 단자 교환 가능. ESD 보호이며 지속 과전압/오접속 PD 전압 차단기가 아님.
+B12_CONNECTOR,U1204,TPD1E10B06DPYR,FIT,TPD1E10B06DPYR,Texas Instruments,,6V standoff; 양방향; DPY2,두 단자 교환 가능. ESD 보호이며 지속 과전압/오접속 PD 전압 차단기가 아님.
+B12_ISOLATOR,U1200,ADuM4160BRWZ,FIT,ADuM4160BRWZ,Analog Devices,DDI_Verified:SOIC-16W_7.5x10.3mm_P1.27mm,"USB FS12Mbps, side1 5V / side2 3.3V, each side≤8mA active","RevE Table9, Figure5. Side2 pin14와16 모두 CTRL_3V3. Host ground와system ground를 직접 연결하지 않음."
+B12_ISOLATOR,R1202,24R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",ADuM full-speed 양측 D+/D- 직렬 종단; ADuM 핀 근처
+B12_ISOLATOR,R1203,24R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",ADuM full-speed 양측 D+/D- 직렬 종단; ADuM 핀 근처
+B12_ISOLATOR,R1204,24R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",ADuM full-speed 양측 D+/D- 직렬 종단; ADuM 핀 근처
+B12_ISOLATOR,R1205,24R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",ADuM full-speed 양측 D+/D- 직렬 종단; ADuM 핀 근처
+B12_ISOLATOR,R1207,100k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",부팅 중 detach; MCU 내부 USB pull-up 준비 후 PIN=1
+B12_ISOLATOR,C1200,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,pin1 bypass
+B12_ISOLATOR,C1201,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,pin3 internal LDO bypass
+B12_ISOLATOR,C1202,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,pin14 bypass
+B12_ISOLATOR,C1203,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,pin16 bypass
+B12_ISOLATOR,C1204,1u,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B13,U1300,SN74AXC2T45DCTR,FIT,SN74AXC2T45DCTR,Texas Instruments,,DIR=VCCA -> A to B; VCC<0.1V시 high-Z; Ioff≤8uA(full temp),"모델의 A/B 방향은 이번 고정배선 기능 기준. 원소자 양방향. DIR=1 고정, OE핀 없음."
+B13,C1300,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B13,C1301,100n,FIT,확인 필요: 유효용량·공차 구매품,확인 필요,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B13,R1300,10k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",MCU high-Z 시MOSCATO EN low
+B13,R1301,10k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",MCU high-Z 시DDI reset assert
+B13,R1302,47R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",출력 ringing 완화; B쪽 전원off격리용 저항은 아님
+B13,R1303,47R,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",출력 ringing 완화
+B13,R1304,10k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","B측 high-Z 시low, 8uA leakage일때80mV"
+B13,R1305,10k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",B측 high-Z 시reset assert; pull-up 금지
+B14,J1400,DIGITAL / 2x6,FIT,TSW-106-07-G-D,Samtec,Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical,TSW/SSW 4.7A(one pin/row powered); 시스템 설계≤0.1A/rail,"인접 짝수 핀 GND. J1402는 양전압헤더와≥10mm 분리, 서로 다른핀수로오접속완화. mating cable/connector 별도검증."
+B14,J1401,ANALOG POS / 2x3,FIT,TSW-103-07-G-D,Samtec,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,TSW/SSW 4.7A(one pin/row powered); 시스템 설계≤0.1A/rail,"인접 짝수 핀 GND. J1402는 양전압헤더와≥10mm 분리, 서로 다른핀수로오접속완화. mating cable/connector 별도검증."
+B14,J1402,ANALOG NEG / 1x2,FIT,TSW-102-07-G-S,Samtec,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,TSW/SSW 4.7A(one pin/row powered); 시스템 설계≤0.1A/rail,"인접 짝수 핀 GND. J1402는 양전압헤더와≥10mm 분리, 서로 다른핀수로오접속완화. mating cable/connector 별도검증."
+B14,J1403,EXPANSION / 2x6,FIT,TSW-106-07-G-D,Samtec,Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical,TSW/SSW 4.7A(one pin/row powered); 시스템 설계≤0.1A/rail,"인접 짝수 핀 GND. J1402는 양전압헤더와≥10mm 분리, 서로 다른핀수로오접속완화. mating cable/connector 별도검증."
+B14,J1404,VGL2 / 1x2,FIT,TSW-102-07-G-S,Samtec,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,TSW/SSW 4.7A(one pin/row powered); 시스템 설계≤0.1A/rail,"인접 짝수 핀 GND. J1404는 양전압헤더와≥10mm 분리, 서로 다른핀수로오접속완화. mating cable/connector 별도검증."
+B15,R1500,3.3k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",POWER GREEN LED 전류 제한
+B15,D1500,POWER GREEN,FIT,확인 필요: green 0603 LED,Lite-On 후보,LED_SMD:LED_0603_1608Metric,Vf/밝기/핀 극성 발주품 확인 필요,측정 rail에서 LED 전원을 끌어오지 않음
+B15,R1501,1.5k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",STATUS GREEN LED 전류 제한
+B15,D1501,STATUS GREEN,FIT,확인 필요: green 0603 LED,Lite-On 후보,LED_SMD:LED_0603_1608Metric,Vf/밝기/핀 극성 발주품 확인 필요,측정 rail에서 LED 전원을 끌어오지 않음
+B15,R1502,1.5k,FIT,확인 필요: 지정값·정격 구매품,확인 필요,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",FAULT RED LED 전류 제한
+B15,D1502,FAULT RED,FIT,확인 필요: red 0603 LED,Lite-On 후보,LED_SMD:LED_0603_1608Metric,Vf/밝기/핀 극성 발주품 확인 필요,측정 rail에서 LED 전원을 끌어오지 않음
+B15,H1500,M3 NPTH,VIRTUAL,N/A,N/A,MountingHole:MountingHole_3.2mm_M3,3.2mm NPTH; copper keepout ≥2mm from hole edge,전기핀0개; USB 절연경계 및 floating domain과 금속standoff가 접촉하지 않게 배치
+B15,H1501,M3 NPTH,VIRTUAL,N/A,N/A,MountingHole:MountingHole_3.2mm_M3,3.2mm NPTH; copper keepout ≥2mm from hole edge,전기핀0개; USB 절연경계 및 floating domain과 금속standoff가 접촉하지 않게 배치
+B15,H1502,M3 NPTH,VIRTUAL,N/A,N/A,MountingHole:MountingHole_3.2mm_M3,3.2mm NPTH; copper keepout ≥2mm from hole edge,전기핀0개; USB 절연경계 및 floating domain과 금속standoff가 접촉하지 않게 배치
+B15,H1503,M3 NPTH,VIRTUAL,N/A,N/A,MountingHole:MountingHole_3.2mm_M3,3.2mm NPTH; copper keepout ≥2mm from hole edge,전기핀0개; USB 절연경계 및 floating domain과 금속standoff가 접촉하지 않게 배치
+B15,LOGO1500,DDI CURRENT BOARD / REV C / 2026-10-11,VIRTUAL,N/A,N/A,,"PCB graphic 지시, 전기핀 없음","자체 문자 로고만. USB_HOST_GND/BOARD_GND/VGL_FLOAT 영역, 모든헤더pin1/극성, PCB serial/cal ID 기입란. 인증로고 임의사용금지."
+B15,TP1500,MCU_NRST,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B15,TP1501,MCU_BOOT0,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B15,TP1502,MCU_VDDA,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B15,TP1503,MCU_SPARE_PB9,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B15,TP1504,USB_ATTACH_3V3,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B15,TP1505,MOSCATO_EN_1V8,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B15,TP1506,DDI_RESET_N_1V8,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B15,TP1507,USB_VBUS,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B15,TP1508,USB_GND,VIRTUAL,N/A,N/A,DDI_Verified:TestPoint_Pad_D1.5mm,패드,"BOM 제외, PCB 포함; USB측TP와GND측TP는분리"
+B2,U200,TPS62130ARGTR,FIT,TPS62130ARGTR,Texas Instruments,DDI_Verified:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias,데이터시트 운용범위 적용,
+B2,L200,2.2uH,FIT,XFL4020-222MEC,Coilcraft,,±20%; current/Isat·DCR 공식선정표 대조,TI Table9-2 계열 추천. 실제 MEC 권장 land pattern 적용
+B2,C200,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,50V X7R ±10%,2개 병렬 합산 유효≥10µF 목표
+B2,C201,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,50V X7R ±10%,
+B2,C202,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,AVIN pin10 바로 옆
+B2,C203,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,2개 병렬 합산 유효22~44µF 목표
+B2,C204,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B2,R200,523k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B2,R201,2k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B2,R202,100k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B2,R203,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B2,C205,3.3n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B3,U300,TPS62130ARGTR,FIT,TPS62130ARGTR,Texas Instruments,DDI_Verified:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias,데이터시트 운용범위 적용,
+B3,L300,2.2uH,FIT,XFL4020-222MEC,Coilcraft,,±20%; current/Isat·DCR 공식선정표 대조,TI Table9-2 계열 추천. 실제 MEC 권장 land pattern 적용
+B3,C300,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,50V X7R ±10%,2개 병렬 합산 유효≥10µF 목표
+B3,C301,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,50V X7R ±10%,
+B3,C302,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,AVIN pin10 바로 옆
+B3,C303,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,2개 병렬 합산 유효22~44µF 목표
+B3,C304,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B3,R300,374k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B3,R301,1k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B3,R302,100k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B3,R303,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B3,R304,100k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B3,R305,1k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","3.8mA,14.44mW; moscato 저장전하와 역급전 검증"
+B3,C305,3.3n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B4,U400,TPS7A9001DSKR,FIT,TPS7A9001DSKR,Texas Instruments,DDI_Verified:Texas_S-PDSO-N10_EP1.2x2mm,데이터시트 운용범위 적용,
+B4,C400,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,입력2개 병렬; 유효합≥10µF
+B4,C401,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B4,C402,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B4,C403,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+B4,C404,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B4,R400,464k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B4,R401,4.75k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B4,R402,150k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B4,R404,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B4,C405,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V X7R ±10%,
+B4,C406,100p [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,기본 미실장; loop 시험 없이 실장 금지
+B5_DIG,U500,TPS7A9001DSKR,FIT,TPS7A9001DSKR,Texas Instruments,DDI_Verified:Texas_S-PDSO-N10_EP1.2x2mm,데이터시트 운용범위 적용,
+B5_DIG,C500,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+B5_DIG,C502,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B5_DIG,C503,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+B5_DIG,C504,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B5_DIG,R507,20R,FIT,RT2512BKD7W20RL,YAGEO,,"20Ω 0.1%,25ppm/°C;1W@70°C,derate to0W@125°C;local ambient≤85°C;MPN 발주 확인 필요","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: power upgrade closes conditional static-short resistor-rating gap; hardware current limiting NOT added. Fault measurement invalid; MCU disable supplements thermal margin. Simultaneous shorts/external backpower require test."
+B5_DIG,R500,82.5k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B5_DIG,R502,150k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B5_DIG,R503,100k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B5_DIG,R504,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B5_DIG,R505,0R [DNP],DNP,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R007: DUT feedback DNP; R506 fitted. Never fit both links.
+B5_DIG,R506,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R007: default SRC feedback; R505 DNP. Change population only with power off.
+B5_DIG,C505,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V X7R ±10%,
+B5_DIG,C506,100p [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,기본 미실장; loop 시험 없이 실장 금지
+B5_VCI,U540,TPS7A9001DSKR,FIT,TPS7A9001DSKR,Texas Instruments,DDI_Verified:Texas_S-PDSO-N10_EP1.2x2mm,데이터시트 운용범위 적용,
+B5_VCI,C540,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+B5_VCI,C542,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B5_VCI,C543,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+B5_VCI,C544,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B5_VCI,R547,100R,FIT,RT1206BRD07100RL,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+B5_VCI,R540,412k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B5_VCI,R541,499R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B5_VCI,R542,150k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B5_VCI,R543,100k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B5_VCI,R544,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B5_VCI,R545,0R [DNP],DNP,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R008: DUT feedback DNP; R546 fitted. Never fit both links.
+B5_VCI,R546,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R008: default SRC feedback; R545 DNP. Change population only with power off.
+B5_VCI,C545,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V X7R ±10%,
+B5_VCI,C546,100p [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,기본 미실장; loop 시험 없이 실장 금지
+B5_VDDI,U520,TPS7A9001DSKR,FIT,TPS7A9001DSKR,Texas Instruments,DDI_Verified:Texas_S-PDSO-N10_EP1.2x2mm,데이터시트 운용범위 적용,
+B5_VDDI,C520,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+B5_VDDI,C522,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B5_VDDI,C523,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+B5_VDDI,C524,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B5_VDDI,R527,20R,FIT,RT2512BKD7W20RL,YAGEO,,"20Ω 0.1%,25ppm/°C;1W@70°C,derate to0W@125°C;local ambient≤85°C;MPN 발주 확인 필요","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: power upgrade closes conditional static-short resistor-rating gap; hardware current limiting NOT added. Fault measurement invalid; MCU disable supplements thermal margin. Simultaneous shorts/external backpower require test."
+B5_VDDI,R520,187k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B5_VDDI,R521,499R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B5_VDDI,R522,150k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B5_VDDI,R523,100k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B5_VDDI,R524,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B5_VDDI,R525,0R [DNP],DNP,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R526와 동시실장 금지
+B5_VDDI,R526,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R525 제거 후 실장; 전원OFF 상태에서 변경
+B5_VDDI,C525,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V X7R ±10%,
+B5_VDDI,C526,100p [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,기본 미실장; loop 시험 없이 실장 금지
+B6_IO,U600,TPS7A9001DSKR,FIT,TPS7A9001DSKR,Texas Instruments,DDI_Verified:Texas_S-PDSO-N10_EP1.2x2mm,데이터시트 운용범위 적용,
+B6_IO,C600,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+B6_IO,C602,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B6_IO,C603,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+B6_IO,C604,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B6_IO,R600,75k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B6_IO,R602,150k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B6_IO,R603,100k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B6_IO,R604,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B6_IO,C605,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V X7R ±10%,
+B6_IO,C606,100p [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,기본 미실장; loop 시험 없이 실장 금지
+B6_SYS,U620,TPS7A9001DSKR,FIT,TPS7A9001DSKR,Texas Instruments,DDI_Verified:Texas_S-PDSO-N10_EP1.2x2mm,데이터시트 운용범위 적용,
+B6_SYS,C620,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+B6_SYS,C622,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B6_SYS,C623,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+B6_SYS,C624,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,
+B6_SYS,R620,187k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B6_SYS,R621,499R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B6_SYS,R622,150k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+B6_SYS,R623,100k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B6_SYS,R624,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B6_SYS,C625,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V X7R ±10%,
+B6_SYS,C626,100p [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,기본 미실장; loop 시험 없이 실장 금지
+B7_AVDDH1,U730,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_AVDDH1,C730,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_AVDDH1,C732,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_AVDDH1,R737,3.01R,FIT,RT1206BRD073R01L,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: 3.01ohm; actual shunt and firmware generated from same contract. VGH peak/inrush remains qualification item."
+B7_AVDDH1,R730,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_AVDDH1,R731,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_AVDDH1,R732,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_AVDDH1,C731,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_AVDDH2,U740,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_AVDDH2,C740,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_AVDDH2,C742,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_AVDDH2,R747,3.01R,FIT,RT1206BRD073R01L,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+B7_AVDDH2,R740,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_AVDDH2,R741,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_AVDDH2,R742,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_AVDDH2,C741,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_AVDDH2_GM,U760,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_AVDDH2_GM,C760,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_AVDDH2_GM,C762,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_AVDDH2_GM,R767,3.01R,FIT,RT1206BRD073R01L,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+B7_AVDDH2_GM,R760,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_AVDDH2_GM,R761,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_AVDDH2_GM,R762,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_AVDDH2_GM,C761,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_VCI,U720,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_VCI,C720,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VCI,C722,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VCI,R720,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_VCI,R721,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_VCI,R722,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VCI,C721,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_VDDI,U710,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_VDDI,C710,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VDDI,C712,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VDDI,R710,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_VDDI,R711,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_VDDI,R712,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VDDI,C711,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_VDDI_DIG,U700,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_VDDI_DIG,C700,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VDDI_DIG,C702,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VDDI_DIG,R700,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_VDDI_DIG,R701,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_VDDI_DIG,R702,4.7k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VDDI_DIG,C701,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_VDDI_DIG,R708,2.2k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VDDI_DIG,R709,2.2k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VDDI_LPDP,U780,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_VDDI_LPDP,C780,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VDDI_LPDP,C782,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VDDI_LPDP,R787,20R,FIT,RT2512BKD7W20RL,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+B7_VDDI_LPDP,R780,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_VDDI_LPDP,R781,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_VDDI_LPDP,R782,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VDDI_LPDP,C781,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_VDDI_OSC,U790,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_VDDI_OSC,C790,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VDDI_OSC,C792,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VDDI_OSC,R797,20R,FIT,RT2512BKD7W20RL,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+B7_VDDI_OSC,R790,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_VDDI_OSC,R791,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_VDDI_OSC,R792,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VDDI_OSC,C791,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_VGH,U750,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_VGH,C750,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VGH,C752,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VGH,R757,3.01R,FIT,RT1206BRD073R01L,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: 3.01ohm; actual shunt and firmware generated from same contract. VGH1 peak/inrush remains qualification item."
+B7_VGH,R750,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_VGH,R751,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_VGH,R752,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VGH,C751,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B7_VGH2,U770,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B7_VGH2,C770,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VGH2,C772,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B7_VGH2,R777,3.01R,FIT,RT1206BRD073R01L,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: 3.01ohm; actual shunt and firmware generated from same contract. VGH2 peak/inrush remains qualification item."
+B7_VGH2,R770,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B7_VGH2,R771,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B7_VGH2,R772,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B7_VGH2,C771,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B8_INA,U820,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B8_INA,C820,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B8_INA,C822,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B8_INA,R807,20R,FIT,RT1206BRD0720RL,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+B8_INA,R820,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B8_INA,R821,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B8_INA,R822,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B8_INA,C821,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B8_ISO,U830,ISO1641DWR,FIT,ISO1641DWR,Texas Instruments,DDI_Verified:SOIC-16W_7.5x10.3mm_P1.27mm,데이터시트 운용범위 적용,DW16 핀맵 사용. 8pin ISO1641B 핀맵과 혼용 금지. clock stretching 불가
+B8_ISO,C830,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B8_ISO,C831,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B8_ISO,C832,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B8_ISO,C833,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B8_ISO,R830,2.2k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B8_ISO,R831,2.2k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B8_ISO,R832,2.2k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B8_ISO,R833,2.2k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B8_PWR,U800,RFM-0505S,FIT,RFM-0505S,RECOM,,"5V±10% 입력,5V/200mA 비안정화,기능절연",
+B8_PWR,U810,TPS7A1633DGNR,FIT,TPS7A1633DGNR,Texas Instruments,,데이터시트 운용범위 적용,고정3.3V형 pin2 DNC 연결/동박 금지; EP 프로젝트9번
+B8_PWR,C800,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,50V X7R ±10%,RFM Class-A 제안6.8µF 이상 유효용량 목표; EMC성적 아님
+B8_PWR,C801,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B8_PWR,C810,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,25V X7R ±10%,
+B8_PWR,C811,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B8_PWR,C812,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_1210_3225Metric,16V X7R ±10%,최소유효2.2µF; 권장10µF 유효 목표
+B8_PWR,C813,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,50V X7R ±10%,
+B8_PWR,R800,220R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_2512_6332Metric,"1%, ≥0.5W, ≥25V","1%,≥0.5W로 필드 Override; 4.75V에서21.6mA; 열원으로 분류"
+B8_PWR,NT800,NET_TIE,VIRTUAL,N/A,N/A,DDI_Verified:NetTie-2_SMD_Pad0.5mm,동박 연결; BOM제외,유일한 GND_F↔VGL_SRC 연결. GND와 결합하지 않음
+B8_PWR,R810,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B8_VGL2,R847,20R,FIT,RT1206BRD0720RL,YAGEO,,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+B8_VGL2,U840,INA228AIDGSR,FIT,INA228AIDGSR,Texas Instruments,DDI_Verified:VSSOP-10_3x3mm_P0.5mm,데이터시트 운용범위 적용,
+B8_VGL2,R840,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+B8_VGL2,R841,0R,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+B8_VGL2,R842,10k,FIT,확인 필요: 지정값·정격 구매품,YAGEO 후보,DDI_Verified:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+B8_VGL2,C840,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B8_VGL2,C841,1n [DNP],DNP,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,25V C0G ±5%,
+B8_VGL2,C842,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,DDI_Verified:C_0603_1608Metric,16V X7R ±10%,
+B9,U900,MOSCATO_PLACEHOLDER,PLACEHOLDER,USER_PROVIDED,USER_PROVIDED,,실제핀·정격·필수수동소자 사용자확인,임시번호. 실제 회로 대치 후 재export/비교해야 함

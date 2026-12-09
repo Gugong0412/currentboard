@@ -1,0 +1,37 @@
+{
+  "status": "REPORT_ONLY_STATIC_REVIEW_NOT_MANUFACTURING_APPROVAL",
+  "edif_sha256": "47b9a0c0736c55587e63cbf2003dead610f9ce642d5d7cc3ef8678b59954a707",
+  "flattened_pins": 1035,
+  "parts": 379,
+  "pages": 13,
+  "channels": 12,
+  "properties_compared": [
+    "Value",
+    "Population",
+    "MPN",
+    "Footprint"
+  ],
+  "edif_property_scope": "ASCII fields only; all fields compared with native XML",
+  "native_connectivity_match": true,
+  "firmware_calibration_match": true,
+  "address_straps_match": true,
+  "source_and_package_files_unchanged": 267,
+  "bom_open_items": 239,
+  "findings": 27,
+  "fresh_erc": false,
+  "capture_drc": false,
+  "pcb_review": false,
+  "limitations": [
+    "No bench test",
+    "No executable firmware review",
+    "MOSCATO internals excluded",
+    "No circuit or configuration changes"
+  ],
+  "baseline_005_physical_pin_and_property_differences": 0,
+  "geometry_rechecked_pages": 12,
+  "pwr_rtn_symbol_count": 0,
+  "pwr_rtn_gnd_separation": true,
+  "virtual_power_symbols": 214,
+  "calculation_inputs_from_actual_parts": true,
+  "source_commit": "06169cd3c3f62ee769500ba90c659ba8fb7ad4bb"
+}
