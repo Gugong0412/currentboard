@@ -1,0 +1,12 @@
+{
+  "status": "PASS_STATIC_NC_VISUAL_FIX_CAPTURE_IMPORT_PENDING",
+  "nc_pins": 19,
+  "physical_pins": 1035,
+  "parts": 379,
+  "channels": 12,
+  "connectivity_and_properties_unchanged": true,
+  "pin_locations_unchanged": true,
+  "native_capture_no_connect_property": false,
+  "source_files_unchanged": 187,
+  "edif_sha256": "4f4a5123d97e8d9b7aab47160cd68eb15d9a9620cbb6145b54721d23d78b91e7"
+}
