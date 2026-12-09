@@ -1,0 +1,29 @@
+[
+  {
+    "Rail": "DIG",
+    "Fitted": "R506",
+    "FeedbackNet": "VDDI_DIG_SRC",
+    "Nets": [
+      "/B5_DIG/VDDI_DIG_FB_SEL",
+      "VDDI_DIG_SRC"
+    ]
+  },
+  {
+    "Rail": "VCI",
+    "Fitted": "R545",
+    "FeedbackNet": "VCI_DUT",
+    "Nets": [
+      "/B5_VCI/VCI_FB_SEL",
+      "VCI_DUT"
+    ]
+  },
+  {
+    "Rail": "VDDI",
+    "Fitted": "R526",
+    "FeedbackNet": "VDDI_SRC",
+    "Nets": [
+      "/B5_VDDI/VDDI_FB_SEL",
+      "VDDI_SRC"
+    ]
+  }
+]

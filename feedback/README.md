@@ -1,3 +1,5 @@
+최신 수정: [DIG5Ω·SRC / R2-010·Capture013](../R2_FIX_REPORTS_010/README_KO.md). VCI DUT·VDDI SRC 유지. 아래009는 이전 이력입니다.
+
 현재 확정 선택과 수정 결과: [R2-009 / Capture-012](../R2_FIX_REPORTS_009/README_KO.md). DIG·VCI DUT 피드백, VDDI SRC 유지. 이전007/008의 SRC 설명은 이력입니다.
 
 # 회로 검토 피드백

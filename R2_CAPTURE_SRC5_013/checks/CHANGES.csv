@@ -1,0 +1,20 @@
+﻿Reference,Field,Before,After
+R507,Value,20R,5R
+R507,MPN,RT2512BKD7W20RL,TBD-5R-2512-0.1PCT-1W
+R507,Manufacturer,YAGEO,TBD
+R507,Rating,,"5 ohm; target 0.1%37%, <=25ppm/C, >=1W; procurement and derating UNVERIFIED"
+R507,Note,,R010: 5 ohm SRC feedback. Exact MPN pending; old 20 ohm MPN invalid. Existing 2512 two-terminal Kelvin split-pad footprint provisional. Regulated 1.24V short: 0.308W; 3.3V fault: 2.178W; hardware protection not qualified.
+R506,Value,0R [DNP],0R
+R506,Population,DNP,FIT
+R506,DNP,yes,no
+R506,Note,R009: SRC feedback DNP; DUT link fitted. Fit exactly one link; change only with power off.,R010: SRC feedback fitted; R505 DUT DNP. Fit exactly one link; change only with power off.
+R506,MPN,,%54869%%51064% %54596%%50836%: %51648%%51221%%44050%%183%%51221%%44201% %44396%%47588%%54408%
+R506,Manufacturer,,YAGEO %54980%%48372%
+R506,Rating,,"jumper; %8804%50m%937% %47785%%54364%, %8805%0.1W"
+R505,Value,0R,0R [DNP]
+R505,Population,FIT,DNP
+R505,DNP,no,yes
+R505,Note,R009: DUT feedback fitted; SRC link DNP. Fit exactly one link; change only with power off.,R010: DUT feedback DNP; R506 SRC fitted. Fit exactly one link; change only with power off.
+R505,MPN,,%54869%%51064% %54596%%50836%: %51648%%51221%%44050%%183%%51221%%44201% %44396%%47588%%54408%
+R505,Manufacturer,,YAGEO %54980%%48372%
+R505,Rating,,"jumper; %8804%50m%937% %47785%%54364%, %8805%0.1W"

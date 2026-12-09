@@ -1,8 +1,16 @@
 # DDI Current Board · R2 최종 작업본
 
-검증된 **12채널** 회로도와 전원·측정·ALERT 연결을 모은 브랜치입니다. 현재 회로 기준은 `R2_REPAIRED_009`이며 VGL1·2는 절연 I2C2 polling을 유지합니다.
+검증된 **12채널** 회로도와 전원·측정·ALERT 연결을 모은 브랜치입니다. 현재 회로 기준은 `R2_REPAIRED_010`이며 VGL1·2는 절연 I2C2 polling을 유지합니다.
 
-## 최신본 — KiCad009 / Capture012
+## 최신본 — KiCad010 / Capture013
+
+DIG만 **5Ω + SRC 피드백**으로 변경했습니다(R5075Ω, R505 DNP/R506 FIT). VCI DUT와 VDDI SRC는 유지합니다. 12채널과100mil/개별핀/접지심볼 표현을 보존했습니다.
+
+[Capture013 ZIP](R2_Capture17_SRC5_013.zip) · [사용법](R2_CAPTURE_SRC5_013/README_KO.md) · [KiCad010 ZIP](R2_KiCad_SRC5_010.zip) · [변경·검증 보고서](R2_FIX_REPORTS_010/README_KO.md) · [012/013 비교](R2_CAPTURE_SRC5_013/COMPARE.html)
+
+새 넷리스트 대조8,437항목 통과/ERC0건. Capture379부품·1,035핀 대조 통과. **R507의 정확한5Ω 구매품은TBD이며 기존20Ω MPN은 제거했습니다.** 구매품·실제PCB·Capture import 검증 전 제작HOLD입니다. DIG 환산정의는5Ω에 맞췄고 기존잠정100µA ALERT기준은 유지했습니다.
+
+## 이전본 — KiCad009 / Capture012
 
 DIG·VCI는 DUT 피드백으로 정정했고, VDDI는 사용자 결정대로 SRC 피드백을 유지합니다. DIG R505 FIT/R506 DNP, VCI R545 FIT/R546 DNP, VDDI R526 FIT/R525 DNP입니다. 아래007/008 설명은 당시 이력이며 현재 선택은009가 우선합니다.
 
@@ -41,9 +49,9 @@ DIG를 SRC 피드백으로 변경했습니다: **R505 DNP / R506 FIT**, SRC 목�
 | B1~B15 탭형 회로 해설서 | [ALL_BLOCKS_GUIDE.html](R2_BLOCK_GUIDE/ALL_BLOCKS_GUIDE.html) |
 | 인터랙티브 HTML 블록도 | [R2_INTERACTIVE_DIAGRAM.html](R2_FIX_REPORTS_006/R2_INTERACTIVE_DIAGRAM.html) |
 | GitHub에서 바로 보는 블록도 | [BLOCK_DIAGRAM.md](R2_FIX_REPORTS_006/BLOCK_DIAGRAM.md) |
-| 최종 KiCad 프로젝트 | [DDI_Phase2_2_R2.kicad_pro](R2_REPAIRED_009/DDI_Phase2_2_R2.kicad_pro) |
-| BOM | [BOM.csv](R2_REPAIRED_009/BOM.csv) |
-| 최종 검증 증거 | [verification_summary.json](R2_FIX_REPORTS_009/native/verification_summary.json) |
+| 최종 KiCad 프로젝트 | [DDI_Phase2_2_R2.kicad_pro](R2_REPAIRED_010/DDI_Phase2_2_R2.kicad_pro) |
+| BOM | [BOM.csv](R2_REPAIRED_010/BOM.csv) |
+| 최종 검증 증거 | [verification_summary.json](R2_FIX_REPORTS_010/native/verification_summary.json) |
 | 변경 이력·정리 기록 | [history/README.md](history/README.md) |
 
 **HTML 사용:** 다운로드한 파일을 브라우저에서 여세요. 서버·외부 라이브러리 없이 작동합니다. GitHub 파일 화면은 HTML을 실행하지 않습니다. 전원/채널/통신 탭, 채널별 상세, 확대·축소, 인쇄 기능을 제공합니다.

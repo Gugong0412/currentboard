@@ -1,0 +1,98 @@
+[
+  {
+    "Page": "P01_INPUT_AUX",
+    "Geometry": {
+      "segments": 157,
+      "labels": 45,
+      "pins": 93
+    }
+  },
+  {
+    "Page": "P02_VBAT_CTRL",
+    "Geometry": {
+      "segments": 148,
+      "labels": 50,
+      "pins": 97
+    }
+  },
+  {
+    "Page": "P03_DIG",
+    "Geometry": {
+      "segments": 97,
+      "labels": 33,
+      "pins": 77
+    }
+  },
+  {
+    "Page": "P04_VDDI_GROUP",
+    "Geometry": {
+      "segments": 209,
+      "labels": 74,
+      "pins": 133
+    }
+  },
+  {
+    "Page": "P05_VCI",
+    "Geometry": {
+      "segments": 90,
+      "labels": 31,
+      "pins": 74
+    }
+  },
+  {
+    "Page": "P06_IO_SYS",
+    "Geometry": {
+      "segments": 163,
+      "labels": 61,
+      "pins": 113
+    }
+  },
+  {
+    "Page": "P07_ANALOG",
+    "Geometry": {
+      "segments": 186,
+      "labels": 72,
+      "pins": 99
+    }
+  },
+  {
+    "Page": "P08_VGH",
+    "Geometry": {
+      "segments": 112,
+      "labels": 42,
+      "pins": 58
+    }
+  },
+  {
+    "Page": "P09_VGL",
+    "Geometry": {
+      "segments": 238,
+      "labels": 87,
+      "pins": 135
+    }
+  },
+  {
+    "Page": "P10_MCU",
+    "Geometry": {
+      "segments": 249,
+      "labels": 112,
+      "pins": 141
+    }
+  },
+  {
+    "Page": "P11_USB",
+    "Geometry": {
+      "segments": 126,
+      "labels": 37,
+      "pins": 85
+    }
+  },
+  {
+    "Page": "P12_DUT_TEST",
+    "Geometry": {
+      "segments": 154,
+      "labels": 104,
+      "pins": 125
+    }
+  }
+]
