@@ -1,8 +1,16 @@
 # DDI Current Board · R2 최종 작업본
 
-검증된 **12채널** 회로도와 전원·측정·ALERT 연결을 모은 브랜치입니다. 현재 회로 기준은 `R2_REPAIRED_008`이며 VGL1·2는 절연 I2C2 polling을 유지합니다.
+검증된 **12채널** 회로도와 전원·측정·ALERT 연결을 모은 브랜치입니다. 현재 회로 기준은 `R2_REPAIRED_009`이며 VGL1·2는 절연 I2C2 polling을 유지합니다.
 
-## Capture 17.2 최신 통합 회로도 — 005
+## 최신본 — KiCad009 / Capture012
+
+DIG·VCI는 DUT 피드백으로 정정했고, VDDI는 사용자 결정대로 SRC 피드백을 유지합니다. DIG R505 FIT/R506 DNP, VCI R545 FIT/R546 DNP, VDDI R526 FIT/R525 DNP입니다. 아래007/008 설명은 당시 이력이며 현재 선택은009가 우선합니다.
+
+[Capture012 ZIP](R2_Capture17_DUT_012.zip) · [사용법](R2_CAPTURE_DUT_012/README_KO.md) · [변경·검증 보고서](R2_FIX_REPORTS_009/README_KO.md) · [KiCad009 ZIP](R2_KiCad_DUT_009.zip) · [KiCad009 안내](R2_REPAIRED_009/README_R009_KO.md) · [011/012 비교](R2_CAPTURE_DUT_012/COMPARE.html)
+
+KiCad 새 넷리스트 대조8,437항목 통과/ERC0건. Capture379부품·1,035핀 대조 통과. 100mil·개별핀·12채널 유지. 실제 Capture import/DRC 및 DUT 피드백 안정성은 미검증이며 제작HOLD입니다.
+
+## 이전 통합 회로도 — 005 (변경 이력)
 
 **실제 페이지 통합 적용: 기존 36페이지 → 기능별 12페이지 + 최상위 1장.** 전원·션트·측정부와 관련 외장 부품을 연결 배치했습니다. 이전 004는 Value 표시 수정본이며 페이지 통합본은 아래 005입니다.
 
@@ -24,7 +32,7 @@ DIG를 SRC 피드백으로 변경했습니다: **R505 DNP / R506 FIT**, SRC 목�
 
 **[피드백 원문과 설계 답변](feedback/README.md)** · [007 변경 기록](R2_FIX_REPORTS_007/README_KO.txt)
 
-아래 기존 HTML/웹 해설과 블록도는 **006 기준**이며 DIG의 새 실장 상태를 아직 반영하지 않았습니다. 최신 회로는008 프로젝트와 피드백 답변을 기준으로 확인하세요.
+아래 기존 HTML/웹 해설과 블록도는 **006 기준**이며 DIG의 새 실장 상태를 아직 반영하지 않았습니다. 최신 회로는009 프로젝트와 피드백 답변을 기준으로 확인하세요.
 
 ## 먼저 열기
 
@@ -33,9 +41,9 @@ DIG를 SRC 피드백으로 변경했습니다: **R505 DNP / R506 FIT**, SRC 목�
 | B1~B15 탭형 회로 해설서 | [ALL_BLOCKS_GUIDE.html](R2_BLOCK_GUIDE/ALL_BLOCKS_GUIDE.html) |
 | 인터랙티브 HTML 블록도 | [R2_INTERACTIVE_DIAGRAM.html](R2_FIX_REPORTS_006/R2_INTERACTIVE_DIAGRAM.html) |
 | GitHub에서 바로 보는 블록도 | [BLOCK_DIAGRAM.md](R2_FIX_REPORTS_006/BLOCK_DIAGRAM.md) |
-| 최종 KiCad 프로젝트 | [DDI_Phase2_2_R2.kicad_pro](R2_REPAIRED_008/DDI_Phase2_2_R2.kicad_pro) |
-| BOM | [BOM.csv](R2_REPAIRED_008/BOM.csv) |
-| 최종 검증 증거 | [verification_summary.json](R2_FIX_REPORTS_008/native/verification_summary.json) |
+| 최종 KiCad 프로젝트 | [DDI_Phase2_2_R2.kicad_pro](R2_REPAIRED_009/DDI_Phase2_2_R2.kicad_pro) |
+| BOM | [BOM.csv](R2_REPAIRED_009/BOM.csv) |
+| 최종 검증 증거 | [verification_summary.json](R2_FIX_REPORTS_009/native/verification_summary.json) |
 | 변경 이력·정리 기록 | [history/README.md](history/README.md) |
 
 **HTML 사용:** 다운로드한 파일을 브라우저에서 여세요. 서버·외부 라이브러리 없이 작동합니다. GitHub 파일 화면은 HTML을 실행하지 않습니다. 전원/채널/통신 탭, 채널별 상세, 확대·축소, 인쇄 기능을 제공합니다.

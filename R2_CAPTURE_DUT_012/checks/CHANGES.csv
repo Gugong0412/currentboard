@@ -1,0 +1,17 @@
+﻿Reference,Field,Before,After
+R506,Value,0R,0R [DNP]
+R506,Population,FIT,DNP
+R506,DNP,no,yes
+R506,Note,R007: default SRC feedback; R505 DNP. Change population only with power off.,R009: SRC feedback DNP; DUT link fitted. Fit exactly one link; change only with power off.
+R505,Value,0R [DNP],0R
+R505,Population,DNP,FIT
+R505,DNP,yes,no
+R505,Note,R007: DUT feedback DNP; R506 fitted. Never fit both links.,R009: DUT feedback fitted; SRC link DNP. Fit exactly one link; change only with power off.
+R546,Value,0R,0R [DNP]
+R546,Population,FIT,DNP
+R546,DNP,no,yes
+R546,Note,R008: default SRC feedback; R545 DNP. Change population only with power off.,R009: SRC feedback DNP; DUT link fitted. Fit exactly one link; change only with power off.
+R545,Value,0R [DNP],0R
+R545,Population,DNP,FIT
+R545,DNP,yes,no
+R545,Note,R008: DUT feedback DNP; R546 fitted. Never fit both links.,R009: DUT feedback fitted; SRC link DNP. Fit exactly one link; change only with power off.
