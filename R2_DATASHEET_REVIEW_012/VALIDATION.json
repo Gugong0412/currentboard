@@ -1,0 +1,745 @@
+{
+  "baseline_sha256": {
+    "R2_REPAIRED_012/B1.kicad_sch": "710a05ab7a84f351ca06f1c27ebfca45602c90a3d0c229bc234904b0857b2a45",
+    "R2_REPAIRED_012/B10_A.kicad_sch": "043d522b9aff427eab7c0c9534d077cf8063c3d1a23ca7826405bef6073f0f9e",
+    "R2_REPAIRED_012/B10_B.kicad_sch": "680ff032781ea9a7062b76ad73e92711e658a243e8a8c8fc374b5987a72f2ee9",
+    "R2_REPAIRED_012/B11_CLOCK.kicad_sch": "f985b5cfa7c08e82c3a52513831dc081b72b2dec10cf346c669ccfead2b8090f",
+    "R2_REPAIRED_012/B11_CORE.kicad_sch": "e1f79940d3dc12fb4104e0bd82774ee61494206357137026da2665fc28bf983b",
+    "R2_REPAIRED_012/B11_DEBUG.kicad_sch": "db2b46977d3553528140ad3e078af066e0633599c011c7d851e2cb654f97681e",
+    "R2_REPAIRED_012/B11_POWER.kicad_sch": "f6b2c6871406a4afdcd475e7b871617ffd1a79330ee0ab8e07a33e70b83f079e",
+    "R2_REPAIRED_012/B12_CONNECTOR.kicad_sch": "7ca9b543ba683a8a7bbab0a8380cc683e047bd4162a306f60a7f438dedbd3bdb",
+    "R2_REPAIRED_012/B12_ISOLATOR.kicad_sch": "197b40dc6311cd92052eea495710875a7d0b3d7f19ac4936a23306e269bcafce",
+    "R2_REPAIRED_012/B13.kicad_sch": "673f16c5fabd7041670c5b6893a2ee83c27ca5c08486b2fa4c625ac0b2eec39c",
+    "R2_REPAIRED_012/B13_I2C.kicad_sch": "5a3e5a9b8b6fcac3a4cbc306a0aedbe148cd48b39761516d60dc2c5fad8c4e6d",
+    "R2_REPAIRED_012/B14.kicad_sch": "1c179c5288e7ca57f841af2fb17519a4810b8feb53a03741934f3ed736edda49",
+    "R2_REPAIRED_012/B15.kicad_sch": "fccffdd17151ced6ac7baa70c845cdf216e8c45df1a150bf9b8e1f656c73d00a",
+    "R2_REPAIRED_012/B2.kicad_sch": "b340ca4d0ba62d0594d9e83471d40b794b263644c3400f8b947c43c97fdcfabd",
+    "R2_REPAIRED_012/B3.kicad_sch": "21a13742bdb57e4a4db2e5f11099490dcab15b4e0b4cef1d9030cf920f17e16e",
+    "R2_REPAIRED_012/B4.kicad_sch": "a47044ab0055a03b50a70e64f33fae88e36f2983ec3d13b403377a789f623846",
+    "R2_REPAIRED_012/B5_DIG.kicad_sch": "e0291072194b4ad8b2934da67793b469dea27fd69c9eb66d511a5b93b7ec2288",
+    "R2_REPAIRED_012/B5_VCI.kicad_sch": "e1c2bc63acb64c7f90cfcbd264b72cf5a3352a2615fc9c54a9a2c18ffc87a5c2",
+    "R2_REPAIRED_012/B5_VDDI.kicad_sch": "4de36d10c06863403a47ead8d881b2951d13014cc4928aac7b22f6d741604016",
+    "R2_REPAIRED_012/B6_IO.kicad_sch": "dcab2d709106c55a74dfeae4a6740f7ef4f117334a04e0187f6eee81ca642715",
+    "R2_REPAIRED_012/B6_SYS.kicad_sch": "a8faced45c3a9e7ae9293349c26e1c1a8f3a79c62fefa22708b7ae935b73e994",
+    "R2_REPAIRED_012/B7_AVDDH1.kicad_sch": "8bc1453ba573cf221d979c41e939366062e86ea1275d284a9ead34ead22c8b27",
+    "R2_REPAIRED_012/B7_AVDDH2.kicad_sch": "454545def65acfb9215d9722f13850aa4fc5b784b5084dd3cb4d37d68eb04205",
+    "R2_REPAIRED_012/B7_AVDDH2_GM.kicad_sch": "78047bc5e3ff469798851e6ab35501e9b1778878f80e7322ff0f3407cccf2c0b",
+    "R2_REPAIRED_012/B7_VCI.kicad_sch": "b252ef494e8a89219d9a4040f0e605cc9ffda752033bbdd824918fb3e901703f",
+    "R2_REPAIRED_012/B7_VDDI.kicad_sch": "4a84f3a53857b20b133d1c5de25ff5eaa79bd52329716daf3a1ef1876b159171",
+    "R2_REPAIRED_012/B7_VDDI_DIG.kicad_sch": "9f8eaa0e3ef4a7ef16ffa6052572d433b49db2dbd310cbfb864b360ea406e279",
+    "R2_REPAIRED_012/B7_VDDI_LPDP.kicad_sch": "072d8cbcde147de93aeb75260f9054685c86eaa48047dc23478d5d782e548fdf",
+    "R2_REPAIRED_012/B7_VDDI_OSC.kicad_sch": "9eec946aeffa0ef5e692027fc2cd896f5c087932f1026293917254c8161b77d8",
+    "R2_REPAIRED_012/B7_VGH.kicad_sch": "9c6c5791f7dc9d4176dbb9acd27ebbdac9395a1a3f62dd7ced963489176e4adc",
+    "R2_REPAIRED_012/B7_VGH2.kicad_sch": "08a4d960e125a13deb825e4964abb9b98fa9f2fcde3e2dbee07bb0672673e3d6",
+    "R2_REPAIRED_012/B8_INA.kicad_sch": "59f329816154f98967e53bb475fc8de5f75caa4f24d077ab8edd3fa282669d8f",
+    "R2_REPAIRED_012/B8_ISO.kicad_sch": "fca2158f6acb4a95b07966ef9083e374e6ccc0f3b9065be7cb3c92411cc18d6f",
+    "R2_REPAIRED_012/B8_PWR.kicad_sch": "205b703c1355e3e0785419f6b9ffa7d659a695ded1468941bce9d328c3d9ba7a",
+    "R2_REPAIRED_012/B8_VGL2.kicad_sch": "2444b998d5d4aa1e04f0f97e228ae9e2ad9c9b0359f693260a2ba4c820caf740",
+    "R2_REPAIRED_012/B9.kicad_sch": "73c28483cef46e56aabc6788785feed3d85117e72bd60e30d27591333c529577",
+    "R2_REPAIRED_012/BOM.csv": "3d300634ad93124b52a50ba6029fa97f605028f20032792c1aeb8cc75c0af3d4",
+    "R2_REPAIRED_012/DDI_Phase2_2_R2.kicad_prl": "db1c82ab6c61c737d887ab42b81af8ed8349deeeb28a2af49d784d3dc95fdcf0",
+    "R2_REPAIRED_012/DDI_Phase2_2_R2.kicad_pro": "62876b4d31c33969021716252a2ba0a51ea91f5d79d09e575a73f206c9e36878",
+    "R2_REPAIRED_012/DDI_Phase2_2_R2.kicad_sch": "6c21e97765cc2bb779c3634eaeb64a79fe451061bf0a2a6196637744b6ccd55f",
+    "R2_REPAIRED_012/DDI_Project.kicad_sym": "bdcc366751387a6c5286ec19bd2fbbc43d5dc906bfc187bc825b3fac77f5165d",
+    "R2_REPAIRED_012/DDI_R2_Local.pretty/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_S1.kicad_mod": "c27934d33853cb50f0483cacada87a7a57d936ece8d1f1aa336d10770d971d57",
+    "R2_REPAIRED_012/DDI_Verified.pretty/BarrelJack_CUI_PJ-102AH_Horizontal.kicad_mod": "c0a9c223851faa8888c36633fe3c9266a72b63abb1adae55d21f4036bf4f9500",
+    "R2_REPAIRED_012/DDI_Verified.pretty/C_0603_1608Metric.kicad_mod": "cb77dd7fe32d4edf273d7bde468841743c430354037a75be0c07e65fa4694f86",
+    "R2_REPAIRED_012/DDI_Verified.pretty/C_1210_3225Metric.kicad_mod": "7b4c335f37e6ddff4e87ae9d06749e1611984312a4afedcae6b7fcc21457b4b7",
+    "R2_REPAIRED_012/DDI_Verified.pretty/D_SMB.kicad_mod": "53e5a8e5f205af2dbc1c7d4e2b8e7ea5ce0ae294f60d3ec32810885d5deb677c",
+    "R2_REPAIRED_012/DDI_Verified.pretty/LQFP-48_7x7mm_P0.5mm.kicad_mod": "45081ea5c4d19be9769235d5791edc54fc2336b9c31622722b4313e61d975027",
+    "R2_REPAIRED_012/DDI_Verified.pretty/NetTie-2_SMD_Pad0.5mm.kicad_mod": "ab305e0868a34f8d442e370cbd8409eff8a08e3dff45f8126658df3016d3c119",
+    "R2_REPAIRED_012/DDI_Verified.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod": "6a7dba97d6e733fd9d5f12d2d57f2cde29e8393e15b08d8b3e41bf2b430d83ed",
+    "R2_REPAIRED_012/DDI_Verified.pretty/R_0603_1608Metric.kicad_mod": "edc7209daba328d12059edbed06806395a7ec97aaa428aa0029967d58b6d55eb",
+    "R2_REPAIRED_012/DDI_Verified.pretty/R_2512_6332Metric.kicad_mod": "3832879c76f8898c6f55cc115530460208ae78864c8d7d3ae7b16a4fb49e2d39",
+    "R2_REPAIRED_012/DDI_Verified.pretty/SOIC-16W_7.5x10.3mm_P1.27mm.kicad_mod": "5d89461b7be9aba257e4fe1999d0a2bab4ef1472a38a8eb61ae0be6f21968320",
+    "R2_REPAIRED_012/DDI_Verified.pretty/TestPoint_Pad_D1.5mm.kicad_mod": "d6f31a114e83bbf57812ac0c3a131b24749964cb3b079c2d71150e955d28ffd0",
+    "R2_REPAIRED_012/DDI_Verified.pretty/Texas_S-PDSO-N10_EP1.2x2mm.kicad_mod": "e50e17a3c6cceeeccbdd96434bcf81546ca52942ee044be44f23d0cc04e91dad",
+    "R2_REPAIRED_012/DDI_Verified.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias.kicad_mod": "94a6a60d167cc4d3ea2d44d675036dea496480223e0a0a262e5f384d4378c358",
+    "R2_REPAIRED_012/DDI_Verified.pretty/VSSOP-10_3x3mm_P0.5mm.kicad_mod": "523164dceffb8f40d756700520efbc2c63a50472cd1b7b3d3f2b3934c4b44ebf",
+    "R2_REPAIRED_012/DDI_Verified.pretty/VSSOP-8_2.3x2mm_P0.5mm.kicad_mod": "86c45430902f81c684c44234069616fc5b91e77178e928437c9a103bd4bcaf35",
+    "R2_REPAIRED_012/Firmware_Definitions.h": "a5bccc000baa189f2474dc37ace8a1ea61b128034554a7a0959a144e3758fe40",
+    "R2_REPAIRED_012/firmware_definitions.json": "0271dfe3ec600afe507f018eea15f8aef3388efd4a0545539aedc6f22459475e",
+    "R2_REPAIRED_012/fp-lib-table": "03842b6b9c6195b3b70fcad8692d3edfc7a56022ff8405f722a81e4e3c656616",
+    "R2_REPAIRED_012/J1200_FOOTPRINT_PROVENANCE.txt": "1dcb36b83323c8587c45a65e90e169365dd504cc897d791f84f0517435502eb3",
+    "R2_REPAIRED_012/KiCad_Footprints_LICENSE.md": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "R2_REPAIRED_012/MCU_PIN_GUIDE_KO.md": "4400c01ad89458fc036c639d90861a0bc2506d1eb9cfca93b1f6e6d949d8237d",
+    "R2_REPAIRED_012/MCU_PIN_MAP.csv": "721e3a0d409f03566b91cda3b7525f0aa3ab910fbbed05707890274bccc581f9",
+    "R2_REPAIRED_012/pending_footprints.json": "3114bfa747c2ec03f0b1670738376699ad6403bc111dd210750733f07260689a",
+    "R2_REPAIRED_012/placement_manifest.json": "57a8315518636a81bc1ff8a04e111ed54c8d03d83452d6b34a34ac68c80cde33",
+    "R2_REPAIRED_012/R2_VALIDATION_STATUS.json": "7e54058af9a96cd6d2a50bb76ff125da16c749d49331b022f8deced275e8b9f3",
+    "R2_REPAIRED_012/README_KO.txt": "440bcd4748d83ecefb0e3fef89d61a66226dedbd1ce56c755a5ca833adc2ca15",
+    "R2_REPAIRED_012/README_R009_KO.md": "0957e132352f4b347e0366a2a998a424b2a3d22d3139f07402b81c5e9208bfa8",
+    "R2_REPAIRED_012/README_R010_KO.md": "49b4c2cb2003e7d0700419b36870fa9de616b81e77adc83c1ad16e864b93b6f6",
+    "R2_REPAIRED_012/README_R011_KO.md": "2419b6cf5d03d13ed63e095a5ef6613bf746a20f228125ec1db90a40318447e9",
+    "R2_REPAIRED_012/README_R012_KO.md": "440bcd4748d83ecefb0e3fef89d61a66226dedbd1ce56c755a5ca833adc2ca15",
+    "R2_REPAIRED_012/README_R2_PENDING_VALIDATION.txt": "440bcd4748d83ecefb0e3fef89d61a66226dedbd1ce56c755a5ca833adc2ca15",
+    "R2_REPAIRED_012/schematic_additions.json": "bd07724fb95aa22a3f84443fc08e5ae352da78b035dc73b79958fa8af086405d",
+    "R2_REPAIRED_012/source_contract.json": "9ed1679c6c3d2a61ccc378b8a1b578228c4e9ff5245b400c3e20507430fa1401",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B1.svg": "5cc2e7b04b62b77e504eaab3d5ff8b4db5faeccee32476a026db9cdefd578951",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B10_A.svg": "21a7d265b46d64db3c399627e98f5d60e72a34a3a8865b77b7fc621ce2648c86",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B10_B.svg": "081a94b667675deb315c9a733d997b1b847357a516786b757236cc950040c11e",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B11_CLOCK.svg": "6dd010760efa11cc031a04e98f4104ba0eb80bc3a6c58fc187711e826ea17381",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B11_CORE.svg": "9c781963c208ce9142e68fbffc0eda629c822c8d033c328915fbc115f842a475",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B11_DEBUG.svg": "ec52385ce71c9bad98dd7529122fd0e456ad3d875898040528c1c5254907b88e",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B11_POWER.svg": "185a19d2b72bc5066514a4e3cf62ae2f9ce899c5c750812980de057a8fed4a3f",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B12_CONNECTOR.svg": "7584a03acec1c9d1d74fc07c74d971eab8c2864d91dbcffe0b9f50a3b8644ac8",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B12_ISOLATOR.svg": "64d9015a43e4260357be7d8f50e11adc14043b2c06423be9a725ba7bedc0aca5",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B13.svg": "5a670f6bfb472a1fd035c8ba2f4eb81e120218e557830a6c567604a60d78be14",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B13_I2C.svg": "6e59cfd45967788c2f245e654d1a7803443cd4b9132c88eea2c3f1b9980fec37",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B14.svg": "6a33a828e85ce35d2371d7f1c65d801f93f15afdb5ea64256a548f7f04c58292",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B15.svg": "15ee5ff2a946350b3c801d6939215f563201f5eaa42e0dac1ad937fd6c67bc5e",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B2.svg": "1cd78944323bab04bb005b15452d03612a7e61bf95c2bd61d215483efa9579c0",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B3.svg": "4a68f2714ddd8d0b39af15b3cfce454dd320907567c1b0ac4aae321029b2b0b7",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B4.svg": "75c0a7b3550e8a73e84797dd7caebe9d10d6aee5fa68d6e8cddcb246a38a63a7",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B5_DIG.svg": "82272483bedf51bb6999b9abff091203d9713740fb9c13c8090b1a4fb349b18b",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B5_VCI.svg": "103725f73d0a649398d68e276cbf9b643cdad0cc9c3ff6763da855b74e0819ab",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B5_VDDI.svg": "3af676bd7a4e3ee4b5497c5003b1e8b6ac4cf0ecc0b3c987d884d2b8d2e1cdf4",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B6_IO.svg": "3dcc22783b7202e133a28b16e56bff85922f75e08ee686c596318220aaa8b105",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B6_SYS.svg": "01bc866db3015b266e7c541818aa16924b3947b2f18fe0719fd29be180ef694a",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_AVDDH1.svg": "269e7f74f5f3bd21c2540563d9155af0ab7a3313eea2cb4dbd4b488730e48dab",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_AVDDH2.svg": "2c4df051f8eaa1ae52d41e60fde8b2712fce4acf90175a01003c0024cf71ad04",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_AVDDH2_GM.svg": "d131b164b7aec7b77730551ce1224fed631f8e99c77adce5cd589e0f272cb76b",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_VCI.svg": "fe7678fd2485ccb21d187d05aabfefb4dccadcc57fcbc14949de249638e1f4ce",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_VDDI.svg": "3f78114cbf111392395a27377b4384c6f4bded4a3ca22af5fa695389c293b8dd",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_VDDI_DIG.svg": "67bbdd5d3b223013a77ebfd124ae7c6b57fce018850d44bc34f11ab725f76b4f",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_VDDI_LPDP.svg": "8fdc9686176645033f9791446901160eba973586a6ae7827137d2ca740b71c86",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_VDDI_OSC.svg": "2777719dc7592012e40b7b9573256c67073a107db59ff4b9d317dbf6d7b90d45",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_VGH.svg": "d01e5fd597d35acc4e37810f4150f8d4ea128f006ee08cac1082f4794dc0b2af",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B7_VGH2.svg": "824a9712f7077a68438cb54a6a435fdf8903c4aa9edc14307eecf4d0aacc1a25",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B8_INA.svg": "a9449958c7fba5943e960573d4b832566a9499d8be4448894a69de7674e96b64",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B8_ISO.svg": "a64af5755427394f7b03e61a7d126c87656463ed7065854bf3ad57c6a9a48549",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B8_PWR.svg": "443ec638af30e4b000e40067bb8959211a15b17027b5a4c76e075f53d20979f4",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B8_VGL2.svg": "2f63b623666c3c4e5c8bb20119098edcd59bc1a00c83c41e6d77c4aaddb26855",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2-B9.svg": "16ba5b5dcff50e2a63b7db3135e9949b8c77927992bf2d620f88cc68e44620d9",
+    "R2_REPAIRED_012/svg/DDI_Phase2_2_R2.svg": "06ea6e34d37cf51cfb4f9556328b877eb99041e915949fcde32f23e33df667db",
+    "R2_REPAIRED_012/sym-lib-table": "df40e3c204174a322e4f90472fcb1fbca4d0871944692077278a9d85a7fc2b99",
+    "R2_CAPTURE_MCU_015/R2_ALL_MCU_015.edf": "ef5b864caf149767255e7cd8b0c34f235741933f939fb9f2c95d5bfb4074cea4",
+    "R2_FIX_REPORTS_012/native/verified_netlist.xml": "cad6fc644a9f75e0f30cc906b8fc5836d59f0a8ebd682c5bde5367142f480b76"
+  },
+  "channels_checked": 12,
+  "blocks_reviewed": 15,
+  "contract_entries": 394,
+  "source_files_unchanged": true,
+  "design_modified": false,
+  "hardware_verified": false,
+  "production_release": "HOLD",
+  "selected_native_pin_checks_pass": 88,
+  "native_pin_evidence": [
+    {
+      "ref": "R505",
+      "pin": "1",
+      "contract": "VDDI_DIG_DUT",
+      "native": "VDDI_DIG_DUT",
+      "match": true
+    },
+    {
+      "ref": "R505",
+      "pin": "2",
+      "contract": "VDDI_DIG_FB_SEL",
+      "native": "/B5_DIG/VDDI_DIG_FB_SEL",
+      "match": true
+    },
+    {
+      "ref": "R506",
+      "pin": "1",
+      "contract": "VDDI_DIG_SRC",
+      "native": "VDDI_DIG_SRC",
+      "match": true
+    },
+    {
+      "ref": "R506",
+      "pin": "2",
+      "contract": "VDDI_DIG_FB_SEL",
+      "native": "/B5_DIG/VDDI_DIG_FB_SEL",
+      "match": true
+    },
+    {
+      "ref": "R525",
+      "pin": "1",
+      "contract": "VDDI_DUT",
+      "native": "VDDI_DUT",
+      "match": true
+    },
+    {
+      "ref": "R525",
+      "pin": "2",
+      "contract": "VDDI_FB_SEL",
+      "native": "/B5_VDDI/VDDI_FB_SEL",
+      "match": true
+    },
+    {
+      "ref": "R526",
+      "pin": "1",
+      "contract": "VDDI_SRC",
+      "native": "VDDI_SRC",
+      "match": true
+    },
+    {
+      "ref": "R526",
+      "pin": "2",
+      "contract": "VDDI_FB_SEL",
+      "native": "/B5_VDDI/VDDI_FB_SEL",
+      "match": true
+    },
+    {
+      "ref": "R545",
+      "pin": "1",
+      "contract": "VCI_DUT",
+      "native": "VCI_DUT",
+      "match": true
+    },
+    {
+      "ref": "R545",
+      "pin": "2",
+      "contract": "VCI_FB_SEL",
+      "native": "/B5_VCI/VCI_FB_SEL",
+      "match": true
+    },
+    {
+      "ref": "R546",
+      "pin": "1",
+      "contract": "VCI_SRC",
+      "native": "VCI_SRC",
+      "match": true
+    },
+    {
+      "ref": "R546",
+      "pin": "2",
+      "contract": "VCI_FB_SEL",
+      "native": "/B5_VCI/VCI_FB_SEL",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "1",
+      "contract": "GND",
+      "native": "GND",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "2",
+      "contract": "GND",
+      "native": "GND",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "3",
+      "contract": "ALERT_VDDI_DIG_N",
+      "native": "ALERT_VDDI_DIG_N",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "4",
+      "contract": "I2C1_SDA",
+      "native": "I2C1_SDA",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "5",
+      "contract": "I2C1_SCL",
+      "native": "I2C1_SCL",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "6",
+      "contract": "CTRL_3V3",
+      "native": "CTRL_3V3",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "7",
+      "contract": "GND",
+      "native": "GND",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "8",
+      "contract": "VDDI_DIG_SRC",
+      "native": "VDDI_DIG_SRC",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "9",
+      "contract": "VDDI_DIG_INA_N",
+      "native": "/B7_VDDI_DIG/VDDI_DIG_INA_N",
+      "match": true
+    },
+    {
+      "ref": "U700",
+      "pin": "10",
+      "contract": "VDDI_DIG_INA_P",
+      "native": "/B7_VDDI_DIG/VDDI_DIG_INA_P",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "1",
+      "contract": "GND",
+      "native": "GND",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "2",
+      "contract": "I2C1_SDA",
+      "native": "I2C1_SDA",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "3",
+      "contract": "ALERT_VCI_N",
+      "native": "ALERT_VCI_N",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "4",
+      "contract": "I2C1_SDA",
+      "native": "I2C1_SDA",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "5",
+      "contract": "I2C1_SCL",
+      "native": "I2C1_SCL",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "6",
+      "contract": "CTRL_3V3",
+      "native": "CTRL_3V3",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "7",
+      "contract": "GND",
+      "native": "GND",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "8",
+      "contract": "VCI_SRC",
+      "native": "VCI_SRC",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "9",
+      "contract": "VCI_INA_N",
+      "native": "/B7_VCI/VCI_INA_N",
+      "match": true
+    },
+    {
+      "ref": "U720",
+      "pin": "10",
+      "contract": "VCI_INA_P",
+      "native": "/B7_VCI/VCI_INA_P",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "1",
+      "contract": "PG_CTRL_3V3",
+      "native": "PG_CTRL_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "2",
+      "contract": "PG_AUX_5V",
+      "native": "PG_AUX_5V",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "3",
+      "contract": "PWR_FLT_N",
+      "native": "PWR_FLT_N",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "4",
+      "contract": "CTRL_3V3",
+      "native": "CTRL_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "5",
+      "contract": "MCU_VREF",
+      "native": "MCU_VREF",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "6",
+      "contract": "CTRL_3V3",
+      "native": "CTRL_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "7",
+      "contract": "GND",
+      "native": "GND",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "8",
+      "contract": "HSE_IN",
+      "native": "HSE_IN",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "9",
+      "contract": "HSE_OUT",
+      "native": "HSE_OUT",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "10",
+      "contract": "MCU_NRST",
+      "native": "MCU_NRST",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "11",
+      "contract": "ALERT_VDDI_DIG_N",
+      "native": "ALERT_VDDI_DIG_N",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "12",
+      "contract": "EN_VBAT",
+      "native": "EN_VBAT",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "13",
+      "contract": "EN_VDDI_DIG",
+      "native": "EN_VDDI_DIG",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "14",
+      "contract": "EN_VDDI",
+      "native": "EN_VDDI",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "15",
+      "contract": "EN_VCI",
+      "native": "EN_VCI",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "16",
+      "contract": "EN_VDDIO1V2",
+      "native": "EN_VDDIO1V2",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "17",
+      "contract": "I2C3_SDA",
+      "native": "I2C3_SDA",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "18",
+      "contract": "I2C3_SCL",
+      "native": "I2C3_SCL",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "19",
+      "contract": "EN_SYS_1V8",
+      "native": "EN_SYS_1V8",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "20",
+      "contract": "USB_ATTACH_3V3",
+      "native": "USB_ATTACH_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "21",
+      "contract": "PG_VBAT",
+      "native": "PG_VBAT",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "22",
+      "contract": "MOS_I2C2_SCL_3V3",
+      "native": "MOS_I2C2_SCL_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "23",
+      "contract": "MOS_I2C2_SDA_3V3",
+      "native": "MOS_I2C2_SDA_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "24",
+      "contract": "PG_VDDI_DIG",
+      "native": "PG_VDDI_DIG",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "25",
+      "contract": "PG_VDDI",
+      "native": "PG_VDDI",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "26",
+      "contract": "PG_VCI",
+      "native": "PG_VCI",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "27",
+      "contract": "PG_VDDIO1V2",
+      "native": "PG_VDDIO1V2",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "28",
+      "contract": "PG_SYS_1V8",
+      "native": "PG_SYS_1V8",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "29",
+      "contract": "ALERT_VDDI_N",
+      "native": "ALERT_VDDI_N",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "30",
+      "contract": "GND",
+      "native": "GND",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "31",
+      "contract": "CTRL_3V3",
+      "native": "CTRL_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "32",
+      "contract": "ALERT_VCI_N",
+      "native": "ALERT_VCI_N",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "33",
+      "contract": "USB_DM_MCU",
+      "native": "USB_DM_MCU",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "34",
+      "contract": "USB_DP_MCU",
+      "native": "USB_DP_MCU",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "35",
+      "contract": "SWDIO_MCU",
+      "native": "SWDIO_MCU",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "36",
+      "contract": "SWCLK_MCU",
+      "native": "SWCLK_MCU",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "37",
+      "contract": "ALERT_AVDDH1_N",
+      "native": "ALERT_AVDDH1_N",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "38",
+      "contract": "NC",
+      "native": "unconnected-(U1100-PD0-Pad38)",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "39",
+      "contract": "NC",
+      "native": "unconnected-(U1100-PD1-Pad39)",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "40",
+      "contract": "NC",
+      "native": "unconnected-(U1100-PD2-Pad40)",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "41",
+      "contract": "NC",
+      "native": "unconnected-(U1100-PD3-Pad41)",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "42",
+      "contract": "ALERT_AVDDH2_S_O_N",
+      "native": "ALERT_AVDDH2_S_O_N",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "43",
+      "contract": "ALERT_VGH1_N",
+      "native": "ALERT_VGH1_N",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "44",
+      "contract": "LED_STATUS",
+      "native": "LED_STATUS",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "45",
+      "contract": "I2C1_SCL",
+      "native": "I2C1_SCL",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "46",
+      "contract": "I2C1_SDA",
+      "native": "I2C1_SDA",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "47",
+      "contract": "LED_FAULT",
+      "native": "LED_FAULT",
+      "match": true
+    },
+    {
+      "ref": "U1100",
+      "pin": "48",
+      "contract": "MOSCATO_EN_3V3",
+      "native": "MOSCATO_EN_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1310",
+      "pin": "1",
+      "contract": "MOS_I2C2_SDA_3V3",
+      "native": "MOS_I2C2_SDA_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1310",
+      "pin": "2",
+      "contract": "GND",
+      "native": "GND",
+      "match": true
+    },
+    {
+      "ref": "U1310",
+      "pin": "3",
+      "contract": "SYS_1V8",
+      "native": "SYS_1V8",
+      "match": true
+    },
+    {
+      "ref": "U1310",
+      "pin": "4",
+      "contract": "MOS_MCU_SDA_1V8",
+      "native": "MOS_MCU_SDA_1V8",
+      "match": true
+    },
+    {
+      "ref": "U1310",
+      "pin": "5",
+      "contract": "MOS_MCU_SCL_1V8",
+      "native": "MOS_MCU_SCL_1V8",
+      "match": true
+    },
+    {
+      "ref": "U1310",
+      "pin": "6",
+      "contract": "SYS_1V8",
+      "native": "SYS_1V8",
+      "match": true
+    },
+    {
+      "ref": "U1310",
+      "pin": "7",
+      "contract": "CTRL_3V3",
+      "native": "CTRL_3V3",
+      "match": true
+    },
+    {
+      "ref": "U1310",
+      "pin": "8",
+      "contract": "MOS_I2C2_SCL_3V3",
+      "native": "MOS_I2C2_SCL_3V3",
+      "match": true
+    }
+  ]
+}

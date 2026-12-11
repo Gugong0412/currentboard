@@ -1,0 +1,13 @@
+{
+  "archive": "R2_REVIEW_012_FULL_PACKAGE.zip",
+  "bytes": 26817303,
+  "sha256": "deb13c7f49dc2508dbd41b3712a2543899544791854ba0a83a980c042140b271",
+  "files": 187,
+  "pdf_count": 13,
+  "report_local_links_checked": 34,
+  "online_only_sources": [
+    "ADuM4160 / Rev E"
+  ],
+  "zip_crc": "PASS",
+  "content_hashes": "PASS"
+}

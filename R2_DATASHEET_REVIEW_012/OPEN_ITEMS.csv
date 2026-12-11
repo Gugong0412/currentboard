@@ -1,0 +1,11 @@
+﻿ID,category,item,required,proposal
+H01,구매/PCB,R507 5Ω 및 기타 미확정 MPN,실제 제조사·공차·TCR·pulse/derating 사양 확보,승인된5Ω 값 유지; 임의 대체하지 않음
+H02,전원 정확도,TPS7A90 고저항 분압,목표 DUT 전압 범위와 FB bias/전체 tolerance budget 결정,분압 저항 저감은 사용자와 논의 후 결정
+H03,입력 보호,TVS + OVP +17V buck 협조,예상 surge waveform·차단 지연·clamp 전압 검증,현재 정상12V 동작과 surge 합격을 구분
+H04,구매/PCB,MLCC 유효 용량 / 인덕터 / 열,"DC bias curve, ESR, Isat, 최대 부하와 PCB 열조건 확보",명목 용량만으로 안정성 확정 금지
+H05,펌웨어,G0B1 3버스와 INA SDA strap,TIMINGR·AF·Fm+·추가100ns hold·UCPD 초기화 검증,회로 수정 없이 먼저 firmware 검증 가능
+H06,펌웨어,DIG100µA ALERT,activity 알림인지 과전류 fault인지 의미 결정,현재 threshold를 하드웨어 결함으로 단정하지 않음
+H07,측정,charge 평균 / near-zero 오차,시간창·overflow·단위·timebase·영점 보정과 누설 예산,"정상+sleep 포함, startup/shutdown 제외"
+H08,사용조건,peak / rail tolerance / MOSCATO 부하,평균값 외 최대 순간·허용전압·부하 예산 확보,MOSCATO 내부회로는 사용자 작성
+H09,PCB,Kelvin / floating / USB / crystal,"실제 copper, isolation, return, crystal 부하/시동 검토",회로 연결검사와 PCB 적합성 구분
+H10,인터페이스,MOSCATO1MHz jumpers,케이블 capacitance·외부 pullup·VOL·OFF-state 확인,필요 시400kHz부터 검증; 속도 변경은 논의
