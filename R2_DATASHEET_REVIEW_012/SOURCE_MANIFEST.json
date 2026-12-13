@@ -87,6 +87,14 @@
     "sha256": "8c3a897effa3dd6b156c3ca21154d7cf56ed4a04a5d533f825a840cabf60cdc6",
     "local": "../R2_DATASHEET_REVIEW_008/sources/pj102.pdf"
   },
+  "slva689a": {
+    "title": "TI I²C Bus Pullup Resistor Calculation",
+    "url": "https://www.ti.com/lit/an/slva689a/slva689a.pdf",
+    "section": "p.3 식 5 및 상승시간 표",
+    "local": "sources/slva689a.pdf",
+    "status": "공식 PDF 대조",
+    "sha256": "84da7d3745364e881a72914ca609e93132c356dcc0a0461de483fa27a8669e7b"
+  },
   "tca9406": {
     "title": "TCA9406 / SCPS221G",
     "url": "https://www.ti.com/lit/ds/symlink/tca9406.pdf",

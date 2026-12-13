@@ -14,6 +14,7 @@ sources=read('R2_DATASHEET_REVIEW_008/SOURCE_MANIFEST.json')
 sources={k:v for k,v in sources.items() if v.get('local')}
 for key,v in sources.items(): v['local']='../R2_DATASHEET_REVIEW_008/'+v['local']
 for key,title,url,section in [
+ ('slva689a','TI I²C Bus Pullup Resistor Calculation','https://www.ti.com/lit/an/slva689a/slva689a.pdf','p.3 식 5 및 상승시간 표'),
  ('tca9406','TCA9406 / SCPS221G','https://www.ti.com/lit/ds/symlink/tca9406.pdf','Pin functions; electrical characteristics; application'),
  ('stm32g0b1','STM32G0B1 / DS13560 Rev 6','https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf','LQFP48 pinout / alternate functions; Fig.15; electrical characteristics'),
  ('adum4160','ADuM4160 / Rev E','https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf','Pin functions; applications / power supply configurations')]:
@@ -37,7 +38,7 @@ block('B2','AUX 5V buck','tps62130a',[
  'L200 2.2µH와 C203/C204 22µF×2는 출력 LC이다. VOS·FB는 SW 노이즈와 분리해 출력 커패시터에서 취하는 배치가 필요하다.'
  ],[
  'R200 523k + R201 2k / R202 100k: 0.8×(1+525/100)=5.000V. AUX_5V_FB_MID는 525k를 표준값 두 개로 만든 중간 접속일 뿐 별도 제어 신호가 아니다.',
- 'C205 3.3nF의 대표 soft-start는 약 1.056ms. 12V·2.5MHz·2.2µH에서 인덕터 리플 약 0.530A p-p. 3A 부하를 가정하면 peak 약 3.265A이며 이는 실제 부하 확정값이 아니다.',
+ 'C205 3.3nF의 대표 soft-start는 약 1.650 ms. 12V·2.5MHz·2.2µH에서 인덕터 리플 약 0.530A p-p. 3A 부하를 가정하면 peak 약 3.265A이며 이는 실제 부하 확정값이 아니다.',
  '44µF 명목 출력은 데이터시트의 22–47µF 예시 영역에 가깝지만 실제 MPN의 유효 용량·ESR 및 인덕터 포화전류를 확인해야 한다. XFL4020-222MEC의 정격을 이 보고서에서 새로 확정하지 않았다.'
  ],'조건부 유지: 분압값은 맞음. 총부하·인덕터·MLCC 구매 사양 확정 필요.')
 block('B3','VBAT 3.8V buck','tps62130a',[
@@ -46,7 +47,7 @@ block('B3','VBAT 3.8V buck','tps62130a',[
  ],[
  'R300 374k + R301 1k / R302 100k → 3.800V. R305 1k는 정상 시 3.8mA / 14.44mW를 계속 소비한다.',
  'C303/C304 44µF만 고려하면 R305와 τ=44ms, 10%까지 약 101ms. 실제 방전은 PMIC 부하·커패시터 유효값에 따라 달라진다.',
- 'C305 3.3nF → 대표 soft-start 1.056ms. 인덕터 리플 약 0.472A p-p; 3A 가정 peak 3.236A. MOSCATO 소비전류가 없으므로 열·포화 여유 확정 불가.'
+ 'C305 3.3nF → 대표 soft-start 1.650 ms. 인덕터 리플 약 0.472A p-p; 3A 가정 peak 3.236A. MOSCATO 소비전류가 없으므로 열·포화 여유 확정 불가.'
  ],'조건부 유지: 값 설정은 일관됨. MOSCATO 부하 예산은 미확정.')
 block('B4','CTRL 3.3V','tps7a90',[
  'U400 TPS7A90은 AUX_5V에서 3.3V를 만든다. 12V는 이 LDO 입력 범위 밖이므로 5V 사용은 적절하다. OUT·IN 복수 핀과 EP/GND 연결, SS_CTRL=GND, EN=AUX_5V 구성을 확인했다.',
@@ -203,11 +204,29 @@ intro='''# KiCad012 / Capture015 — Application 및 R·C 검토 보고서
 ## 우선 확인할 항목
 
 '''
+from block_math import make
+mathrows=make(BY,divider,calcs,FW)
+for block_data in blocks:
+ if block_data['id'] in ('B7','B8','B13'):block_data['src']+=',slva689a'
+headers=['항목','계산식과 값 대입','선정 이유와 적용 한계','근거']
+csvout('BLOCK_CALCULATIONS.csv',[dict(zip(['블록']+headers,[key]+r)) for key,items in mathrows.items() for r in items])
+intro=intro.replace('## 읽는 순서와 범위',"""**계산 근거 보강판** · 2부의 각 블록에서 계산식, 부품값 대입, 선정 이유와 한계, 근거를 함께 볼 수 있다. [전체 계산표](BLOCK_CALCULATIONS.csv)에서 부품 번호로 검색할 수 있다.
+
+**정정** · 이전 보고서에서 B02·B03 기동 시간에 FB 전압 0.8 V를 적용했다. [TPS62130A p.16 식 10](../R2_DATASHEET_REVIEW_008/sources/tps62130a.pdf#page=16)의 SS/TR 기준은 1.25 V이므로 3.3 nF에서 1.056 ms를 **1.650 ms**로 정정한다. 회로의 C205·C305 값은 그대로다.
+
+## 읽는 순서와 범위""")
 md=intro+mdtable(['ID','영역','항목','닫기 위해 필요한 것','현재 제안'],issues)+'\n\n# 1. Datasheet application 대조\n\n'
 for b in blocks:
  md+=f"## {b['id']} · {b['title']}\n\n**{b['decision']}**\n\n"+'\n\n'.join(b['application'])+'\n\n근거: '+(cites(b) or '현재 source contract / 제조사 IC application 대상 아님')+'\n\n회로 참조: '+' · '.join(f'[{p}](../R2_CAPTURE_MCU_015/reference/after/{p}.svg)' for p in pages[b['id']])+'\n\n'
 md+='# 2. R·C 값 및 설계 목적 대조\n\n'
-for b in blocks: md+=f"## {b['id']} · {b['title']}\n\n"+'\n\n'.join(b['values'])+'\n\n근거: '+(cites(b) or '현재 source contract 및 사용자 부하 조건')+'\n\n'
+for b in blocks:
+ key=b['id']
+ md+=f"## {key} · {b['title']}\n\n"
+ md+=' · '.join(f'[{p}](../R2_CAPTURE_MCU_015/reference/after/{p}.svg)' for p in pages[key])+'\n\n'
+ md+=mdtable(headers,mathrows[key])+'\n\n'
+ md+='**설계 해석**\n\n'+'\n\n'.join(b['values'])+'\n\n'
+ md+='자료 · '+(cites(b) or '현재 source contract 및 사용자 부하 조건')+'\n\n'
+ md+=' · '.join(f"[{sources[k]['title']} 원문]({sources[k]['local']})" for k in b['src'].split(',') if k in sources)+'\n\n'
 md+='## 분압 설정 계산\n\n0.1% 저항만의 양의 worst-case 변화와 FB bias screening을 분리했다. IC 자체 출력 정확도와 line/load/온도 조건이 별도로 남으므로 이 표를 합격 범위로 읽으면 안 된다.\n\n'+mdtable(list(divider[0]),[list(r.values()) for r in divider])+'\n\n'
 md+='## 12채널 정적 계산\n\n단위: 전류 µA, drop mV, ADC range mA, offset 환산 µA, LSB nA, 션트 손실 µW. 최대 평균전류에서 계산한 손실이며 startup/short pulse rating 판정이 아니다.\n\n'+mdtable(list(calcs[0]),[list(r.values()) for r in calcs])
 md+='''
@@ -215,7 +234,7 @@ md+='''
 ## 계산식과 측정 해석
 
 - VOUT=0.8×(1+Rtop/Rbottom). 0.1% 두 저항의 ratio worst case는1.001/0.999. 기준전압·FB bias·온도 오차는 별도로 포함한다. IFB screening은 ±100nA×Rtop이며 데이터시트 시험 조건에 종속된다.
-- Vdrop=I×R; Pshunt=I²R; INA range=163.84mV/R; offset 환산=1µV/R. 전체 측정오차는 offset만으로 확정되지 않는다.
+- Vdrop=I×R; Pshunt=I²R; INA range=163.84mV/R; offset 환산=1µV/R. 전체 측정 오차는 offset만으로 확정되지 않는다.
 - Iaverage=(Qend−Qstart)/(tend−tstart). charge 레지스터 부호·LSB·overflow·일관된 read와 실제 시간 경계를 처리해야 한다. 변환 속도와 MCU read 속도는 별개이다.
 - DUT capacitor 충전/방전 때문에 Iboard−IDUT의 구간 평균은 C×(Vend−Vstart)/T이다. 2.2µF, endpoint 차10mV 예시라면1초에22nA,1/120초에2.64µA이다. 이것은 실제 오차 보증값이 아니라 경계 전하 영향 예시이다. 온·오프 제외와 별개로 VRR 구간 경계가 중요하다.
 - INA의 timebase·charge 정확도는 full-scale 조건과 실제 reading-relative 오차를 구분한다. 미소 전류에서 “charge±1%니까 전류도±1%”라고 해석하지 않는다.
@@ -239,7 +258,7 @@ md+='''
 - `INPUT_SHA256.json`, `SOURCE_MANIFEST.json`, `VALIDATION.json`: 검토 기준 파일·자료·자동 대조 결과.
 
 '''
-md+='## 데이터시트 출처\n\n'+'\n'.join(f"- [{v['title']}]({v['url']}) — {v['section']}; [보관 PDF]({v['local']})" for v in sources.values())+'\n'
+md+='## 데이터시트 출처\n\n'+'\n'.join(f"- [{v['title']}]({v['url']}) — {v['section']}; [PDF 원문]({v['local']})" for v in sources.values())+'\n'
 (P/'REVIEW_KO.md').write_text(md,encoding='utf-8')
 # Build a compact self-contained reading UI without external scripts or fonts.
 import re
@@ -263,7 +282,11 @@ for line in md.splitlines():
   out.append(f'<h{lev} id="s{sid}">{inline(text)}</h{lev}>')
  else: out.append('<p>'+inline(line)+'</p>')
 if table:out.append('</tbody></table></div>')
-body='\n'.join(out)
+body='\n'.join(out).replace('<div class="scroll"><table><thead><tr><th>항목</th>','<div class="scroll math"><table><thead><tr><th>항목</th>')
+for n in range(1,16):
+ for start,end,label in [(5+n,21+n,'계산식과 선정 근거 보기'),(21+n,5+n,'회로 연결 검토 보기')]:
+  pos=body.index('</h2>',body.index(f'id="s{start}"'))+5
+  body=body[:pos]+f'<a class="jump" href="#s{end}">B{n:02d} · {label} →</a>'+body[pos:]
 body+='<h2 id="inventory">부록 · 블록별 전체 R/C/L 확인표</h2><p>아래 표는 실제 source contract에서 추출한 값·기능·실장·연결·구매 사양입니다. 각 표를 펼쳐 본문 판단과 함께 확인하세요. 개별 부품의 구매 사양 합격을 선언한 표는 아닙니다.</p>'
 for b in blocks:
  rows=[x for x in inventory if x['block'].split('_')[0]==b['id'] and x['ref'].startswith(('R','C','L')) and not x['ref'].startswith('LOGO')]
@@ -278,6 +301,9 @@ page='''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewpor
 let index=0,last='';document.getElementById('find').onclick=()=>{document.querySelectorAll('mark').forEach(x=>x.replaceWith(document.createTextNode(x.textContent)));let q=document.getElementById('q').value.trim();if(!q)return;let walker=document.createTreeWalker(document.querySelector('article'),NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);let hits=[];for(let n of nodes){let t=n.textContent,p=0,i,frag=document.createDocumentFragment(),found=false;while((i=t.toLowerCase().indexOf(q.toLowerCase(),p))>=0){found=true;frag.append(t.slice(p,i));let m=document.createElement('mark');m.textContent=t.slice(i,i+q.length);frag.append(m);hits.push(m);p=i+q.length;}if(found){frag.append(t.slice(p));n.replaceWith(frag);}}if(q!==last)index=0;last=q;document.getElementById('result').textContent=hits.length+'개 일치';if(hits.length){hits[index%hits.length].scrollIntoView({block:'center'});index++;}};document.getElementById('q').onkeydown=e=>{if(e.key==='Enter')document.getElementById('find').click()};
 </script></html>'''.replace('NAV',nav).replace('BODY',body)
 page=page.replace("hits[index%hits.length].scrollIntoView({block:'center'});", "let target=hits[index%hits.length];let d=target.closest('details');if(d)d.open=true;target.scrollIntoView({block:'center'});")
+page=page.replace('</style>',""".jump{display:inline-block;font-weight:600;padding:5px 10px;background:#eef6fa;border-radius:6px}h1,h2{scroll-margin-top:115px} .math table{table-layout:fixed;font-size:14px;line-height:1.7}.math th:first-child{width:16%}.math th:nth-child(2){width:32%}.math th:last-child{width:18%}.math td{word-break:keep-all;overflow-wrap:anywhere}.math td:first-child{font-weight:700;color:#12616a}.math td:nth-child(2){background:#f1f8f7;font-variant-numeric:tabular-nums}.math td:last-child{font-size:13px;color:#435b72}aside a[href="#s21"]{font-weight:bold;color:#99ebda}
+@media(max-width:850px){.math table,.math tbody,.math tr,.math td{display:block;min-width:0;width:100%}.math thead{display:none}.math tr{margin-bottom:16px;border:1px solid #cddadd}.math td{border:0}.math td:first-child{background:#164354;color:white}.math td:last-child:before{content:"근거 · "}h2{scroll-margin-top:145px}}
+@media print{.math table,.math td:last-child{font-size:9pt}td,th{overflow-wrap:anywhere;padding:6px}} </style>""")
 (P/'REVIEW.html').write_text(page,encoding='utf-8')
 validation={'baseline_sha256':manifest,'channels_checked':len(calcs),'blocks_reviewed':len(blocks),'contract_entries':len(C),'source_files_unchanged':all(sha(ROOT/k)==v for k,v in manifest.items()),'design_modified':False,'hardware_verified':False,'production_release':'HOLD'}
 # Independently compare named contract nets against fresh-read baseline native XML.
@@ -295,5 +321,4 @@ assert all(x['match'] for x in selected)
 validation['selected_native_pin_checks_pass']=len(selected)
 validation['native_pin_evidence']=selected
 (P/'VALIDATION.json').write_text(json.dumps(validation,ensure_ascii=False,indent=2),encoding='utf-8')
-(P/'README.md').write_text('# KiCad012 / Capture015 설계 검토\n\n[보기용 HTML](REVIEW.html) · [GitHub용 보고서](REVIEW_KO.md) · [미해결 항목](OPEN_ITEMS.csv)\n\n1. Datasheet application\n2. R·C 및 측정값 계산\n\n회로 변경 없음. 제조 승인 보류 사유와 필요한 증거를 보고서에서 구분했습니다.\n',encoding='utf-8')
 print(json.dumps({k:v for k,v in validation.items() if k not in ['baseline_sha256','native_pin_evidence']},ensure_ascii=False))

@@ -2,6 +2,10 @@
 
 **판정: 제작 승인 보류.** 현재 연결과 명목값에서 확인한 일관성은 있지만, 구매 사양·전압 오차·전원/열 예산·펌웨어 timing·PCB 조건이 닫히지 않았다. 이 보고서는 검토 결과이며 회로 변경 지시서가 아니다. 회로·BOM·firmware 원본은 변경하지 않았다.
 
+**계산 근거 보강판** · 2부의 각 블록에서 계산식, 부품값 대입, 선정 이유와 한계, 근거를 함께 볼 수 있다. [전체 계산표](BLOCK_CALCULATIONS.csv)에서 부품 번호로 검색할 수 있다.
+
+**정정** · 이전 보고서에서 B02·B03 기동 시간에 FB 전압 0.8 V를 적용했다. [TPS62130A p.16 식 10](../R2_DATASHEET_REVIEW_008/sources/tps62130a.pdf#page=16)의 SS/TR 기준은 1.25 V이므로 3.3 nF에서 1.056 ms를 **1.650 ms**로 정정한다. 회로의 C205·C305 값은 그대로다.
+
 ## 읽는 순서와 범위
 
 1. **Application 적합성:** B1–B15에서 전원/기준점, IC pin, feedback, NC, 보호·통신 구조를 검토한다.
@@ -121,7 +125,7 @@ A0/A1의 SDA strap은 INA228에서 허용되는 주소 선택이다. 그러나 S
 
 ALERT와 polling은 데이터를 읽는 방법이고 charge accumulation은 적산 방식이다. ALERT가 없는 채널도 charge 기반 평균 계산 가능하다. 현재 DIG SOVL=100은 약100µA이므로 active 구간에서 넘을 수 있다. 의도가 activity 검출인지 fault 차단인지 먼저 정해야 한다.
 
-근거: [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10
+근거: [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10 · [TI I²C Bus Pullup Resistor Calculation](https://www.ti.com/lit/an/slva689a/slva689a.pdf) — p.3 식 5 및 상승시간 표
 
 회로 참조: [P03_DIG](../R2_CAPTURE_MCU_015/reference/after/P03_DIG.svg) · [P04_VDDI_GROUP](../R2_CAPTURE_MCU_015/reference/after/P04_VDDI_GROUP.svg) · [P05_VCI](../R2_CAPTURE_MCU_015/reference/after/P05_VCI.svg) · [P07_ANALOG](../R2_CAPTURE_MCU_015/reference/after/P07_ANALOG.svg) · [P08_VGH](../R2_CAPTURE_MCU_015/reference/after/P08_VGH.svg)
 
@@ -135,7 +139,7 @@ RFM0505S → TPS7A1633 → INA228/ISO1641의 절연측을 공급한다. ISO1641 
 
 VGL1/2 ALERT는 MCU에 연결하지 않는 polling 구성을 유지한다. I²C3 주소 0x40/0x41은 I²C1의 같은 주소와 충돌하지 않는다.
 
-근거: [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10 · [ISO164x / SLLSFC2D](https://www.ti.com/lit/ds/symlink/iso1641.pdf) — Table 5-1, §6, §8–10 · [TPS7A16 / SBVS171F](https://www.ti.com/lit/ds/symlink/tps7a16.pdf) — pin functions, §7, §8–10 · [RECOM RFM / Rev.0/2018](https://recom-power.com/pdf/Econoline/RFM.pdf) — p.1–4
+근거: [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10 · [ISO164x / SLLSFC2D](https://www.ti.com/lit/ds/symlink/iso1641.pdf) — Table 5-1, §6, §8–10 · [TPS7A16 / SBVS171F](https://www.ti.com/lit/ds/symlink/tps7a16.pdf) — pin functions, §7, §8–10 · [RECOM RFM / Rev.0/2018](https://recom-power.com/pdf/Econoline/RFM.pdf) — p.1–4 · [TI I²C Bus Pullup Resistor Calculation](https://www.ti.com/lit/an/slva689a/slva689a.pdf) — p.3 식 5 및 상승시간 표
 
 회로 참조: [P09_VGL](../R2_CAPTURE_MCU_015/reference/after/P09_VGL.svg)
 
@@ -197,7 +201,7 @@ U1310 TCA9406 A=SYS_1V8, B=CTRL_3V3, OE=SYS_1V8은 해당 rail 범위와 OE 기�
 
 J1310 MCU / J1311 외부1.8V / J1312 MOSCATO 입력의 SDA/SCL은 별도 net이다. 점퍼는 target을 한 master에만 연결한다. 외부 모드에서 MCU와 동시에 연결하면 multi-master 보장이 생기는 것이 아니다.
 
-근거: [SN74AXC2T45 / Rev.D](https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf) — pin functions, Ioff / VCC isolation, direction table · [TCA9406 / SCPS221G](https://www.ti.com/lit/ds/symlink/tca9406.pdf) — Pin functions; electrical characteristics; application
+근거: [SN74AXC2T45 / Rev.D](https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf) — pin functions, Ioff / VCC isolation, direction table · [TCA9406 / SCPS221G](https://www.ti.com/lit/ds/symlink/tca9406.pdf) — Pin functions; electrical characteristics; application · [TI I²C Bus Pullup Resistor Calculation](https://www.ti.com/lit/an/slva689a/slva689a.pdf) — p.3 식 5 및 상승시간 표
 
 회로 참조: [P13_MOSCATO_I2C](../R2_CAPTURE_MCU_015/reference/after/P13_MOSCATO_I2C.svg)
 
@@ -225,35 +229,94 @@ J1400–J1404의 SRC와 DUT net 분리 및 삭제된 DDI RESET의 NC 상태를 �
 
 ## B1 · 12V 입력 보호
 
+[P01_INPUT_AUX](../R2_CAPTURE_MCU_015/reference/after/P01_INPUT_AUX.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| R103 · ILIM | IOL[A] = 12 / R[kΩ] → 12 / 8.06 = 1.4888 A. 1.50 A를 목표로 역산하면 12 / 1.50 = 8.00 kΩ. | 8.06 kΩ은 1.50 A보다 약 0.74% 낮게 설정한다. 12 V × 1.489 A ≈ 17.87 W는 입력 환산값이다. MOSCATO 최대 부하와 동시 기동전류가 없어 1.5 A 선정의 적합성은 미확정이다. | TPS26600 §9.3.5.1.1 식 3, §10.2.2.2 식 9 |
+| R103 · 공차 | 저항 ±1%만 적용하면 1.474~1.504 A. IC 편차를 ±5%로 가정하면 1.400~1.579 A. | 8 kΩ, VIN−VOUT = 1 V에서 TI 규격은 1.425~1.575 A다. 8.06 kΩ에 비례 적용한 추정 범위다. 과부하에서는 전류를 제한하고 열 차단 후 재시도할 수 있다. | TPS26600 §7.5 IOL, MODE = RTN |
+| UVLO · 상승 문턱 | VIN = Vth × (1 + R상/R하) = 1.19 × (1 + 110/14.99) = 9.922 V. 공차 조합 9.780~10.232 V. | R100~102의 탭별 하단 저항은 14.99 kΩ이다. Vth 1.175~1.225 V와 저항 ±0.1%를 조합했다. 핀 누설·히스테리시스·과도 지연은 제외했다. | TPS26600 §7.5, §10.2.2.3 |
+| OVP · 상승 문턱 | VIN = Vth × (1 + R상/R하) = 1.19 × (1 + 114.99/10) = 14.874 V. 공차 조합 14.597~15.339 V. | R100~102의 탭별 하단 저항은 10 kΩ이다. Vth 1.17~1.225 V와 저항 ±0.1%를 조합했다. 핀 누설·히스테리시스·과도 지연은 제외했다. | TPS26600 §7.5, §10.2.2.3 |
+| C101 · 상승 시간 | t = ΔV × C / (G × I) = 12 V × 100 nF / (24.6 × 4.7 µA) = 10.38 ms. C ±10%, G 23.75~25.5, I 4~5.5 µA 조합은 7.70~13.89 ms. | 보호 출력의 상승을 늦추면 용량성 돌입전류가 감소한다. 전류 제한이나 실제 부하에 따라 시간이 더 길어질 수 있다. | TPS26600 §7.5, §10.2.2.5 |
+| C102·103, B02·03 입력 | C합 = 47 + 0.1 + 2 × (10 + 10 + 0.1) = 87.3 µF. I = C × ΔV/t ≈ 101 mA. | 보호 출력에 직접 연결된 명목 용량만 합산했다. RAW 측 C100·104와 buck 출력은 제외했다. 동작을 시작한 변환기의 입력전류는 따로 더해야 한다. | VIN_12V_PROT 연결표 · 전하 보존 |
+| R104 · FLT | LOW일 때 I ≈ 3.3 V / 10 kΩ = 0.33 mA. P ≈ 1.09 mW. | 3.3 V 로직 레벨을 형성한다. CTRL 전원이 꺼지면 HIGH 판독을 보장할 수 없다. | TPS26600 §9.3.5.3 · 옴의 법칙 |
+| D100 · 보호 협조 | 17 V − 15.339 V ≈ 1.66 V. 상승률이 1 V/µs인 가정에서는 약 1.66 µs에 이 여유가 소진된다. | OVP 상단과 buck 권장 입력 상한을 비교한 예시다. 입력 서지와 출력 파형은 다를 수 있다. TVS의 18 V 표기만으로 보호를 확정할 수 없다. | TPS26600 §11.1 · TPS62130A 권장 동작 조건 |
+
+**설계 해석**
+
 R100 110k / R101 4.99k / R102 10k: 1.19V 기준 UVLO≈9.922V, OVP≈14.874V. 정확한 동작 범위에는 기준전압·저항 공차가 추가된다. R103 8.06k는 약 1.489A 제한을 설정한다.
 
 C101 100nF: 4.7µA와 gain 24.6의 대표값에서 12V 상승 약 10.38ms. C102 47µF만 충전해도 약 54.3mA이며 실제 돌입전류는 downstream 입력 커패시터·부하까지 더해야 한다.
 
 D100 SMBJ18CA의 기록된 29.2V clamp는 downstream TPS62130A의 17V 동작 상한을 직접 보장하지 않는다. OVP 차단 지연·surge 파형·TVS 공차를 포함한 협조가 미확정이다. 18V 표시는 18V로 clamp한다는 뜻이 아니다.
 
-근거: [TPS2660 / SLVSDG2G](https://www.ti.com/lit/ds/symlink/tps2660.pdf) — §6, §7.5, §9.3, application/layout · [Same Sky PJ-102AH](https://www.sameskydevices.com/product/resource/pj-102ah.pdf) — mechanical/pin drawing
+자료 · [TPS2660 / SLVSDG2G](https://www.ti.com/lit/ds/symlink/tps2660.pdf) — §6, §7.5, §9.3, application/layout · [Same Sky PJ-102AH](https://www.sameskydevices.com/product/resource/pj-102ah.pdf) — mechanical/pin drawing
+
+[TPS2660 / SLVSDG2G 원문](../R2_DATASHEET_REVIEW_008/sources/tps2660.pdf) · [Same Sky PJ-102AH 원문](../R2_DATASHEET_REVIEW_008/sources/pj102.pdf)
 
 ## B2 · AUX 5V buck
 
+[P01_INPUT_AUX](../R2_CAPTURE_MCU_015/reference/after/P01_INPUT_AUX.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| AUX · R200+R201 / R202 | Vout = 0.8 × (1 + 525/100) = 5.000000 V. I분압 = 0.8 V / 100 kΩ = 8.000 µA. | TI 권장 최소 2 µA의 4배다. 저항 ±0.1%만 반영한 상향 편차는 0.8 × (525/100) × (1.001/0.999 − 1) = 8.408 mV. | TPS62130A §9.2.2.1 |
+| C205 · SS/TR | tSS = CSS × 1.25 V / ISS = 3.3 nF × 1.25 V / 2.5 µA = 1.650 ms. 3.3 nF × (0.95~1.05)와 2.7~2.3 µA 조합은 1.451~1.883 ms. | 출력 44 µF만 충전하는 선형 램프의 평균은 C × V/t = 133.3 mA다. EN 지연과 부하, 후단 커패시터는 별도다. | TPS62130A p.16 식 10 및 전기적 특성 ISS/TR |
+| L200 · 연속 전도 | ΔIL = Vo × (1−Vo/Vin)/(L × f) = 5 × (1−5/12)/(2.2 µH × 2.5 MHz) = 0.530 A p-p. 3 A 예시에서 Ipk = 3 + ΔIL/2 = 3.265 A. | L이 −20%이면 같은 조건에서 Ipk ≈ 3.331 A다. 실제 최대 부하에서 포화전류 및 RMS 정격과 비교한다. 경부하 절전 모드에는 이 근사를 적용하지 않는다. | TPS62130A §8.3.5, §9.2.2.2.1 |
+| C203·204 · 출력 리플 | ΔVC ≈ ΔIL/(8 f C) = 0.530/(8 × 2.5 MHz × 44 µF) ≈ 0.603 mV p-p. | 유효 용량이 절반이면 용량성 리플이 두 배로 커진다. ESR 기여분은 ΔIL × ESR으로 별도 계산한다. 입력 10 µF 두 개는 PVIN 전류 루프, 100 nF는 AVIN 근접 배치가 중요하다. | 삼각파 적분 · TPS62130A 표 9-2, §9.2.2.2.2 |
+| R203 · PG | 상승 대표값 0.95 × 5 = 4.750 V, 하강 0.90 × 5 = 4.500 V. LOW 부하 ≤ 3.3 V / 10 kΩ = 0.33 mA. | 상승 92~98%, 하강 87~94% 범위다. PG는 히스테리시스를 갖는다. CTRL_3V3가 올라온 이후 판독한다. | TPS62130A VTH_PG, §8.3.3 표 8-2 |
+
+**설계 해석**
+
 R200 523k + R201 2k / R202 100k: 0.8×(1+525/100)=5.000V. AUX_5V_FB_MID는 525k를 표준값 두 개로 만든 중간 접속일 뿐 별도 제어 신호가 아니다.
 
-C205 3.3nF의 대표 soft-start는 약 1.056ms. 12V·2.5MHz·2.2µH에서 인덕터 리플 약 0.530A p-p. 3A 부하를 가정하면 peak 약 3.265A이며 이는 실제 부하 확정값이 아니다.
+C205 3.3nF의 대표 soft-start는 약 1.650 ms. 12V·2.5MHz·2.2µH에서 인덕터 리플 약 0.530A p-p. 3A 부하를 가정하면 peak 약 3.265A이며 이는 실제 부하 확정값이 아니다.
 
 44µF 명목 출력은 데이터시트의 22–47µF 예시 영역에 가깝지만 실제 MPN의 유효 용량·ESR 및 인덕터 포화전류를 확인해야 한다. XFL4020-222MEC의 정격을 이 보고서에서 새로 확정하지 않았다.
 
-근거: [TPS6213x / SLVSAG7F](https://www.ti.com/lit/ds/symlink/tps62130a.pdf) — §9.2.2, Table 9-2, layout
+자료 · [TPS6213x / SLVSAG7F](https://www.ti.com/lit/ds/symlink/tps62130a.pdf) — §9.2.2, Table 9-2, layout
+
+[TPS6213x / SLVSAG7F 원문](../R2_DATASHEET_REVIEW_008/sources/tps62130a.pdf)
 
 ## B3 · VBAT 3.8V buck
+
+[P02_VBAT_CTRL](../R2_CAPTURE_MCU_015/reference/after/P02_VBAT_CTRL.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| VBAT · R300+R301 / R302 | Vout = 0.8 × (1 + 375/100) = 3.800000 V. I분압 = 0.8 V / 100 kΩ = 8.000 µA. | TI 권장 최소 2 µA의 4배다. 저항 ±0.1%만 반영한 상향 편차는 0.8 × (375/100) × (1.001/0.999 − 1) = 6.006 mV. | TPS62130A §9.2.2.1 |
+| C305 · SS/TR | tSS = CSS × 1.25 V / ISS = 3.3 nF × 1.25 V / 2.5 µA = 1.650 ms. 3.3 nF × (0.95~1.05)와 2.7~2.3 µA 조합은 1.451~1.883 ms. | 출력 44 µF만 충전하는 선형 램프의 평균은 C × V/t = 101.3 mA다. EN 지연과 부하, 후단 커패시터는 별도다. | TPS62130A p.16 식 10 및 전기적 특성 ISS/TR |
+| L300 · 연속 전도 | ΔIL = Vo × (1−Vo/Vin)/(L × f) = 3.8 × (1−3.8/12)/(2.2 µH × 2.5 MHz) = 0.472 A p-p. 3 A 예시에서 Ipk = 3 + ΔIL/2 = 3.236 A. | L이 −20%이면 같은 조건에서 Ipk ≈ 3.295 A다. 실제 최대 부하에서 포화전류 및 RMS 정격과 비교한다. 경부하 절전 모드에는 이 근사를 적용하지 않는다. | TPS62130A §8.3.5, §9.2.2.2.1 |
+| C303·304 · 출력 리플 | ΔVC ≈ ΔIL/(8 f C) = 0.472/(8 × 2.5 MHz × 44 µF) ≈ 0.537 mV p-p. | 유효 용량이 절반이면 용량성 리플이 두 배로 커진다. ESR 기여분은 ΔIL × ESR으로 별도 계산한다. 입력 10 µF 두 개는 PVIN 전류 루프, 100 nF는 AVIN 근접 배치가 중요하다. | 삼각파 적분 · TPS62130A 표 9-2, §9.2.2.2.2 |
+| R303 · PG | 상승 대표값 0.95 × 3.8 = 3.610 V, 하강 0.90 × 3.8 = 3.420 V. LOW 부하 ≤ 3.3 V / 10 kΩ = 0.33 mA. | 상승 92~98%, 하강 87~94% 범위다. PG는 히스테리시스를 갖는다. CTRL_3V3가 올라온 이후 판독한다. | TPS62130A VTH_PG, §8.3.3 표 8-2 |
+| R304 · EN | 외부 100 kΩ과 내부 약 400 kΩ의 병렬은 80 kΩ이다. HIGH에서 3.3 V / 80 kΩ ≈ 41 µA. | MCU 초기화 중 기본 OFF를 유지한다. 내부 풀다운은 대표값이다. | TPS62130A §8.3.1 |
+| R305 · 잔류 전압 | I = 3.8/1k = 3.8 mA. P = 3.8²/1k = 14.44 mW. t10% = −RC ln(0.1) = 1 kΩ × 44 µF × 2.303 ≈ 101 ms. | 저항을 두 배로 늘리면 상시 손실은 절반, 방전 시간은 두 배가 된다. 다른 전원에서 역급전되면 이 방전식을 쓸 수 없다. | RC 자연 방전 · 실제 VBAT 연결 |
+
+**설계 해석**
 
 R300 374k + R301 1k / R302 100k → 3.800V. R305 1k는 정상 시 3.8mA / 14.44mW를 계속 소비한다.
 
 C303/C304 44µF만 고려하면 R305와 τ=44ms, 10%까지 약 101ms. 실제 방전은 PMIC 부하·커패시터 유효값에 따라 달라진다.
 
-C305 3.3nF → 대표 soft-start 1.056ms. 인덕터 리플 약 0.472A p-p; 3A 가정 peak 3.236A. MOSCATO 소비전류가 없으므로 열·포화 여유 확정 불가.
+C305 3.3nF → 대표 soft-start 1.650 ms. 인덕터 리플 약 0.472A p-p; 3A 가정 peak 3.236A. MOSCATO 소비전류가 없으므로 열·포화 여유 확정 불가.
 
-근거: [TPS6213x / SLVSAG7F](https://www.ti.com/lit/ds/symlink/tps62130a.pdf) — §9.2.2, Table 9-2, layout
+자료 · [TPS6213x / SLVSAG7F](https://www.ti.com/lit/ds/symlink/tps62130a.pdf) — §9.2.2, Table 9-2, layout
+
+[TPS6213x / SLVSAG7F 원문](../R2_DATASHEET_REVIEW_008/sources/tps62130a.pdf)
 
 ## B4 · CTRL 3.3V
+
+[P02_VBAT_CTRL](../R2_CAPTURE_MCU_015/reference/after/P02_VBAT_CTRL.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| CTRL · R400+R401 / R402 | Vout = 0.8 × (1 + 468.75/150) = 3.300000 V. I분압 = 0.8 V / 150 kΩ = 5.333 µA. | 150 kΩ은 TI의 저잡음 권고 5 µA 이상을 명목상 충족한다. 누설 감도는 아래와 같다. 저항 ±0.1%만 반영한 상향 편차는 0.8 × (468.75/150) × (1.001/0.999 − 1) = 5.005 mV. | TPS7A90 §7.1.1 식 3 |
+| CTRL · FB와 발열 | ΔVFB ≈ IFB × R상 = 100 nA × 468.75 kΩ → ±46.875 mV. P ≈ (Vin−Vo) × Iout → 100 mA 예시 170.0 mW. | 누설 시험 조건은 VIN 6.5 V, VFB 0.8 V다. 실제 오차는 입력·온도에 따라 달라진다. 열 검토는 IQ 손실을 더해 TJ ≈ TA + P × θJA로 한다. | TPS7A90 §5.5 IFB, §6.3.3, §7.1.4 |
+| C405 · CTRL 기동 | tSS = Vref × C / I = 0.8 V × 100 nF / 6.2 µA ≈ 12.90 ms. I충전 ≈ 44 µF × 3.3 V / 12.90 ms = 11.26 mA. | SS_CTRL = GND 기준이다. C ±10%와 4~9 µA를 조합하면 8~22 ms다. SRC의 22 µF 두 개만 고려했다. C406 100 pF는 미실장이라 계산에서 제외했다. | TPS7A90 §7.1.2.2 식 6, §7.1.3 |
+| R404 · PG | IPG ≤ 3.3 V / 10 kΩ = 0.33 mA. EN은 AUX 5 V에 직접 연결된다. | PG 10 kΩ은 권고 10~100 kΩ의 하단이다. 낮은 저항은 상승을 빠르게 하고 LOW 소비를 늘린다. | TPS7A90 §5.3, §6.3.7 |
+| 입출력 MLCC | 50% 잔존 가정 시 입력 44 → 22 µF, 출력 44 → 22 µF. ΔV ≈ I × Δt/C이므로 10 mA를 10 µs 동안 22 µF가 공급하면 4.55 mV 하강한다. | 이 예시는 레귤레이터 응답과 ESR을 제외한다. TI의 10 µF 명목 권고에는 이미 50% 감액 가정이 있다. 실제 MPN의 전압·온도 곡선을 적용한다. | TPS7A90 §7.1.3.1 · 전하 보존 |
+
+**설계 해석**
 
 R400 464k+R401 4.75k / R402 150k → 3.300V. FB bias ±100nA 조건을 단순 적용하면 최대 ±46.875mV 민감도이다. 실제 5V 입력에서 그 오차가 발생한다고 단정하지 않지만 150k 분압은 bias에 민감하다.
 
@@ -261,9 +324,32 @@ C400/C401 입력 22µF×2, 출력 22µF×2와 bypass. DC bias·온도 후 유효
 
 손실은 (5−3.3)×Iout + IQ 항이다. 100mA면 약 170mW, 300mA면 510mW, 500mA면 850mW. MCU·10개 INA·하위 LDO 부하를 합산하고 PCB 열저항으로 접합온도를 계산해야 한다.
 
-근거: [TPS7A90 / SBVS324B](https://www.ti.com/lit/ds/symlink/tps7a90.pdf) — §5.3/5.5, §6.3.6, §7.1.1–7.1.3
+자료 · [TPS7A90 / SBVS324B](https://www.ti.com/lit/ds/symlink/tps7a90.pdf) — §5.3/5.5, §6.3.6, §7.1.1–7.1.3
+
+[TPS7A90 / SBVS324B 원문](../R2_DATASHEET_REVIEW_008/sources/tps7a90.pdf)
 
 ## B5 · DIG / VDDI / VCI
+
+[P03_DIG](../R2_CAPTURE_MCU_015/reference/after/P03_DIG.svg) · [P04_VDDI_GROUP](../R2_CAPTURE_MCU_015/reference/after/P04_VDDI_GROUP.svg) · [P05_VCI](../R2_CAPTURE_MCU_015/reference/after/P05_VCI.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| DIG · R500 / R502 | Vout = 0.8 × (1 + 82.5/150) = 1.240000 V. I분압 = 0.8 V / 150 kΩ = 5.333 µA. | 150 kΩ은 TI의 저잡음 권고 5 µA 이상을 명목상 충족한다. 누설 감도는 아래와 같다. 저항 ±0.1%만 반영한 상향 편차는 0.8 × (82.5/150) × (1.001/0.999 − 1) = 0.881 mV. | TPS7A90 §7.1.1 식 3 |
+| DIG · FB와 발열 | ΔVFB ≈ IFB × R상 = 100 nA × 82.5 kΩ → ±8.250 mV. P ≈ (Vin−Vo) × Iout → 100 mA 예시 206.0 mW. | 누설 시험 조건은 VIN 6.5 V, VFB 0.8 V다. 실제 오차는 입력·온도에 따라 달라진다. 열 검토는 IQ 손실을 더해 TJ ≈ TA + P × θJA로 한다. | TPS7A90 §5.5 IFB, §6.3.3, §7.1.4 |
+| C505 · DIG 기동 | tSS = Vref × C / I = 0.8 V × 100 nF / 6.2 µA ≈ 12.90 ms. I충전 ≈ 44 µF × 1.24 V / 12.90 ms = 4.23 mA. | SS_CTRL = GND 기준이다. C ±10%와 4~9 µA를 조합하면 8~22 ms다. SRC의 22 µF 두 개만 고려했다. C506 100 pF는 미실장이라 계산에서 제외했다. | TPS7A90 §7.1.2.2 식 6, §7.1.3 |
+| VDDI · R520+R521 / R522 | Vout = 0.8 × (1 + 187.499/150) = 1.799995 V. I분압 = 0.8 V / 150 kΩ = 5.333 µA. | 150 kΩ은 TI의 저잡음 권고 5 µA 이상을 명목상 충족한다. 누설 감도는 아래와 같다. 저항 ±0.1%만 반영한 상향 편차는 0.8 × (187.499/150) × (1.001/0.999 − 1) = 2.002 mV. | TPS7A90 §7.1.1 식 3 |
+| VDDI · FB와 발열 | ΔVFB ≈ IFB × R상 = 100 nA × 187.499 kΩ → ±18.750 mV. P ≈ (Vin−Vo) × Iout → 100 mA 예시 150.0 mW. | 누설 시험 조건은 VIN 6.5 V, VFB 0.8 V다. 실제 오차는 입력·온도에 따라 달라진다. 열 검토는 IQ 손실을 더해 TJ ≈ TA + P × θJA로 한다. | TPS7A90 §5.5 IFB, §6.3.3, §7.1.4 |
+| C525 · VDDI 기동 | tSS = Vref × C / I = 0.8 V × 100 nF / 6.2 µA ≈ 12.90 ms. I충전 ≈ 44 µF × 1.79999 V / 12.90 ms = 6.14 mA. | SS_CTRL = GND 기준이다. C ±10%와 4~9 µA를 조합하면 8~22 ms다. SRC의 22 µF 두 개만 고려했다. C526 100 pF는 미실장이라 계산에서 제외했다. | TPS7A90 §7.1.2.2 식 6, §7.1.3 |
+| VCI · R540+R541 / R542 | Vout = 0.8 × (1 + 412.499/150) = 2.999995 V. I분압 = 0.8 V / 150 kΩ = 5.333 µA. | 150 kΩ은 TI의 저잡음 권고 5 µA 이상을 명목상 충족한다. 누설 감도는 아래와 같다. 저항 ±0.1%만 반영한 상향 편차는 0.8 × (412.499/150) × (1.001/0.999 − 1) = 4.404 mV. | TPS7A90 §7.1.1 식 3 |
+| VCI · FB와 발열 | ΔVFB ≈ IFB × R상 = 100 nA × 412.499 kΩ → ±41.250 mV. P ≈ (Vin−Vo) × Iout → 100 mA 예시 30.0 mW. | 누설 시험 조건은 VIN 6.5 V, VFB 0.8 V다. 실제 오차는 입력·온도에 따라 달라진다. 열 검토는 IQ 손실을 더해 TJ ≈ TA + P × θJA로 한다. | TPS7A90 §5.5 IFB, §6.3.3, §7.1.4 |
+| C545 · VCI 기동 | tSS = Vref × C / I = 0.8 V × 100 nF / 6.2 µA ≈ 12.90 ms. I충전 ≈ 44 µF × 2.99999 V / 12.90 ms = 10.23 mA. | SS_CTRL = GND 기준이다. C ±10%와 4~9 µA를 조합하면 8~22 ms다. SRC의 22 µF 두 개만 고려했다. C546 100 pF는 미실장이라 계산에서 제외했다. | TPS7A90 §7.1.2.2 식 6, §7.1.3 |
+| R504·524·544 · PG | IPG ≤ 3.3 V / 10 kΩ = 0.33 mA. EN의 각 100 kΩ은 3.3 V에서 33 µA를 소모한다. | PG 10 kΩ은 권고 10~100 kΩ의 하단이다. 낮은 저항은 상승을 빠르게 하고 LOW 소비를 늘린다. | TPS7A90 §5.3, §6.3.7 |
+| 입출력 MLCC | 50% 잔존 가정 시 입력 10 → 5 µF, 출력 44 → 22 µF. ΔV ≈ I × Δt/C이므로 10 mA를 10 µs 동안 22 µF가 공급하면 4.55 mV 하강한다. | 이 예시는 레귤레이터 응답과 ESR을 제외한다. TI의 10 µF 명목 권고에는 이미 50% 감액 가정이 있다. 실제 MPN의 전압·온도 곡선을 적용한다. | TPS7A90 §7.1.3.1 · 전하 보존 |
+| SRC 선택과 DUT 전압 | VDUT = VSRC − I × Rsh. DIG는 1.24 − 0.003 × 5 = 1.225 V. VDDI는 1.8 − 0.0005 × 20 = 1.790 V. VCI는 3 − 0.00015 × 100 = 2.985 V. | R506·526·546만 실장한다. 두 선택 저항을 모두 실장하면 션트를 우회하고 모두 빼면 FB 경로가 열린다. 배선과 출력 오차는 별도다. | B5 연결표 · 승인된 SRC 피드백 |
+| 공통 VDDI | 공통 전류 ≈ 500 + 200 + 300 = 1,000 µA. 각 DUT 전압은 1.8 − I분기 × 20 Ω → 1.790 / 1.796 / 1.794 V. | 공통 배선은 합계, R527·787·797은 각 분기 전류만 받는다. LPDP 슬립 50 µA에서는 1 mV 하강한다. | 사용자 평균 전류 · 키르히호프 전류 법칙 |
+| 2.2 µF · 부하 전환 | τ = Rsh × CDUT → 5 × 2.2 = 11 µs, 100 × 2.2 = 220 µs. 이상적 계단에서 변화량의 99%까지 4.605τ ≈ 51 µs / 1.01 ms. | DIG 5 Ω은 10 Ω 대비 강하와 감지 전압을 모두 절반으로 줄인다. 점퍼·출력 임피던스를 제외한 1차 근사다. | DUT 커패시터 사용자 제공 · RC 응답 |
+
+**설계 해석**
 
 DIG 82.5k/150k → 1.240V. 1.5–3mA에서 5Ω drop 7.5–15mV, DUT 1.2325–1.225V(정적·이상적). 대부분 <1.5mA라는 후속 설명은 drop을 줄이지만 peak 상한을 확정하지 않는다.
 
@@ -275,9 +361,27 @@ VCI 412k+499Ω/150k → 2.999995V. 150µA·100Ω에서 15mV drop, DUT≈2.985V. 
 
 엄격한 ±10mV 전환 순간 조건은 철회된 기준으로 취급했다. 원래 조건을 다시 요구하면 현 DIG 5Ω SRC 구성의 합격을 주장할 수 없다.
 
-근거: [TPS7A90 / SBVS324B](https://www.ti.com/lit/ds/symlink/tps7a90.pdf) — §5.3/5.5, §6.3.6, §7.1.1–7.1.3 · [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10
+자료 · [TPS7A90 / SBVS324B](https://www.ti.com/lit/ds/symlink/tps7a90.pdf) — §5.3/5.5, §6.3.6, §7.1.1–7.1.3 · [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10
+
+[TPS7A90 / SBVS324B 원문](../R2_DATASHEET_REVIEW_008/sources/tps7a90.pdf) · [INA228 / SLYS021A 원문](../R2_DATASHEET_REVIEW_008/sources/ina228.pdf)
 
 ## B6 · IO 1.2V / SYS 1.8V
+
+[P06_IO_SYS](../R2_CAPTURE_MCU_015/reference/after/P06_IO_SYS.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| IO · R600 / R602 | Vout = 0.8 × (1 + 75/150) = 1.200000 V. I분압 = 0.8 V / 150 kΩ = 5.333 µA. | 150 kΩ은 TI의 저잡음 권고 5 µA 이상을 명목상 충족한다. 누설 감도는 아래와 같다. 저항 ±0.1%만 반영한 상향 편차는 0.8 × (75/150) × (1.001/0.999 − 1) = 0.801 mV. | TPS7A90 §7.1.1 식 3 |
+| IO · FB와 발열 | ΔVFB ≈ IFB × R상 = 100 nA × 75 kΩ → ±7.500 mV. P ≈ (Vin−Vo) × Iout → 100 mA 예시 210.0 mW. | 누설 시험 조건은 VIN 6.5 V, VFB 0.8 V다. 실제 오차는 입력·온도에 따라 달라진다. 열 검토는 IQ 손실을 더해 TJ ≈ TA + P × θJA로 한다. | TPS7A90 §5.5 IFB, §6.3.3, §7.1.4 |
+| C605 · IO 기동 | tSS = Vref × C / I = 0.8 V × 100 nF / 6.2 µA ≈ 12.90 ms. I충전 ≈ 44 µF × 1.2 V / 12.90 ms = 4.09 mA. | SS_CTRL = GND 기준이다. C ±10%와 4~9 µA를 조합하면 8~22 ms다. SRC의 22 µF 두 개만 고려했다. C606 100 pF는 미실장이라 계산에서 제외했다. | TPS7A90 §7.1.2.2 식 6, §7.1.3 |
+| SYS · R620+R621 / R622 | Vout = 0.8 × (1 + 187.499/150) = 1.799995 V. I분압 = 0.8 V / 150 kΩ = 5.333 µA. | 150 kΩ은 TI의 저잡음 권고 5 µA 이상을 명목상 충족한다. 누설 감도는 아래와 같다. 저항 ±0.1%만 반영한 상향 편차는 0.8 × (187.499/150) × (1.001/0.999 − 1) = 2.002 mV. | TPS7A90 §7.1.1 식 3 |
+| SYS · FB와 발열 | ΔVFB ≈ IFB × R상 = 100 nA × 187.499 kΩ → ±18.750 mV. P ≈ (Vin−Vo) × Iout → 100 mA 예시 150.0 mW. | 누설 시험 조건은 VIN 6.5 V, VFB 0.8 V다. 실제 오차는 입력·온도에 따라 달라진다. 열 검토는 IQ 손실을 더해 TJ ≈ TA + P × θJA로 한다. | TPS7A90 §5.5 IFB, §6.3.3, §7.1.4 |
+| C625 · SYS 기동 | tSS = Vref × C / I = 0.8 V × 100 nF / 6.2 µA ≈ 12.90 ms. I충전 ≈ 44 µF × 1.79999 V / 12.90 ms = 6.14 mA. | SS_CTRL = GND 기준이다. C ±10%와 4~9 µA를 조합하면 8~22 ms다. SRC의 22 µF 두 개만 고려했다. C626 100 pF는 미실장이라 계산에서 제외했다. | TPS7A90 §7.1.2.2 식 6, §7.1.3 |
+| R604·624 · PG | IPG ≤ 3.3 V / 10 kΩ = 0.33 mA. EN의 각 100 kΩ은 3.3 V에서 33 µA를 소모한다. | PG 10 kΩ은 권고 10~100 kΩ의 하단이다. 낮은 저항은 상승을 빠르게 하고 LOW 소비를 늘린다. | TPS7A90 §5.3, §6.3.7 |
+| 입출력 MLCC | 50% 잔존 가정 시 입력 10 → 5 µF, 출력 44 → 22 µF. ΔV ≈ I × Δt/C이므로 10 mA를 10 µs 동안 22 µF가 공급하면 4.55 mV 하강한다. | 이 예시는 레귤레이터 응답과 ESR을 제외한다. TI의 10 µF 명목 권고에는 이미 50% 감액 가정이 있다. 실제 MPN의 전압·온도 곡선을 적용한다. | TPS7A90 §7.1.3.1 · 전하 보존 |
+| 동시 부하 예시 | IO와 SYS가 각각 100 mA이면 CTRL에서 약 200 mA를 요구한다. U400의 추가 손실 ≈ 1.7 V × 0.2 A = 340 mW. | 두 LDO 자체의 손실 210 + 150 mW까지 합치면 이 경로에서만 약 700 mW다. MCU·INA와 각 IQ는 별도다. | TPS7A90 §7.1.4 · 가정 부하 |
+
+**설계 해석**
 
 IO 75k/150k → 1.200V; SYS 187k+499Ω/150k → 1.799995V. bias 민감도 각각 ±7.5mV / ±18.75mV.
 
@@ -285,9 +389,34 @@ IO 75k/150k → 1.200V; SYS 187k+499Ω/150k → 1.799995V. bias 민감도 각각
 
 3.3V 입력에서 100mA 예시 손실 IO 약210mW / SYS 약150mW. 500mA 부품 정격이 실제 PCB에서 두 레일 동시 최대 부하를 보장하지 않는다.
 
-근거: [TPS7A90 / SBVS324B](https://www.ti.com/lit/ds/symlink/tps7a90.pdf) — §5.3/5.5, §6.3.6, §7.1.1–7.1.3
+자료 · [TPS7A90 / SBVS324B](https://www.ti.com/lit/ds/symlink/tps7a90.pdf) — §5.3/5.5, §6.3.6, §7.1.1–7.1.3
+
+[TPS7A90 / SBVS324B 원문](../R2_DATASHEET_REVIEW_008/sources/tps7a90.pdf)
 
 ## B7 · 양전압 10채널 측정
+
+[P03_DIG](../R2_CAPTURE_MCU_015/reference/after/P03_DIG.svg) · [P04_VDDI_GROUP](../R2_CAPTURE_MCU_015/reference/after/P04_VDDI_GROUP.svg) · [P05_VCI](../R2_CAPTURE_MCU_015/reference/after/P05_VCI.svg) · [P07_ANALOG](../R2_CAPTURE_MCU_015/reference/after/P07_ANALOG.svg) · [P08_VGH](../R2_CAPTURE_MCU_015/reference/after/P08_VGH.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| VDDI_DIG · R507 | 평균 조건 3000 µA × 5 Ω = 15 mV. P = I²R = 45 µW. IFS = 163.84 mV / 5 Ω = 32.7680 mA. | 1 µV / 5 Ω = 0.2 µA, 이 전류의 0.00667%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U700 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| VDDI · R527 | 평균 조건 500 µA × 20 Ω = 10 mV. P = I²R = 5 µW. IFS = 163.84 mV / 20 Ω = 8.1920 mA. | 1 µV / 20 Ω = 0.05 µA, 이 전류의 0.01%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U710 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| VCI · R547 | 평균 조건 150 µA × 100 Ω = 15 mV. P = I²R = 2.25 µW. IFS = 163.84 mV / 100 Ω = 1.6384 mA. | 1 µV / 100 Ω = 0.01 µA, 이 전류의 0.00667%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U720 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| AVDDH1 · R737 | 평균 조건 400 µA × 3.01 Ω = 1.204 mV. P = I²R = 0.4816 µW. IFS = 163.84 mV / 3.01 Ω = 54.4319 mA. | 1 µV / 3.01 Ω = 0.3322 µA, 이 전류의 0.0831%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U730 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| AVDDH2_S_O · R747 | 평균 조건 7000 µA × 3.01 Ω = 21.07 mV. P = I²R = 147.49 µW. IFS = 163.84 mV / 3.01 Ω = 54.4319 mA. | 1 µV / 3.01 Ω = 0.3322 µA, 이 전류의 0.00475%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U740 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| VGH1 · R757 | 예시 30 µA × 3.01 Ω = 0.0903 mV. P = I²R = 0.002709 µW. IFS = 163.84 mV / 3.01 Ω = 54.4319 mA. | 1 µV / 3.01 Ω = 0.3322 µA, 이 전류의 1.11%에 해당한다. 30 µA는 수십 µA의 예시다. 파형이 있으면 발열은 Irms²R로 평가한다. | U750 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| AVDDH2_GM · R767 | 평균 조건 400 µA × 3.01 Ω = 1.204 mV. P = I²R = 0.4816 µW. IFS = 163.84 mV / 3.01 Ω = 54.4319 mA. | 1 µV / 3.01 Ω = 0.3322 µA, 이 전류의 0.0831%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U760 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| VGH2 · R777 | 예시 30 µA × 3.01 Ω = 0.0903 mV. P = I²R = 0.002709 µW. IFS = 163.84 mV / 3.01 Ω = 54.4319 mA. | 1 µV / 3.01 Ω = 0.3322 µA, 이 전류의 1.11%에 해당한다. 30 µA는 수십 µA의 예시다. 파형이 있으면 발열은 Irms²R로 평가한다. | U770 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| VDDI_LPDP · R787 | 평균 조건 200 µA × 20 Ω = 4 mV. P = I²R = 0.8 µW. IFS = 163.84 mV / 20 Ω = 8.1920 mA. | 1 µV / 20 Ω = 0.05 µA, 이 전류의 0.025%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U780 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| VDDI_OSC · R797 | 평균 조건 300 µA × 20 Ω = 6 mV. P = I²R = 1.8 µW. IFS = 163.84 mV / 20 Ω = 8.1920 mA. | 1 µV / 20 Ω = 0.05 µA, 이 전류의 0.0167%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U790 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| R507 · 환산과 적산 | LSB = 312.5 nV / 5 Ω = 62.5 nA. CAL = 13107.2 × 10⁶ × 62.5 nA × 5 Ω = 4096. ΔQ = Δcount × CURRENT_LSB. 1초에 24,000 count 증가 예시는 1.5 mC / 1 s = 1.5 mA. | CHARGE는 부호 있는 40비트다. 전원 안정화 후 동일한 위상에서 읽고 실제 시간으로 나눈다. 120 Hz에서 1초는 120주기, 1 Hz에서는 1주기다. | INA228 §8.1.2 식 7, §7.6.1.11 |
+| R702 · ALERT | Vtrip = 100 × 5 µV = 0.5 mV. Itrip = 0.5 mV / 5 Ω = 100 µA. 3.3 V / 4.7 kΩ ≈ 0.70 mA. 나머지 10 kΩ은 0.33 mA. | DIG 평균 1.5~3 mA는 문턱의 15~30배다. 펌웨어에서 정상 동작을 fault로 처리하는지 확인한다. | INA228 §7.6.1.12~13 · SOVL |
+| R700·701, C701 | 차동 필터 근사 fc = 1/[2π(R+ + R−)C]. 각 10 Ω을 가정하면 1 nF에서 7.96 MHz, 100 nF에서 79.6 kHz다. | 현재 0 Ω 두 개와 C701 미실장이다. 1 nF 옵션은 TI의 필터 예시 범위 0.1~1 µF보다 작다. 실장 전 신호 대역, 션트·소스 임피던스와 오차를 재검토한다. | INA228 §8.1.4 그림 8-1 · 변경 예시 |
+| R708·709 · I²C1 | tr(30~70%) = ln(0.7/0.3)RC ≈ 0.8473RC. 300 ns / (0.8473 × 2.2 kΩ) ≈ 161 pF. LOW 전류 상한은 선당 1.50 mA. | 10개 INA 및 배선의 합산 용량이 필요하다. U720·760·780·790은 SDA 주소 설정으로 주소 MSB에 100 ns 추가 hold가 필요하다. | INA228 §7.5 · I²C Fast-mode |
+| 변환 시간과 VRR | T = 1/120 Hz = 8.333 ms. 8.333 / 0.540 = 15.43회, 8.333 / 4.120 = 2.02회. 1 Hz에서는 각각 약 1852회와 243회다. | AVG 1, shunt-only 설정의 명목 변환 수다. 120 Hz에서 한 프레임만 읽으면 시작 위상에 민감하므로 여러 주기를 적산한다. | INA228 §7.6.1.2 · ADC_CONFIG 0xAB28, 0xABE8 |
+| 입력 임피던스의 영향 | 분류율 ≈ Rsh/(92 kΩ + Rsh). VCI는 100/92100 = 0.1086%, 150 µA 기준 약 0.163 µA다. | 대표 임피던스로 계산했다. 션트 공차, 바이어스, 온도와 PCB 누설까지 포함한 정확도는 별도 평가한다. | INA228 전기적 특성 RDIFF |
+
+**설계 해석**
 
 ADCRANGE=0: ±163.84mV, CURRENT_LSB=312.5nV/R, SHUNT_CAL=4096을 12채널에 재계산했다. 아래 표의 range는 ADC 범위이고 션트 안전 전류가 아니다.
 
@@ -297,9 +426,24 @@ offset ±1µV를 전류 환산하면 DIG 0.2µA, 3.01Ω 채널 0.332µA, 20Ω 0.
 
 540µs(DIG) / 4.12ms(나머지), AVG=1이다. 120Hz 한 주기에는 각각 약15.4 / 2.02 변환이 들어가며 샘플 위상과 경계를 무시한 단순 평균은 주기 편향을 만들 수 있다. charge 차분과 실제 경과시간을 사용하고 여러 VRR 주기를 포함하도록 한다.
 
-근거: [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10
+자료 · [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10 · [TI I²C Bus Pullup Resistor Calculation](https://www.ti.com/lit/an/slva689a/slva689a.pdf) — p.3 식 5 및 상승시간 표
+
+[INA228 / SLYS021A 원문](../R2_DATASHEET_REVIEW_008/sources/ina228.pdf) · [TI I²C Bus Pullup Resistor Calculation 원문](sources/slva689a.pdf)
 
 ## B8 · VGL 절연 측정
+
+[P09_VGL](../R2_CAPTURE_MCU_015/reference/after/P09_VGL.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| VGL1 · R807 | 예시 30 µA × 20 Ω = 0.6 mV. P = I²R = 0.018 µW. IFS = 163.84 mV / 20 Ω = 8.1920 mA. | 1 µV / 20 Ω = 0.05 µA, 이 전류의 0.167%에 해당한다. 30 µA는 수십 µA의 예시다. 파형이 있으면 발열은 Irms²R로 평가한다. | U820 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| VGL2 · R847 | 평균 조건 200 µA × 20 Ω = 4 mV. P = I²R = 0.8 µW. IFS = 163.84 mV / 20 Ω = 8.1920 mA. | 1 µV / 20 Ω = 0.05 µA, 이 전류의 0.025%에 해당한다. 범위가 있으면 평균 상단을 적용했다. 파형이 있으면 발열은 Irms²R로 평가한다. | U840 · INA228 §7.6, §8.2.2.1 · ADCRANGE 0 |
+| R800 · 예비 부하 | I = 5 V / 220 Ω = 22.73 mA. 22.73 / 200 = 11.36%. P = 5² / 220 = 114 mW. 0.5 W 요구치의 약 23%다. | 정격 10%인 20 mA를 저항만으로 확보하는 전압은 4.4 V다. 실제 최대 RAW 전압에서 P와 온도 감액을 재확인한다. | RFM0505S 선정표 및 경부하 주석 |
+| U810 · C810~813 | CIN = COUT = 22 + 0.1 = 22.1 µF 명목. 22 µF의 50%가 남아도 11 µF / 2.2 µF = 5배다. 20 mA 예시에서 (5−3.3) × 20 = 34 mW. | C800·801은 RFM 입력에 있다. C812·813은 절연측 LDO 출력이다. 서로 다른 노드의 용량을 합치지 않는다. R810·822·842 각 LOW 부하는 최대 0.33 mA다. | TPS7A16 §8.2.1.2.1.3, §10.3 |
+| R830~833 · I²C3 | 2.2 kΩ에서 0.8473RC는 80 pF일 때 149 ns, 400 pF일 때 746 ns다. 400 kHz의 300 ns 기준으로 허용치는 각각 min(80,161)과 min(400,161) pF다. | 절연기 양쪽 버스를 각각 계산한다. 2차측의 부품 허용 용량 400 pF를 전부 쓰면 이 풀업으로는 상승시간을 넘는다. | ISO1641 §6, §9.2.2 · RC 30~70% |
+| VGL 계측 기준 | Vsh = VDUT − VSRC. 예를 들어 −9.996 V − (−10 V) = +4 mV → 4 mV / 20 Ω = +200 µA. VBUS 부하는 10 V / 1 MΩ ≈ 10 µA. | −10 V는 부호 설명용이다. 실제 VGL은 미정이다. 시스템 GND에서 GND_F로 흐르는 VBUS 부하와 DUT 전류를 구분한다. | INA228 전기적 특성 ZVBUS · NT800 |
+
+**설계 해석**
 
 R800 220Ω: 5V 기준22.73mA,113.6mW. RFM 200mA 정격의 약11.4%를 preload한다. 최소부하0 사양이지만 10% 미만에서는 일부 규격을 벗어날 수 있어 preload에 의미가 있다. 0.5W 실제 MPN/온도 정격 확인 필요.
 
@@ -309,21 +453,56 @@ ISO1641 side1은80pF 제한을 우선 적용한다. 2.2k,80pF의 단순 상승�
 
 VGL1/2 션트20Ω. VGL2 100–200µA drop2–4mV. VBUS 입력의 대표1MΩ 경로는 |VGL|/1MΩ만큼 소스를 추가 부하하며 DUT 션트 전류와 구분해야 한다.
 
-근거: [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10 · [ISO164x / SLLSFC2D](https://www.ti.com/lit/ds/symlink/iso1641.pdf) — Table 5-1, §6, §8–10 · [TPS7A16 / SBVS171F](https://www.ti.com/lit/ds/symlink/tps7a16.pdf) — pin functions, §7, §8–10 · [RECOM RFM / Rev.0/2018](https://recom-power.com/pdf/Econoline/RFM.pdf) — p.1–4
+자료 · [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10 · [ISO164x / SLLSFC2D](https://www.ti.com/lit/ds/symlink/iso1641.pdf) — Table 5-1, §6, §8–10 · [TPS7A16 / SBVS171F](https://www.ti.com/lit/ds/symlink/tps7a16.pdf) — pin functions, §7, §8–10 · [RECOM RFM / Rev.0/2018](https://recom-power.com/pdf/Econoline/RFM.pdf) — p.1–4 · [TI I²C Bus Pullup Resistor Calculation](https://www.ti.com/lit/an/slva689a/slva689a.pdf) — p.3 식 5 및 상승시간 표
+
+[INA228 / SLYS021A 원문](../R2_DATASHEET_REVIEW_008/sources/ina228.pdf) · [ISO164x / SLLSFC2D 원문](../R2_DATASHEET_REVIEW_008/sources/iso1641.pdf) · [TPS7A16 / SBVS171F 원문](../R2_DATASHEET_REVIEW_008/sources/tps7a16.pdf) · [RECOM RFM / Rev.0/2018 원문](../R2_DATASHEET_REVIEW_008/sources/rfm.pdf) · [TI I²C Bus Pullup Resistor Calculation 원문](sources/slva689a.pdf)
 
 ## B9 · MOSCATO 내부 PMIC
 
+[ROOT](../R2_CAPTURE_MCU_015/reference/after/ROOT.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| U900 · 입력 예산 | Pin ≈ 3.8 V × IVBAT + 1.8 V × (IVDD1V8 + IVDDI_B). 예를 들어 VBAT 100 mA, 두 1.8 V 입력 합계 10 mA이면 398 mW다. | 예시 부하를 설계값으로 사용하지 않는다. 동일 전원계에서 측정한 합계와 개별 전류는 중복 합산하지 않는다. 내부 PMIC와 수동소자 선정은 제외했다. | U900 논리 핀 1·2·3 · 전력 보존 |
+| 공통 출력 · 평균 | AVDDH2의 두 분기가 동시에 해당 조건이면 5~7 mA + 0.4 mA = 5.4~7.4 mA. VGL 합계는 IVGL1 + IVGL2다. | 레일별 전력은 각 전압 크기 × 전류로 더한다. 출력 전압·효율·동시 피크가 없어 12 V 입력 최대값 산출은 보류한다. | R747·767 및 R807·847 · 사용자 전류표 |
+
+**설계 해석**
+
 추후 필요한 인터페이스 정보: VBAT·IO·SYS 소비전류/peak, 양·음 출력 범위, enable sequence, I²C 주소·속도·전원 OFF 상태 입력 허용 조건. 현재 보고서의 전원 예산 공백과 연결된다.
 
-근거: 현재 source contract 및 사용자 부하 조건
+자료 · 현재 source contract 및 사용자 부하 조건
+
+
 
 ## B10 · 측정 테스트 포인트
 
+[P12_DUT_TEST](../R2_CAPTURE_MCU_015/reference/after/P12_DUT_TEST.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| TP1009~1012 · Kelvin | 공유 배선의 오차 = I × R공유. 3 mA × 10 mΩ = 30 µV. 5 Ω 션트에 포함되면 30 µV / 5 Ω = 6 µA, 즉 0.2%다. | 10 mΩ은 예시다. FORCE와 SENSE가 저항 패드에서 갈라지는지 확인한다. TP1011과 TP1012 사이를 차동으로 본다. | INA228 §10.1 · DIG 연결표 |
+| TP1010 · 계측기 부하 | 1.225 V / 10 MΩ = 122.5 nA. 1 µA를 측정 중이라면 12.25%에 해당한다. | 10 MΩ 프로브를 DUT 측과 GND 사이에 연결한 예시다. 슬립 측정 중 프로브를 제거하거나 입력 임피던스를 기록한다. | 옴의 법칙 · 가정한 프로브 입력 |
+
+**설계 해석**
+
 고임피던스 sense/FB node의 probe capacitance·누설도 측정에 영향을 준다. test point에 별도 R/C를 임의 추가하지 않는다.
 
-근거: 현재 source contract 및 사용자 부하 조건
+자료 · 현재 source contract 및 사용자 부하 조건
+
+
 
 ## B11 · STM32G0B1 MCU
+
+[P10_MCU](../R2_CAPTURE_MCU_015/reference/after/P10_MCU.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| Y1100 · C1107·1108 | CL = C1C2/(C1+C2) + C기생 = 12 × 12 / 24 + C기생 = 6 pF + C기생. CL 목표 10 pF에서 필요한 기생 용량은 4 pF다. | 기생 용량이 2 pF라면 동일한 두 커패시터는 각각 2 × (10−2) = 16 pF가 된다. 변경 예시이며 ESR·구동전력과 발진 여유 검증이 필요하다. | DS13560 HSE · Y1100 BOM의 CL 조건 |
+| R1100 · C1109 | τ = 10 kΩ × 100 nF = 1 ms. 외부 RC만 고려하면 70% 도달은 −τ ln(0.3) = 1.20 ms다. | 70%는 예시다. 내부 풀업, 리셋 임계와 POR 동작이 실제 해제 시간을 정한다. SWD 33 Ω은 R드라이버 + 33 Ω과 선로 임피던스를 비교해야 한다. | DS13560 NRST · 지수 충전 |
+| 전원과 버스 시간 | 각 전원 핀의 명목 용량 = 4.7 + 0.1 = 4.8 µF. 400 kHz 주기는 2.5 µs, 1 MHz는 1 µs다. 64 MHz라면 각각 160 / 64 클록이다. | VDDIO2와 VDD/VDDA에 각각 근접 배치한다. I²C 커널이 64 MHz인 예시다. TIMINGR 산정에는 필터와 상승·하강 지연, SDA hold를 더한다. | DS13560 그림 15, I²C 특성 · 펌웨어 목표 |
+| R1104·1105 · SWD | 선로 50 Ω과 출력저항 17 Ω을 가정하면 필요한 소스 직렬저항은 50 − 17 = 33 Ω이다. | 실장값의 동작 원리를 보여 주는 예시다. SWDIO는 양방향이며 실제 케이블·드라이버의 값은 미확정이다. | 소스 종단 근사 · R1104·1105 |
+
+**설계 해석**
 
 VDD/VDDA 및 VDDIO2에 각각100nF+4.7µF, VBAT100nF. VREF R1103=0Ω /100nF+1µF. 1µF는 VREFBUF 사용 시 요구되는 항목이지 현재 외부 기준 연결에 대한 독립적 필수 조건으로 오해하지 않는다.
 
@@ -331,17 +510,41 @@ Y1100 8MHz CL10pF에 C1107/C1108 12pF이면 series equivalent6pF이다. 목표 C
 
 NRST10k×100nF≈1ms. SWD33Ω은 edge damping 후보이며 케이블·layout 의존. 64MHz/USB HSI48+CRS, I²C TIMINGR와 Fm+ 설정은 코드 빌드·파형 증거가 없어 미검증이다.
 
-근거: [STM32G0B1 / DS13560 Rev 6](https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf) — LQFP48 pinout / alternate functions; Fig.15; electrical characteristics · [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10
+자료 · [STM32G0B1 / DS13560 Rev 6](https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf) — LQFP48 pinout / alternate functions; Fig.15; electrical characteristics · [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10
+
+[STM32G0B1 / DS13560 Rev 6 원문](sources/stm32g0b1.pdf) · [INA228 / SLYS021A 원문](../R2_DATASHEET_REVIEW_008/sources/ina228.pdf)
 
 ## B12 · USB 절연 / ESD
+
+[P11_USB](../R2_CAPTURE_MCU_015/reference/after/P11_USB.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| R1200·1201 · CC | 가정한 Rp 56 kΩ, 5 V에서 VCC선 = 5 × 5.1/(56 + 5.1) ≈ 0.417 V. 전류는 5 / 61.1 kΩ ≈ 81.8 µA다. | 플러그 방향에 따라 활성 CC가 다르므로 각 선에 Rd를 둔다. 소스의 광고 전류와 Rp 구현에 따라 전압이 달라진다. | J1200 회로 · 저항식 소스 예시 |
+| R1202~1205 · 데이터 선 | ADuM FS 출력 4~20 Ω + 직렬 24 Ω = 선당 28~44 Ω. 12 Mbit/s에서 1 bit = 83.3 ns. | 양쪽 절연 도메인과 D+/D−의 네 저항을 직렬 합산하지 않는다. 실제 선로·커넥터·ESD 기생 용량과 MCU 출력은 별도다. | ADuM4160 Rev E 표 1, p.12 |
+| R1207 · attach | HIGH 부하 = 3.3 V / 100 kΩ = 33 µA. 1 µA의 가정 누설은 100 kΩ × 1 µA = 0.1 V를 만든다. | 기본 LOW를 유도한다. C1200~1203은 각 전원 핀에 근접 배치한다. R1206은 USB 실드와 USB_GND를 잇고 절연 경계를 넘지 않는다. | ADuM4160 핀 표, 전원 구성 · 회로 연결 |
+
+**설계 해석**
 
 R1202–R1205 24Ω은 ADuM application의 series termination 구성이다. R1207 100k는 attach 기본 low. 100nF와1µF는 local bypass이며 USB cable 전원과 board 전원을 임의 bridge하지 않는다.
 
 J1200 USB4105-GF-A의 최종 제조사 footprint 치수·실장 land와 ESD pulse 성능은 별도 검증이 남아 있다. 논리적 pin net 일치만으로 USB 신호 무결성·절연 거리 합격을 주장하지 않는다.
 
-근거: [ADuM4160 / Rev E](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf) — Pin functions; applications / power supply configurations · [TPD2EUSB30 / SLVSAC2G](https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf) — p.3 pin table; application/layout · [TPD1E10B06](https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf) — pin table; electrical/application
+자료 · [ADuM4160 / Rev E](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf) — Pin functions; applications / power supply configurations · [TPD2EUSB30 / SLVSAC2G](https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf) — p.3 pin table; application/layout · [TPD1E10B06](https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf) — pin table; electrical/application
+
+[ADuM4160 / Rev E 원문](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf) · [TPD2EUSB30 / SLVSAC2G 원문](../R2_DATASHEET_REVIEW_008/sources/tpd2eusb30.pdf) · [TPD1E10B06 원문](../R2_DATASHEET_REVIEW_008/sources/tpd1e10b06.pdf)
 
 ## B13 · MOSCATO 제어 / 1.8V I²C
+
+[P13_MOSCATO_I2C](../R2_CAPTURE_MCU_015/reference/after/P13_MOSCATO_I2C.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| R1300·1302·1304 · EN | 이상적 HIGH에서 V대상 = 1.8 × 10000/(10000+47) = 1.792 V. 47 Ω 강하는 약 8.4 mV. A측 3.3 V / 10 kΩ = 330 µA. | 10 kΩ은 기본 LOW를 만든다. 실제 최저 VOH에서 직렬 강하를 빼고 MOSCATO VIH와 비교해야 한다. | SN74AXC2T45 DIR, VOH · 수신 누설 제외 |
+| R1310~1313 · MCU 선택 | Rp = 2.2 × 10/(2.2+10) = 1.803 kΩ. Cmax = 120 ns/(0.8473 × Rp) = 78.6 pF. VOL 0.4 V 가정 시 양측 합계 ≈ (2.9 + 1.4)/1.803 kΩ = 2.38 mA. | J1310과 J1312를 연결한 상태다. 내부 풀업은 대표값이다. 양측 LOW 전압 차와 상승 가속기를 제외한 근사다. | TCA9406 §8~9 · Fm+ 상승시간 |
+| J1311 · 외부 선택 | 기본 2.2 kΩ에서 Cmax = 120 ns/(0.8473 × 2.2 kΩ) = 64.4 pF. 장비에도 2.2 kΩ이 있으면 합성 1.1 kΩ, LOW 전류 상한 1.8/1.1k = 1.64 mA. | J1311과 J1312만 연결한다. 외부 장비가 1.8 V인지, 자체 풀업이 있는지에 따라 다시 계산한다. | 헤더 연결표 · 장비 풀업 예시 |
+
+**설계 해석**
 
 TCA 내부10k와 외부2.2k의 병렬은약1.803k. passive RC 근사로1MHz rise120ns이면C≈78.6pF, 외부모드2.2k만이면≈64.4pF이다. 내부 accelerator·케이블·양쪽 sink VOL까지 포함한 확정 규격은 아니다.
 
@@ -349,23 +552,47 @@ TCA 내부10k와 외부2.2k의 병렬은약1.803k. passive RC 근사로1MHz rise
 
 R1302 47Ω enable series, R1300/R1304 10k 기본 low, C1300/1 및 C1310/1 100nF bypass. MOSCATO 수신 핀의 전원 OFF 허용 조건은 내부 문서가 없어 미확정이다.
 
-근거: [SN74AXC2T45 / Rev.D](https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf) — pin functions, Ioff / VCC isolation, direction table · [TCA9406 / SCPS221G](https://www.ti.com/lit/ds/symlink/tca9406.pdf) — Pin functions; electrical characteristics; application
+자료 · [SN74AXC2T45 / Rev.D](https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf) — pin functions, Ioff / VCC isolation, direction table · [TCA9406 / SCPS221G](https://www.ti.com/lit/ds/symlink/tca9406.pdf) — Pin functions; electrical characteristics; application · [TI I²C Bus Pullup Resistor Calculation](https://www.ti.com/lit/an/slva689a/slva689a.pdf) — p.3 식 5 및 상승시간 표
+
+[SN74AXC2T45 / Rev.D 원문](../R2_DATASHEET_REVIEW_008/sources/sn74axc2t45.pdf) · [TCA9406 / SCPS221G 원문](sources/tca9406.pdf) · [TI I²C Bus Pullup Resistor Calculation 원문](sources/slva689a.pdf)
 
 ## B14 · DUT 헤더 / 확장
+
+[P12_DUT_TEST](../R2_CAPTURE_MCU_015/reference/after/P12_DUT_TEST.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| J1400 · 왕복 배선 | ΔV = I × (R공급 + R귀환). 합계 0.2 Ω 예시에서 3 mA × 0.2 Ω = 0.6 mV. DIG 패드는 1.240 − 0.015 − 0.0006 = 1.2244 V. | 10 cm는 길이 정보뿐이다. 접점·DUT 패턴·공통 GND 전류가 있으면 각 구간 전류로 계산한다. 전환 순간에는 L × di/dt가 추가된다. | J1400.1·2 · 사용자 배선 조건 |
+| DIG·VCI · DUT 2.2 µF | Q = CΔV → 2.2 µF × 1.24 V = 2.728 µC, 2.2 µF × 3 V = 6.6 µC. 12.9 ms 선형 충전 예시에서 각각 0.211 / 0.512 mA다. | 이는 충전 평균이다. 이미 켜진 출력에 연결하는 순간은 다른 조건이다. J1401·1403 양전원과 J1402·1404 음전원의 핀 1 극성을 확인한다. | B5와 DUT 외부 커패시터 · Q = CV |
+
+**설계 해석**
 
 10cm jumper와 DUT 내부 trace 저항·인덕턴스는 수치가 없으므로 drop/전환 overshoot에 포함하지 못했다. 평균전류 표만으로 순간 peak와 접점 스트레스를 확정할 수 없다.
 
 DUT2.2µF의 충전은 측정 window 밖이어도 전원·션트 정격 검토 대상이다. Iinitial≈V/R은 source current limit/ESR/배선을 무시한 상한 screening이며 실측 peak가 아니다.
 
-근거: 현재 source contract 및 사용자 부하 조건
+자료 · 현재 source contract 및 사용자 부하 조건
+
+
 
 ## B15 · LED / 기구 / 보조 TP
+
+[P12_DUT_TEST](../R2_CAPTURE_MCU_015/reference/after/P12_DUT_TEST.svg)
+
+| 항목 | 계산식과 값 대입 | 선정 이유와 적용 한계 | 근거 |
+| --- | --- | --- | --- |
+| D1500 · 전원 표시 | IF = (5 − 2)/3.3 kΩ = 0.91 mA. PR = (5 − 2)²/3.3 kΩ = 2.73 mW. | 녹색 Vf 2 V 예시다. AUX에서 직접 소비하므로 DUT 션트에는 포함되지 않는다. | R1500 연결 · LED Vf 가정 |
+| D1501·1502 · 상태와 오류 | GPIO HIGH 3.3 V 가정. 녹색 Vf 2 V → 1.3/1.5 kΩ = 0.87 mA, 1.13 mW. 적색 Vf 1.8 V → 1.5/1.5 kΩ = 1 mA, 1.50 mW. | 실제 최저 밝기는 (VOH,min−Vf,max)/Rmax로 확인한다. 동시 점등 예시는 합계 1.87 mA다. 기구홀은 치수 검토 대상이다. | R1501·1502 · DS13560 GPIO 특성, Vf 가정 |
+
+**설계 해석**
 
 5V green Vf=2V 예시에서3.3k는0.91mA. 3.3V green Vf=2V에서1.5k는0.87mA. 실제 LED MPN의 Vf·밝기·온도 및 MCU 구동 상태로 재확인해야 한다.
 
 R1500–1502 저항 소비는 위 예시에서 수mW 수준이나 실제 정격은 BOM 구매품으로 확인한다. 기구홀 주변 copper clearance와 chassis 연결 정책은 PCB 항목이다.
 
-근거: 현재 source contract 및 사용자 부하 조건
+자료 · 현재 source contract 및 사용자 부하 조건
+
+
 
 ## 분압 설정 계산
 
@@ -404,7 +631,7 @@ R1500–1502 저항 소비는 위 예시에서 수mW 수준이나 실제 정격�
 ## 계산식과 측정 해석
 
 - VOUT=0.8×(1+Rtop/Rbottom). 0.1% 두 저항의 ratio worst case는1.001/0.999. 기준전압·FB bias·온도 오차는 별도로 포함한다. IFB screening은 ±100nA×Rtop이며 데이터시트 시험 조건에 종속된다.
-- Vdrop=I×R; Pshunt=I²R; INA range=163.84mV/R; offset 환산=1µV/R. 전체 측정오차는 offset만으로 확정되지 않는다.
+- Vdrop=I×R; Pshunt=I²R; INA range=163.84mV/R; offset 환산=1µV/R. 전체 측정 오차는 offset만으로 확정되지 않는다.
 - Iaverage=(Qend−Qstart)/(tend−tstart). charge 레지스터 부호·LSB·overflow·일관된 read와 실제 시간 경계를 처리해야 한다. 변환 속도와 MCU read 속도는 별개이다.
 - DUT capacitor 충전/방전 때문에 Iboard−IDUT의 구간 평균은 C×(Vend−Vstart)/T이다. 2.2µF, endpoint 차10mV 예시라면1초에22nA,1/120초에2.64µA이다. 이것은 실제 오차 보증값이 아니라 경계 전하 영향 예시이다. 온·오프 제외와 별개로 VRR 구간 경계가 중요하다.
 - INA의 timebase·charge 정확도는 full-scale 조건과 실제 reading-relative 오차를 구분한다. 미소 전류에서 “charge±1%니까 전류도±1%”라고 해석하지 않는다.
@@ -429,17 +656,18 @@ R1500–1502 저항 소비는 위 예시에서 수mW 수준이나 실제 정격�
 
 ## 데이터시트 출처
 
-- [TPS2660 / SLVSDG2G](https://www.ti.com/lit/ds/symlink/tps2660.pdf) — §6, §7.5, §9.3, application/layout; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/tps2660.pdf)
-- [TPS6213x / SLVSAG7F](https://www.ti.com/lit/ds/symlink/tps62130a.pdf) — §9.2.2, Table 9-2, layout; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/tps62130a.pdf)
-- [TPS7A90 / SBVS324B](https://www.ti.com/lit/ds/symlink/tps7a90.pdf) — §5.3/5.5, §6.3.6, §7.1.1–7.1.3; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/tps7a90.pdf)
-- [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/ina228.pdf)
-- [ISO164x / SLLSFC2D](https://www.ti.com/lit/ds/symlink/iso1641.pdf) — Table 5-1, §6, §8–10; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/iso1641.pdf)
-- [TPS7A16 / SBVS171F](https://www.ti.com/lit/ds/symlink/tps7a16.pdf) — pin functions, §7, §8–10; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/tps7a16.pdf)
-- [RECOM RFM / Rev.0/2018](https://recom-power.com/pdf/Econoline/RFM.pdf) — p.1–4; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/rfm.pdf)
-- [SN74AXC2T45 / Rev.D](https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf) — pin functions, Ioff / VCC isolation, direction table; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/sn74axc2t45.pdf)
-- [TPD2EUSB30 / SLVSAC2G](https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf) — p.3 pin table; application/layout; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/tpd2eusb30.pdf)
-- [TPD1E10B06](https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf) — pin table; electrical/application; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/tpd1e10b06.pdf)
-- [Same Sky PJ-102AH](https://www.sameskydevices.com/product/resource/pj-102ah.pdf) — mechanical/pin drawing; [보관 PDF](../R2_DATASHEET_REVIEW_008/sources/pj102.pdf)
-- [TCA9406 / SCPS221G](https://www.ti.com/lit/ds/symlink/tca9406.pdf) — Pin functions; electrical characteristics; application; [보관 PDF](sources/tca9406.pdf)
-- [STM32G0B1 / DS13560 Rev 6](https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf) — LQFP48 pinout / alternate functions; Fig.15; electrical characteristics; [보관 PDF](sources/stm32g0b1.pdf)
-- [ADuM4160 / Rev E](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf) — Pin functions; applications / power supply configurations; [보관 PDF](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf)
+- [TPS2660 / SLVSDG2G](https://www.ti.com/lit/ds/symlink/tps2660.pdf) — §6, §7.5, §9.3, application/layout; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/tps2660.pdf)
+- [TPS6213x / SLVSAG7F](https://www.ti.com/lit/ds/symlink/tps62130a.pdf) — §9.2.2, Table 9-2, layout; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/tps62130a.pdf)
+- [TPS7A90 / SBVS324B](https://www.ti.com/lit/ds/symlink/tps7a90.pdf) — §5.3/5.5, §6.3.6, §7.1.1–7.1.3; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/tps7a90.pdf)
+- [INA228 / SLYS021A](https://www.ti.com/lit/ds/symlink/ina228.pdf) — p.2–5, §7.3, §7.6, §8.1.4, §10; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/ina228.pdf)
+- [ISO164x / SLLSFC2D](https://www.ti.com/lit/ds/symlink/iso1641.pdf) — Table 5-1, §6, §8–10; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/iso1641.pdf)
+- [TPS7A16 / SBVS171F](https://www.ti.com/lit/ds/symlink/tps7a16.pdf) — pin functions, §7, §8–10; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/tps7a16.pdf)
+- [RECOM RFM / Rev.0/2018](https://recom-power.com/pdf/Econoline/RFM.pdf) — p.1–4; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/rfm.pdf)
+- [SN74AXC2T45 / Rev.D](https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf) — pin functions, Ioff / VCC isolation, direction table; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/sn74axc2t45.pdf)
+- [TPD2EUSB30 / SLVSAC2G](https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf) — p.3 pin table; application/layout; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/tpd2eusb30.pdf)
+- [TPD1E10B06](https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf) — pin table; electrical/application; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/tpd1e10b06.pdf)
+- [Same Sky PJ-102AH](https://www.sameskydevices.com/product/resource/pj-102ah.pdf) — mechanical/pin drawing; [PDF 원문](../R2_DATASHEET_REVIEW_008/sources/pj102.pdf)
+- [TI I²C Bus Pullup Resistor Calculation](https://www.ti.com/lit/an/slva689a/slva689a.pdf) — p.3 식 5 및 상승시간 표; [PDF 원문](sources/slva689a.pdf)
+- [TCA9406 / SCPS221G](https://www.ti.com/lit/ds/symlink/tca9406.pdf) — Pin functions; electrical characteristics; application; [PDF 원문](sources/tca9406.pdf)
+- [STM32G0B1 / DS13560 Rev 6](https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf) — LQFP48 pinout / alternate functions; Fig.15; electrical characteristics; [PDF 원문](sources/stm32g0b1.pdf)
+- [ADuM4160 / Rev E](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf) — Pin functions; applications / power supply configurations; [PDF 원문](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf)

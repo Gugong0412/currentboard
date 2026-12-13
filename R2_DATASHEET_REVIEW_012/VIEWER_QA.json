@@ -1,8 +1,14 @@
 {
+  "checks": {
+    "tables": 15,
+    "rows": 88,
+    "jumps": 30,
+    "clipped": false
+  },
   "desktop": "1440x1000",
   "mobile": "390x844",
   "navigation_links": 43,
-  "search_R507_hits": 5,
+  "search_R507_hits": 7,
   "mobile_body_overflow": false,
   "js_errors": []
 }

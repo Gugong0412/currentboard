@@ -9,7 +9,7 @@ archive=P/'R2_REVIEW_012_FULL_PACKAGE.zip'
 files={}
 def add(p):
  if p.is_file():files[p.relative_to(ROOT).as_posix()]=p.read_bytes()
-for p in P.rglob('*'):
+for p in [*P.glob('*'), *P.glob('sources/*.pdf'), *P.glob('evidence/*.txt')]:
  if p.suffix not in ('.zip','.pyc') and p.name not in ('PACKAGE_VALIDATION.json','R2_REVIEW_012_FULL_PACKAGE.zip.sha256'):add(p)
 for folder in ['R2_REPAIRED_012','R2_FIX_REPORTS_012/native','R2_DATASHEET_REVIEW_008/sources']:
  names=subprocess.check_output(['git','ls-files',folder],cwd=ROOT,text=True).splitlines()
