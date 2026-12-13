@@ -1,0 +1,132 @@
+[
+  {
+    "Page": "P01_INPUT_AUX",
+    "Geometry": {
+      "segments": 157,
+      "labels": 45,
+      "pins": 93
+    },
+    "Parts": 25,
+    "Pins": 81
+  },
+  {
+    "Page": "P02_VBAT_CTRL",
+    "Geometry": {
+      "segments": 148,
+      "labels": 50,
+      "pins": 97
+    },
+    "Parts": 26,
+    "Pins": 76
+  },
+  {
+    "Page": "P03_DIG",
+    "Geometry": {
+      "segments": 97,
+      "labels": 33,
+      "pins": 77
+    },
+    "Parts": 23,
+    "Pins": 65
+  },
+  {
+    "Page": "P04_VDDI_GROUP",
+    "Geometry": {
+      "segments": 209,
+      "labels": 74,
+      "pins": 133
+    },
+    "Parts": 38,
+    "Pins": 115
+  },
+  {
+    "Page": "P05_VCI",
+    "Geometry": {
+      "segments": 90,
+      "labels": 31,
+      "pins": 74
+    },
+    "Parts": 22,
+    "Pins": 63
+  },
+  {
+    "Page": "P06_IO_SYS",
+    "Geometry": {
+      "segments": 155,
+      "labels": 59,
+      "pins": 107
+    },
+    "Parts": 29,
+    "Pins": 82
+  },
+  {
+    "Page": "P07_ANALOG",
+    "Geometry": {
+      "segments": 188,
+      "labels": 74,
+      "pins": 101
+    },
+    "Parts": 25,
+    "Pins": 89
+  },
+  {
+    "Page": "P08_VGH",
+    "Geometry": {
+      "segments": 112,
+      "labels": 42,
+      "pins": 58
+    },
+    "Parts": 16,
+    "Pins": 52
+  },
+  {
+    "Page": "P09_VGL",
+    "Geometry": {
+      "segments": 238,
+      "labels": 87,
+      "pins": 135
+    },
+    "Parts": 36,
+    "Pins": 115
+  },
+  {
+    "Page": "P10_MCU",
+    "Geometry": {
+      "segments": 191,
+      "labels": 106,
+      "pins": 131
+    },
+    "Parts": 33,
+    "Pins": 115
+  },
+  {
+    "Page": "P11_USB",
+    "Geometry": {
+      "segments": 126,
+      "labels": 37,
+      "pins": 85
+    },
+    "Parts": 20,
+    "Pins": 70
+  },
+  {
+    "Page": "P12_DUT_TEST",
+    "Geometry": {
+      "segments": 152,
+      "labels": 103,
+      "pins": 124
+    },
+    "Parts": 75,
+    "Pins": 104
+  },
+  {
+    "Page": "P13_MOSCATO_I2C",
+    "Geometry": {
+      "segments": 60,
+      "labels": 25,
+      "pins": 37
+    },
+    "Parts": 12,
+    "Pins": 31
+  }
+]

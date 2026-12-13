@@ -1,0 +1,44 @@
+[
+  {
+    "name": "ROOT"
+  },
+  {
+    "name": "P01_INPUT_AUX"
+  },
+  {
+    "name": "P02_VBAT_CTRL"
+  },
+  {
+    "name": "P03_DIG"
+  },
+  {
+    "name": "P04_VDDI_GROUP"
+  },
+  {
+    "name": "P05_VCI"
+  },
+  {
+    "name": "P06_IO_SYS"
+  },
+  {
+    "name": "P07_ANALOG"
+  },
+  {
+    "name": "P08_VGH"
+  },
+  {
+    "name": "P09_VGL"
+  },
+  {
+    "name": "P10_MCU"
+  },
+  {
+    "name": "P11_USB"
+  },
+  {
+    "name": "P12_DUT_TEST"
+  },
+  {
+    "name": "P13_MOSCATO_I2C"
+  }
+]

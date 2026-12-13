@@ -1,0 +1,442 @@
+{
+  "B1.kicad_sch": {
+    "size": 49955,
+    "sha256": "710a05ab7a84f351ca06f1c27ebfca45602c90a3d0c229bc234904b0857b2a45"
+  },
+  "B10_A.kicad_sch": {
+    "size": 71127,
+    "sha256": "043d522b9aff427eab7c0c9534d077cf8063c3d1a23ca7826405bef6073f0f9e"
+  },
+  "B10_B.kicad_sch": {
+    "size": 71111,
+    "sha256": "680ff032781ea9a7062b76ad73e92711e658a243e8a8c8fc374b5987a72f2ee9"
+  },
+  "B11_CLOCK.kicad_sch": {
+    "size": 13654,
+    "sha256": "f985b5cfa7c08e82c3a52513831dc081b72b2dec10cf346c669ccfead2b8090f"
+  },
+  "B11_CORE.kicad_sch": {
+    "size": 26556,
+    "sha256": "e1f79940d3dc12fb4104e0bd82774ee61494206357137026da2665fc28bf983b"
+  },
+  "B11_DEBUG.kicad_sch": {
+    "size": 22433,
+    "sha256": "db2b46977d3553528140ad3e078af066e0633599c011c7d851e2cb654f97681e"
+  },
+  "B11_POWER.kicad_sch": {
+    "size": 30574,
+    "sha256": "f6b2c6871406a4afdcd475e7b871617ffd1a79330ee0ab8e07a33e70b83f079e"
+  },
+  "B12_CONNECTOR.kicad_sch": {
+    "size": 37810,
+    "sha256": "7ca9b543ba683a8a7bbab0a8380cc683e047bd4162a306f60a7f438dedbd3bdb"
+  },
+  "B12_ISOLATOR.kicad_sch": {
+    "size": 35658,
+    "sha256": "197b40dc6311cd92052eea495710875a7d0b3d7f19ac4936a23306e269bcafce"
+  },
+  "B13.kicad_sch": {
+    "size": 21848,
+    "sha256": "673f16c5fabd7041670c5b6893a2ee83c27ca5c08486b2fa4c625ac0b2eec39c"
+  },
+  "B13_I2C.kicad_sch": {
+    "size": 41495,
+    "sha256": "5a3e5a9b8b6fcac3a4cbc306a0aedbe148cd48b39761516d60dc2c5fad8c4e6d"
+  },
+  "B14.kicad_sch": {
+    "size": 28257,
+    "sha256": "1c179c5288e7ca57f841af2fb17519a4810b8feb53a03741934f3ed736edda49"
+  },
+  "B15.kicad_sch": {
+    "size": 47217,
+    "sha256": "fccffdd17151ced6ac7baa70c845cdf216e8c45df1a150bf9b8e1f656c73d00a"
+  },
+  "B2.kicad_sch": {
+    "size": 41578,
+    "sha256": "b340ca4d0ba62d0594d9e83471d40b794b263644c3400f8b947c43c97fdcfabd"
+  },
+  "B3.kicad_sch": {
+    "size": 46135,
+    "sha256": "21a13742bdb57e4a4db2e5f11099490dcab15b4e0b4cef1d9030cf920f17e16e"
+  },
+  "B4.kicad_sch": {
+    "size": 35303,
+    "sha256": "0349e95eb9e25b4fee3f12b7a92a1ba1806484470da9f01bdcfd643bda8eabf6"
+  },
+  "B5_DIG.kicad_sch": {
+    "size": 43277,
+    "sha256": "77b512f05bb01f3d1da068cef78287559c5c072204fe7c9d134338ef6ef17d26"
+  },
+  "B5_VCI.kicad_sch": {
+    "size": 45289,
+    "sha256": "b3afe918f23524f43654364a9d5b25b5045ccab3f139c27b1e3385001ed195bf"
+  },
+  "B5_VDDI.kicad_sch": {
+    "size": 45476,
+    "sha256": "6ac7aa3ea7e764cb43ec4719cd98ee59de19ab16afa7efd0c88d8588d32c8f70"
+  },
+  "B6_IO.kicad_sch": {
+    "size": 32905,
+    "sha256": "c92ccfd55cad34eb2b9219e77c628fa7bdff451c763f62af4e8dde9896d27e17"
+  },
+  "B6_SYS.kicad_sch": {
+    "size": 35128,
+    "sha256": "084be7e18bf0daccff70d78fcbdd048cd20d626509a38e9f9cdc4caedb4d0002"
+  },
+  "B7_AVDDH1.kicad_sch": {
+    "size": 28071,
+    "sha256": "8bc1453ba573cf221d979c41e939366062e86ea1275d284a9ead34ead22c8b27"
+  },
+  "B7_AVDDH2.kicad_sch": {
+    "size": 28022,
+    "sha256": "454545def65acfb9215d9722f13850aa4fc5b784b5084dd3cb4d37d68eb04205"
+  },
+  "B7_AVDDH2_GM.kicad_sch": {
+    "size": 28011,
+    "sha256": "78047bc5e3ff469798851e6ab35501e9b1778878f80e7322ff0f3407cccf2c0b"
+  },
+  "B7_VCI.kicad_sch": {
+    "size": 23276,
+    "sha256": "b252ef494e8a89219d9a4040f0e605cc9ffda752033bbdd824918fb3e901703f"
+  },
+  "B7_VDDI.kicad_sch": {
+    "size": 23290,
+    "sha256": "4a84f3a53857b20b133d1c5de25ff5eaa79bd52329716daf3a1ef1876b159171"
+  },
+  "B7_VDDI_DIG.kicad_sch": {
+    "size": 28305,
+    "sha256": "9f8eaa0e3ef4a7ef16ffa6052572d433b49db2dbd310cbfb864b360ea406e279"
+  },
+  "B7_VDDI_LPDP.kicad_sch": {
+    "size": 27999,
+    "sha256": "072d8cbcde147de93aeb75260f9054685c86eaa48047dc23478d5d782e548fdf"
+  },
+  "B7_VDDI_OSC.kicad_sch": {
+    "size": 27988,
+    "sha256": "9eec946aeffa0ef5e692027fc2cd896f5c087932f1026293917254c8161b77d8"
+  },
+  "B7_VGH.kicad_sch": {
+    "size": 28039,
+    "sha256": "9c6c5791f7dc9d4176dbb9acd27ebbdac9395a1a3f62dd7ced963489176e4adc"
+  },
+  "B7_VGH2.kicad_sch": {
+    "size": 28039,
+    "sha256": "08a4d960e125a13deb825e4964abb9b98fa9f2fcde3e2dbee07bb0672673e3d6"
+  },
+  "B8_INA.kicad_sch": {
+    "size": 28106,
+    "sha256": "59f329816154f98967e53bb475fc8de5f75caa4f24d077ab8edd3fa282669d8f"
+  },
+  "B8_ISO.kicad_sch": {
+    "size": 31008,
+    "sha256": "fca2158f6acb4a95b07966ef9083e374e6ccc0f3b9065be7cb3c92411cc18d6f"
+  },
+  "B8_PWR.kicad_sch": {
+    "size": 36925,
+    "sha256": "205b703c1355e3e0785419f6b9ffa7d659a695ded1468941bce9d328c3d9ba7a"
+  },
+  "B8_VGL2.kicad_sch": {
+    "size": 23146,
+    "sha256": "2444b998d5d4aa1e04f0f97e228ae9e2ad9c9b0359f693260a2ba4c820caf740"
+  },
+  "B9.kicad_sch": {
+    "size": 8527,
+    "sha256": "73c28483cef46e56aabc6788785feed3d85117e72bd60e30d27591333c529577"
+  },
+  "BOM.csv": {
+    "size": 67423,
+    "sha256": "e8a56400a16a4cf4b2e70794eac829b734068b437ac543d046b677c6745b09df"
+  },
+  "DDI_Phase2_2_R2.kicad_prl": {
+    "size": 2302,
+    "sha256": "db1c82ab6c61c737d887ab42b81af8ed8349deeeb28a2af49d784d3dc95fdcf0"
+  },
+  "DDI_Phase2_2_R2.kicad_pro": {
+    "size": 637,
+    "sha256": "62876b4d31c33969021716252a2ba0a51ea91f5d79d09e575a73f206c9e36878"
+  },
+  "DDI_Phase2_2_R2.kicad_sch": {
+    "size": 23634,
+    "sha256": "e1cce41abdec8bec490f8efa74357bc1b5fd4bb6a1ce1ed404eb0e6fd8bdceba"
+  },
+  "DDI_Project.kicad_sym": {
+    "size": 115012,
+    "sha256": "bdcc366751387a6c5286ec19bd2fbbc43d5dc906bfc187bc825b3fac77f5165d"
+  },
+  "DDI_R2_Local.pretty/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_S1.kicad_mod": {
+    "size": 6866,
+    "sha256": "c27934d33853cb50f0483cacada87a7a57d936ece8d1f1aa336d10770d971d57"
+  },
+  "DDI_Verified.pretty/BarrelJack_CUI_PJ-102AH_Horizontal.kicad_mod": {
+    "size": 6346,
+    "sha256": "c0a9c223851faa8888c36633fe3c9266a72b63abb1adae55d21f4036bf4f9500"
+  },
+  "DDI_Verified.pretty/C_0603_1608Metric.kicad_mod": {
+    "size": 3698,
+    "sha256": "cb77dd7fe32d4edf273d7bde468841743c430354037a75be0c07e65fa4694f86"
+  },
+  "DDI_Verified.pretty/C_1210_3225Metric.kicad_mod": {
+    "size": 3700,
+    "sha256": "7b4c335f37e6ddff4e87ae9d06749e1611984312a4afedcae6b7fcc21457b4b7"
+  },
+  "DDI_Verified.pretty/D_SMB.kicad_mod": {
+    "size": 4632,
+    "sha256": "53e5a8e5f205af2dbc1c7d4e2b8e7ea5ce0ae294f60d3ec32810885d5deb677c"
+  },
+  "DDI_Verified.pretty/LQFP-48_7x7mm_P0.5mm.kicad_mod": {
+    "size": 11809,
+    "sha256": "45081ea5c4d19be9769235d5791edc54fc2336b9c31622722b4313e61d975027"
+  },
+  "DDI_Verified.pretty/NetTie-2_SMD_Pad0.5mm.kicad_mod": {
+    "size": 1707,
+    "sha256": "ab305e0868a34f8d442e370cbd8409eff8a08e3dff45f8126658df3016d3c119"
+  },
+  "DDI_Verified.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod": {
+    "size": 3129,
+    "sha256": "6a7dba97d6e733fd9d5f12d2d57f2cde29e8393e15b08d8b3e41bf2b430d83ed"
+  },
+  "DDI_Verified.pretty/R_0603_1608Metric.kicad_mod": {
+    "size": 3731,
+    "sha256": "edc7209daba328d12059edbed06806395a7ec97aaa428aa0029967d58b6d55eb"
+  },
+  "DDI_Verified.pretty/R_2512_6332Metric.kicad_mod": {
+    "size": 3717,
+    "sha256": "3832879c76f8898c6f55cc115530460208ae78864c8d7d3ae7b16a4fb49e2d39"
+  },
+  "DDI_Verified.pretty/SOIC-16W_7.5x10.3mm_P1.27mm.kicad_mod": {
+    "size": 5168,
+    "sha256": "5d89461b7be9aba257e4fe1999d0a2bab4ef1472a38a8eb61ae0be6f21968320"
+  },
+  "DDI_Verified.pretty/TestPoint_Pad_D1.5mm.kicad_mod": {
+    "size": 1843,
+    "sha256": "d6f31a114e83bbf57812ac0c3a131b24749964cb3b079c2d71150e955d28ffd0"
+  },
+  "DDI_Verified.pretty/Texas_S-PDSO-N10_EP1.2x2mm.kicad_mod": {
+    "size": 4203,
+    "sha256": "e50e17a3c6cceeeccbdd96434bcf81546ca52942ee044be44f23d0cc04e91dad"
+  },
+  "DDI_Verified.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias.kicad_mod": {
+    "size": 6542,
+    "sha256": "94a6a60d167cc4d3ea2d44d675036dea496480223e0a0a262e5f384d4378c358"
+  },
+  "DDI_Verified.pretty/VSSOP-10_3x3mm_P0.5mm.kicad_mod": {
+    "size": 3789,
+    "sha256": "523164dceffb8f40d756700520efbc2c63a50472cd1b7b3d3f2b3934c4b44ebf"
+  },
+  "DDI_Verified.pretty/VSSOP-8_2.3x2mm_P0.5mm.kicad_mod": {
+    "size": 4343,
+    "sha256": "86c45430902f81c684c44234069616fc5b91e77178e928437c9a103bd4bcaf35"
+  },
+  "Firmware_Definitions.h": {
+    "size": 2057,
+    "sha256": "a5bccc000baa189f2474dc37ace8a1ea61b128034554a7a0959a144e3758fe40"
+  },
+  "firmware_definitions.json": {
+    "size": 14378,
+    "sha256": "0271dfe3ec600afe507f018eea15f8aef3388efd4a0545539aedc6f22459475e"
+  },
+  "fp-lib-table": {
+    "size": 360,
+    "sha256": "03842b6b9c6195b3b70fcad8692d3edfc7a56022ff8405f722a81e4e3c656616"
+  },
+  "J1200_FOOTPRINT_PROVENANCE.txt": {
+    "size": 1063,
+    "sha256": "1dcb36b83323c8587c45a65e90e169365dd504cc897d791f84f0517435502eb3"
+  },
+  "KiCad_Footprints_LICENSE.md": {
+    "size": 2101,
+    "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+  },
+  "MCU_PIN_GUIDE_KO.md": {
+    "size": 6441,
+    "sha256": "4400c01ad89458fc036c639d90861a0bc2506d1eb9cfca93b1f6e6d949d8237d"
+  },
+  "MCU_PIN_MAP.csv": {
+    "size": 1665,
+    "sha256": "721e3a0d409f03566b91cda3b7525f0aa3ab910fbbed05707890274bccc581f9"
+  },
+  "PCB_DRAWING_GUIDE_KO.html": {
+    "size": 17190,
+    "sha256": "1a00a4371d137135291cf3e827bff925285a5fd511b8b639b4c3a241b300bcbe"
+  },
+  "PCB_GUIDE.kicad_sch": {
+    "size": 179803,
+    "sha256": "8e729c80409361fd5af332de00aa093481ecdaa78a8f1cea3a613e61e1790f0c"
+  },
+  "pending_footprints.json": {
+    "size": 5566,
+    "sha256": "3114bfa747c2ec03f0b1670738376699ad6403bc111dd210750733f07260689a"
+  },
+  "placement_manifest.json": {
+    "size": 57346,
+    "sha256": "963acc4cf362b0eb173171a631a777e97d7ea2d0709b17a8ab05a96eb707efbf"
+  },
+  "README_KO.txt": {
+    "size": 1576,
+    "sha256": "0f722361a9a26d53c739d7333c3a68d25df43e0c189828475b20ad54c4bcbdd0"
+  },
+  "schematic_additions.json": {
+    "size": 4278,
+    "sha256": "bd07724fb95aa22a3f84443fc08e5ae352da78b035dc73b79958fa8af086405d"
+  },
+  "source_contract.json": {
+    "size": 395651,
+    "sha256": "0833e93096f797a2ab0390909220e647d3b4248baed2ad80906f308f1c8f89d1"
+  },
+  "svg/DDI_Phase2_2_R2-B1.svg": {
+    "size": 577067,
+    "sha256": "898c3b1791f2b248a23a5798f3d75b93e6ef4881686abd27ac44947b69467772"
+  },
+  "svg/DDI_Phase2_2_R2-B10_A.svg": {
+    "size": 531669,
+    "sha256": "128dafb8850b2a9b16394bb5f042322ac45da48b9cc3062ab4f1ec66301f0559"
+  },
+  "svg/DDI_Phase2_2_R2-B10_B.svg": {
+    "size": 509226,
+    "sha256": "4fc99d4d511868c49b51a1d038973f47c0812887445bf9eb0327cbcd4704a600"
+  },
+  "svg/DDI_Phase2_2_R2-B11_CLOCK.svg": {
+    "size": 335314,
+    "sha256": "1ec3a41353f123f201462a31b44b9a0e00151ece1bc61f8cf16818f652844b5a"
+  },
+  "svg/DDI_Phase2_2_R2-B11_CORE.svg": {
+    "size": 600073,
+    "sha256": "bd2163c56d028427912b7b20fb98d2beeead3e6366e5350d69f0aac712da57ac"
+  },
+  "svg/DDI_Phase2_2_R2-B11_DEBUG.svg": {
+    "size": 342390,
+    "sha256": "0ff4283c0dbc6611d52b6f39ad4ebc8a564e9971d7b61ffb82219ad08d393299"
+  },
+  "svg/DDI_Phase2_2_R2-B11_POWER.svg": {
+    "size": 283629,
+    "sha256": "e0e6915cd84018b6a2d84f7631127e923444a2f2f053a978b20ecb8a98750c5d"
+  },
+  "svg/DDI_Phase2_2_R2-B12_CONNECTOR.svg": {
+    "size": 630406,
+    "sha256": "1a4adb1673a16adbf0a6cdc0aa989ea00ef7ec1b20121987d22eb535e88089e4"
+  },
+  "svg/DDI_Phase2_2_R2-B12_ISOLATOR.svg": {
+    "size": 605640,
+    "sha256": "80c7e71a06fef2fa5d9378d2dcff221c18f65ca6707a1f5894e5334a259e2038"
+  },
+  "svg/DDI_Phase2_2_R2-B13.svg": {
+    "size": 327091,
+    "sha256": "884c14e050875f9be5d17539c308f04bcf426ea5af1ef7420f1fc82ce9f05190"
+  },
+  "svg/DDI_Phase2_2_R2-B13_I2C.svg": {
+    "size": 574572,
+    "sha256": "ac78db7b433bedf97efe613a0a215c52d1787838262fcf516af5a0f3eb90f77d"
+  },
+  "svg/DDI_Phase2_2_R2-B14.svg": {
+    "size": 432721,
+    "sha256": "39b51fcda191cbca403512067797edcb97c50be4448b1e5837b308ea687fbd6a"
+  },
+  "svg/DDI_Phase2_2_R2-B15.svg": {
+    "size": 389664,
+    "sha256": "0583f80c9fb981e25ea5ba4cbe7c719d6bf2eda55241b5622e93ae01523bcd29"
+  },
+  "svg/DDI_Phase2_2_R2-B2.svg": {
+    "size": 493666,
+    "sha256": "14a0bbc68e04a7960a3b87a10185fb65250b4398d10f4a39d5ef09e77e1230b4"
+  },
+  "svg/DDI_Phase2_2_R2-B3.svg": {
+    "size": 533487,
+    "sha256": "d2115dface985e3c0d0fee1f95a871b40f559f983332ce583fa227145d2382a0"
+  },
+  "svg/DDI_Phase2_2_R2-B4.svg": {
+    "size": 494980,
+    "sha256": "ded3e48b32a432ddb569039d447cd9cfb39ec999394627b7257eac0a90a417d5"
+  },
+  "svg/DDI_Phase2_2_R2-B5_DIG.svg": {
+    "size": 656200,
+    "sha256": "b654acae44932307ddeb3aff9a73d3bb1d57a1158fde37eee40a73cb3dadc18b"
+  },
+  "svg/DDI_Phase2_2_R2-B5_VCI.svg": {
+    "size": 619101,
+    "sha256": "47551036af02c02e6a9f8e374ce76d33d507aad2da13975bc5a782920361bc3c"
+  },
+  "svg/DDI_Phase2_2_R2-B5_VDDI.svg": {
+    "size": 639030,
+    "sha256": "47db202e48e2debc80b70f2da71077fd3c3b3e293134619562dd94cd99d0180f"
+  },
+  "svg/DDI_Phase2_2_R2-B6_IO.svg": {
+    "size": 493705,
+    "sha256": "2c836972d7b448e4a05ef4c3dd3ded3c422170e7c658934380a3cea6352c580e"
+  },
+  "svg/DDI_Phase2_2_R2-B6_SYS.svg": {
+    "size": 530540,
+    "sha256": "eec3c3a12dd8bfb4bc3745cb000465d6bc708be49338ab7235e311725f4033fe"
+  },
+  "svg/DDI_Phase2_2_R2-B7_AVDDH1.svg": {
+    "size": 481211,
+    "sha256": "e5bbc509c09a6286b930b022c204e49c73bff333fb5d9c320b4e26945ab4b209"
+  },
+  "svg/DDI_Phase2_2_R2-B7_AVDDH2.svg": {
+    "size": 512814,
+    "sha256": "1e40d7bf93089b5ab5b0b6593b1a2272d6d2d35fb9c6cdea2eee5c08c3cdf018"
+  },
+  "svg/DDI_Phase2_2_R2-B7_AVDDH2_GM.svg": {
+    "size": 513370,
+    "sha256": "7a476fc1b7e2047751160f36335034b8ca43101b8ae52ef8036146a2e7ca4ff8"
+  },
+  "svg/DDI_Phase2_2_R2-B7_VCI.svg": {
+    "size": 434699,
+    "sha256": "5f2582379a73f0451dee58c58aceed6dd3a0b6fcc2361e7177e3eb3a01222245"
+  },
+  "svg/DDI_Phase2_2_R2-B7_VDDI.svg": {
+    "size": 439087,
+    "sha256": "f83a3161b1479bc9f0e8adfc32fb44fc403b4c9ea54ff86a2deae118c708ff7b"
+  },
+  "svg/DDI_Phase2_2_R2-B7_VDDI_DIG.svg": {
+    "size": 573480,
+    "sha256": "a191ba5b4ab16e8959ad7b5f54e5652afc56f5e4f791892414ccc97ca8858eab"
+  },
+  "svg/DDI_Phase2_2_R2-B7_VDDI_LPDP.svg": {
+    "size": 513619,
+    "sha256": "bcb4ff8c41259544790e8c73c3eadcd354b14cb772d1c4ca31ef3dff99b49fc4"
+  },
+  "svg/DDI_Phase2_2_R2-B7_VDDI_OSC.svg": {
+    "size": 525842,
+    "sha256": "3bb13f51d9e0858c60a1e289f26ae7ef0e75bec21c05029ace0c7bcd599b8298"
+  },
+  "svg/DDI_Phase2_2_R2-B7_VGH.svg": {
+    "size": 471245,
+    "sha256": "9c18ab40f2c201e7c5f75fca759f6dd66879a3c5a705d992eac050b3598039a8"
+  },
+  "svg/DDI_Phase2_2_R2-B7_VGH2.svg": {
+    "size": 470162,
+    "sha256": "28e597ab52d655e860ac634d838aa2ac529031e07ce87e1c00f0b74d6395ac98"
+  },
+  "svg/DDI_Phase2_2_R2-B8_INA.svg": {
+    "size": 496735,
+    "sha256": "f7a70fe5ab7b19f652864aba62c6f0ef6b427a0cb3e02d3685a0e04f2580a43c"
+  },
+  "svg/DDI_Phase2_2_R2-B8_ISO.svg": {
+    "size": 520268,
+    "sha256": "d1a1738941072dfda7a74354c1e2500946d11d6c4b5863c546a34693bf6298ea"
+  },
+  "svg/DDI_Phase2_2_R2-B8_PWR.svg": {
+    "size": 523471,
+    "sha256": "d956fe9e5d5a17ab681790201f6f084a3a4c13842860cedd1f6bee5462f4f3f5"
+  },
+  "svg/DDI_Phase2_2_R2-B8_VGL2.svg": {
+    "size": 283184,
+    "sha256": "279d480c929c8786c9c678b84f6f8771d45866fd92291cb3631764c0a51a00c8"
+  },
+  "svg/DDI_Phase2_2_R2-B9.svg": {
+    "size": 309296,
+    "sha256": "8a7e738108296563cd59320d65fdb897a0f6c9dac76fb396e5c4a91ceafa0405"
+  },
+  "svg/DDI_Phase2_2_R2-PCB_GUIDE.svg": {
+    "size": 1490583,
+    "sha256": "66e58ae1f1d3ab811ba795eda74cf602af415b292c7808e488d5647427011100"
+  },
+  "svg/DDI_Phase2_2_R2.svg": {
+    "size": 883444,
+    "sha256": "eff0d75f5bea7ee3f9d1b3bbc66a7a19bdbc208b2bcb1a2c34b3c177a73c27d9"
+  },
+  "sym-lib-table": {
+    "size": 192,
+    "sha256": "df40e3c204174a322e4f90472fcb1fbca4d0871944692077278a9d85a7fc2b99"
+  }
+}

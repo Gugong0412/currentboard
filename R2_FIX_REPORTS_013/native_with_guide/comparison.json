@@ -1,0 +1,11 @@
+{
+  "identical_pin_nets": 1058,
+  "identical_component_values": 385,
+  "baseline": "native_configured",
+  "guide": "PCB_GUIDE",
+  "erc": {
+    "sheet_count": 38,
+    "violation_count": 0,
+    "severity_counts": {}
+  }
+}
