@@ -1,0 +1,10 @@
+{
+  "components": 452,
+  "pins": 1268,
+  "erc": 0,
+  "net_changes": 0,
+  "grid_mil": 100,
+  "hardware": "HOLD",
+  "capture_import": "pending",
+  "edif_sha256": "66e506bded2d3e893a46815beacf3b4ad7686764af2439838ae925a82862cee0"
+}
