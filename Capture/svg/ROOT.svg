@@ -1,0 +1,1062 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520.3424mm" height="1527.7592mm" viewBox="0 0 59856 60148">
+<rect width="59856" height="60148" fill="white"/>
+<text x="1000.00" y="500.00" font-family="Arial,sans-serif" font-size="190" text-anchor="start" dominant-baseline="central" fill="#21364a">R014 / 17 functional pages / 12 measurement channels / 452 parts</text>
+<text x="1000.00" y="875.00" font-family="Arial,sans-serif" font-size="190" text-anchor="start" dominant-baseline="central" fill="#21364a">Each block opens a connected circuit page. One EDIF import includes all pages.</text>
+<polyline points="1000.00,2000.00 1000.00,3929.00 10142.00,3929.00 10142.00,2000.00 1000.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="5571.00" y="2249.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P01_INPUT_AUX</text>
+<polyline points="800.00,2900.00 1000.00,2900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,3100.00 1000.00,3100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,3300.00 1000.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,3500.00 1000.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,2900.00 10142.00,2900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,3100.00 10142.00,3100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,3300.00 10142.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,3500.00 10142.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="20000.00,2000.00 20000.00,3929.00 29045.00,3929.00 29045.00,2000.00 20000.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="24523.00" y="2249.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P02_VBAT_CTRL</text>
+<polyline points="19700.00,2900.00 20000.00,2900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,3100.00 20000.00,3100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,3300.00 20000.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,3500.00 20000.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,2900.00 29045.00,2900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,3100.00 29045.00,3100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,3300.00 29045.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,3500.00 29045.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38900.00,2000.00 38900.00,4057.00 48042.00,4057.00 48042.00,2000.00 38900.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="43471.00" y="2249.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P03_DIG</text>
+<polyline points="38700.00,2900.00 38900.00,2900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,3100.00 38900.00,3100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,3300.00 38900.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,3500.00 38900.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,3600.00 38900.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,3800.00 38900.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,2900.00 48042.00,2900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,3100.00 48042.00,3100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,3300.00 48042.00,3300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,3500.00 48042.00,3500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,3600.00 48042.00,3600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,3800.00 48042.00,3800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1000.00,11900.00 1000.00,14157.00 10142.00,14157.00 10142.00,11900.00 1000.00,11900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="5571.00" y="12122.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P04_VDDI_GROUP</text>
+<polyline points="800.00,12700.00 1000.00,12700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,12900.00 1000.00,12900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,13100.00 1000.00,13100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,13300.00 1000.00,13300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,13500.00 1000.00,13500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,13700.00 1000.00,13700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,13900.00 1000.00,13900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,12700.00 10142.00,12700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,12900.00 10142.00,12900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,13100.00 10142.00,13100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,13300.00 10142.00,13300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,13500.00 10142.00,13500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,13700.00 10142.00,13700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,13900.00 10142.00,13900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="20000.00,11900.00 20000.00,13964.00 29045.00,13964.00 29045.00,11900.00 20000.00,11900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="24523.00" y="12122.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P05_VCI</text>
+<polyline points="19700.00,12700.00 20000.00,12700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,12900.00 20000.00,12900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,13100.00 20000.00,13100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,13300.00 20000.00,13300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,13500.00 20000.00,13500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,13700.00 20000.00,13700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,12700.00 29045.00,12700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,12900.00 29045.00,12900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,13100.00 29045.00,13100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,13300.00 29045.00,13300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,13500.00 29045.00,13500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,13700.00 29045.00,13700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38900.00,11900.00 38900.00,13964.00 48042.00,13964.00 48042.00,11900.00 38900.00,11900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="43471.00" y="12122.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P06_IO_SYS</text>
+<polyline points="38700.00,12700.00 38900.00,12700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,12900.00 38900.00,12900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,13100.00 38900.00,13100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,13300.00 38900.00,13300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,13500.00 38900.00,13500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,13700.00 38900.00,13700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,12700.00 48042.00,12700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,12900.00 48042.00,12900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,13100.00 48042.00,13100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,13300.00 48042.00,13300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,13500.00 48042.00,13500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1000.00,21800.00 1000.00,25555.00 10142.00,25555.00 10142.00,21800.00 1000.00,21800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="5571.00" y="22022.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P07_ANALOG</text>
+<polyline points="800.00,22600.00 1000.00,22600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,22800.00 1000.00,22800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,23000.00 1000.00,23000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,23200.00 1000.00,23200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,23400.00 1000.00,23400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,23600.00 1000.00,23600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,23700.00 1000.00,23700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,23900.00 1000.00,23900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,24100.00 1000.00,24100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,24300.00 1000.00,24300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,24500.00 1000.00,24500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,24700.00 1000.00,24700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,24900.00 1000.00,24900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,25100.00 1000.00,25100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,25300.00 1000.00,25300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,22600.00 10142.00,22600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,22800.00 10142.00,22800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,23000.00 10142.00,23000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,23200.00 10142.00,23200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,23400.00 10142.00,23400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,23600.00 10142.00,23600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,23700.00 10142.00,23700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,23900.00 10142.00,23900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,24100.00 10142.00,24100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,24300.00 10142.00,24300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,24500.00 10142.00,24500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,24700.00 10142.00,24700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,24900.00 10142.00,24900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,25100.00 10142.00,25100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,25300.00 10142.00,25300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="20000.00,21800.00 20000.00,23767.00 29045.00,23767.00 29045.00,21800.00 20000.00,21800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="24523.00" y="22022.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P08_VGH</text>
+<polyline points="19700.00,22600.00 20000.00,22600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,22800.00 20000.00,22800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,23000.00 20000.00,23000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,23200.00 20000.00,23200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,23400.00 20000.00,23400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,23600.00 20000.00,23600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,22600.00 29045.00,22600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,22800.00 29045.00,22800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,23000.00 29045.00,23000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,23200.00 29045.00,23200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,23400.00 29045.00,23400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38900.00,21800.00 38900.00,23767.00 48042.00,23767.00 48042.00,21800.00 38900.00,21800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="43471.00" y="22022.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P09_VGL</text>
+<polyline points="38700.00,22600.00 38900.00,22600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,22800.00 38900.00,22800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,23000.00 38900.00,23000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,23200.00 38900.00,23200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,23400.00 38900.00,23400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,23600.00 38900.00,23600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,22600.00 48042.00,22600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,22800.00 48042.00,22800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,23000.00 48042.00,23000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,23200.00 48042.00,23200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,23400.00 48042.00,23400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,23600.00 48042.00,23600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1000.00,31600.00 1000.00,36167.00 10142.00,36167.00 10142.00,31600.00 1000.00,31600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="5571.00" y="31822.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P10_MCU</text>
+<polyline points="800.00,32400.00 1000.00,32400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,32600.00 1000.00,32600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,32800.00 1000.00,32800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,33000.00 1000.00,33000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,33200.00 1000.00,33200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,33400.00 1000.00,33400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,33600.00 1000.00,33600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,33800.00 1000.00,33800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,34000.00 1000.00,34000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,34200.00 1000.00,34200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,34400.00 1000.00,34400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,34600.00 1000.00,34600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,34800.00 1000.00,34800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,34900.00 1000.00,34900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,35100.00 1000.00,35100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,35300.00 1000.00,35300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,35500.00 1000.00,35500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,35700.00 1000.00,35700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,35900.00 1000.00,35900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,32400.00 10142.00,32400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,32600.00 10142.00,32600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,32800.00 10142.00,32800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,33000.00 10142.00,33000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,33200.00 10142.00,33200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,33400.00 10142.00,33400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,33600.00 10142.00,33600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,33800.00 10142.00,33800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,34000.00 10142.00,34000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,34200.00 10142.00,34200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,34400.00 10142.00,34400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,34600.00 10142.00,34600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,34800.00 10142.00,34800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,34900.00 10142.00,34900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,35100.00 10142.00,35100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,35300.00 10142.00,35300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,35500.00 10142.00,35500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,35700.00 10142.00,35700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,35900.00 10142.00,35900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="20000.00,31600.00 20000.00,33533.00 29045.00,33533.00 29045.00,31600.00 20000.00,31600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="24523.00" y="31822.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P11_USB</text>
+<polyline points="19700.00,32400.00 20000.00,32400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,32600.00 20000.00,32600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,32800.00 20000.00,32800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,33000.00 20000.00,33000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,32400.00 29045.00,32400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,32600.00 29045.00,32600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,32800.00 29045.00,32800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38900.00,31600.00 38900.00,39853.00 48042.00,39853.00 48042.00,31600.00 38900.00,31600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="43471.00" y="31822.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P12_DUT_TEST</text>
+<polyline points="38700.00,32400.00 38900.00,32400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,32600.00 38900.00,32600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,32800.00 38900.00,32800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,33000.00 38900.00,33000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,33200.00 38900.00,33200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,33400.00 38900.00,33400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,33600.00 38900.00,33600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,33800.00 38900.00,33800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,34000.00 38900.00,34000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,34200.00 38900.00,34200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,34400.00 38900.00,34400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,34600.00 38900.00,34600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,34800.00 38900.00,34800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,34900.00 38900.00,34900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,35100.00 38900.00,35100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,35300.00 38900.00,35300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,35500.00 38900.00,35500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,35700.00 38900.00,35700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,35900.00 38900.00,35900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,36100.00 38900.00,36100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,36300.00 38900.00,36300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,36500.00 38900.00,36500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,36700.00 38900.00,36700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,36900.00 38900.00,36900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,37100.00 38900.00,37100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,37200.00 38900.00,37200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,37400.00 38900.00,37400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,37600.00 38900.00,37600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,37800.00 38900.00,37800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,38000.00 38900.00,38000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,38200.00 38900.00,38200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,38400.00 38900.00,38400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,38600.00 38900.00,38600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,38800.00 38900.00,38800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,39000.00 38900.00,39000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,39200.00 38900.00,39200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,39400.00 38900.00,39400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,39600.00 38900.00,39600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,32400.00 48042.00,32400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,32600.00 48042.00,32600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,32800.00 48042.00,32800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,33000.00 48042.00,33000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,33200.00 48042.00,33200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,33400.00 48042.00,33400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,33600.00 48042.00,33600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,33800.00 48042.00,33800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,34000.00 48042.00,34000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,34200.00 48042.00,34200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,34400.00 48042.00,34400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,34600.00 48042.00,34600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,34800.00 48042.00,34800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,34900.00 48042.00,34900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,35100.00 48042.00,35100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,35300.00 48042.00,35300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,35500.00 48042.00,35500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,35700.00 48042.00,35700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,35900.00 48042.00,35900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,36100.00 48042.00,36100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,36300.00 48042.00,36300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,36500.00 48042.00,36500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,36700.00 48042.00,36700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,36900.00 48042.00,36900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,37100.00 48042.00,37100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,37200.00 48042.00,37200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,37400.00 48042.00,37400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,37600.00 48042.00,37600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,37800.00 48042.00,37800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,38000.00 48042.00,38000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,38200.00 48042.00,38200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,38400.00 48042.00,38400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,38600.00 48042.00,38600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,38800.00 48042.00,38800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,39000.00 48042.00,39000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,39200.00 48042.00,39200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,39400.00 48042.00,39400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1000.00,41500.00 1000.00,43433.00 10142.00,43433.00 10142.00,41500.00 1000.00,41500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="5571.00" y="41722.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P13_MOSCATO_I2C</text>
+<polyline points="800.00,42300.00 1000.00,42300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,42500.00 1000.00,42500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,42700.00 1000.00,42700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,42900.00 1000.00,42900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,42300.00 10142.00,42300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,42500.00 10142.00,42500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,42700.00 10142.00,42700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,42900.00 10142.00,42900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="20000.00,41500.00 20000.00,46756.00 29045.00,46756.00 29045.00,41500.00 20000.00,41500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="24523.00" y="41722.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P14_SELECT</text>
+<polyline points="19700.00,42300.00 20000.00,42300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,42500.00 20000.00,42500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,42700.00 20000.00,42700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,42900.00 20000.00,42900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,43100.00 20000.00,43100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,43300.00 20000.00,43300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,43500.00 20000.00,43500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,43600.00 20000.00,43600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,43800.00 20000.00,43800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,44000.00 20000.00,44000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,44200.00 20000.00,44200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,44400.00 20000.00,44400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,44600.00 20000.00,44600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,44800.00 20000.00,44800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,45000.00 20000.00,45000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,45200.00 20000.00,45200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,45400.00 20000.00,45400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,45600.00 20000.00,45600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,45800.00 20000.00,45800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,46000.00 20000.00,46000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,46100.00 20000.00,46100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,46300.00 20000.00,46300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,46500.00 20000.00,46500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,42300.00 29045.00,42300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,42500.00 29045.00,42500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,42700.00 29045.00,42700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,42900.00 29045.00,42900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,43100.00 29045.00,43100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,43300.00 29045.00,43300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,43500.00 29045.00,43500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,43600.00 29045.00,43600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,43800.00 29045.00,43800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,44000.00 29045.00,44000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,44200.00 29045.00,44200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,44400.00 29045.00,44400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,44600.00 29045.00,44600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,44800.00 29045.00,44800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,45000.00 29045.00,45000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,45200.00 29045.00,45200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,45400.00 29045.00,45400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,45600.00 29045.00,45600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,45800.00 29045.00,45800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,46000.00 29045.00,46000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,46100.00 29045.00,46100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,46300.00 29045.00,46300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38900.00,41500.00 38900.00,45067.00 48042.00,45067.00 48042.00,41500.00 38900.00,41500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="43471.00" y="41722.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P15_EXT_DUT</text>
+<polyline points="38700.00,42300.00 38900.00,42300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,42500.00 38900.00,42500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,42700.00 38900.00,42700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,42900.00 38900.00,42900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,43100.00 38900.00,43100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,43300.00 38900.00,43300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,43500.00 38900.00,43500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,43600.00 38900.00,43600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,43800.00 38900.00,43800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,44000.00 38900.00,44000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,44200.00 38900.00,44200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,44400.00 38900.00,44400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,44600.00 38900.00,44600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="38700.00,44800.00 38900.00,44800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,42300.00 48042.00,42300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,42500.00 48042.00,42500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,42700.00 48042.00,42700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,42900.00 48042.00,42900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,43100.00 48042.00,43100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,43300.00 48042.00,43300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,43500.00 48042.00,43500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,43600.00 48042.00,43600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,43800.00 48042.00,43800.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,44000.00 48042.00,44000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,44200.00 48042.00,44200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,44400.00 48042.00,44400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="48300.00,44600.00 48042.00,44600.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="1000.00,51300.00 1000.00,53556.00 10142.00,53556.00 10142.00,51300.00 1000.00,51300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="5571.00" y="51549.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P16_VGL1</text>
+<polyline points="800.00,52200.00 1000.00,52200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,52400.00 1000.00,52400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,52500.00 1000.00,52500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,52700.00 1000.00,52700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,52900.00 1000.00,52900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,53100.00 1000.00,53100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="800.00,53300.00 1000.00,53300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,52200.00 10142.00,52200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,52400.00 10142.00,52400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,52500.00 10142.00,52500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,52700.00 10142.00,52700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,52900.00 10142.00,52900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10400.00,53100.00 10142.00,53100.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="20000.00,51300.00 20000.00,53233.00 29045.00,53233.00 29045.00,51300.00 20000.00,51300.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="24523.00" y="51549.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P17_VGL2</text>
+<polyline points="19700.00,52200.00 20000.00,52200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,52400.00 20000.00,52400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,52500.00 20000.00,52500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,52700.00 20000.00,52700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="19700.00,52900.00 20000.00,52900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,52200.00 29045.00,52200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,52400.00 29045.00,52400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,52500.00 29045.00,52500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,52700.00 29045.00,52700.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="29300.00,52900.00 29045.00,52900.00" fill="none" stroke="#923633" stroke-width="6"/>
+<text x="500.00" y="22464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_AVDDH1_N</text>
+<text x="500.00" y="32264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_AVDDH1_N</text>
+<text x="38400.00" y="32264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_AVDDH1_N</text>
+<polyline points="800.00,22600.00 500.00,22600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,32400.00 500.00,32400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,32400.00 38400.00,32400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="22664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_AVDDH2_S_O_N</text>
+<text x="500.00" y="32464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_AVDDH2_S_O_N</text>
+<text x="38400.00" y="32464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_AVDDH2_S_O_N</text>
+<polyline points="800.00,22800.00 500.00,22800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,32600.00 500.00,32600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,32600.00 38400.00,32600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="12564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VCI_N</text>
+<text x="500.00" y="32664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VCI_N</text>
+<text x="38400.00" y="32664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VCI_N</text>
+<polyline points="19700.00,12700.00 19500.00,12700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,32800.00 500.00,32800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,32800.00 38400.00,32800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="2764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VDDI_DIG_N</text>
+<text x="500.00" y="32864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VDDI_DIG_N</text>
+<text x="38400.00" y="32864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VDDI_DIG_N</text>
+<polyline points="38700.00,2900.00 38400.00,2900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,33000.00 500.00,33000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,33000.00 38400.00,33000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="12564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VDDI_N</text>
+<text x="500.00" y="33064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VDDI_N</text>
+<text x="38400.00" y="33064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VDDI_N</text>
+<polyline points="800.00,12700.00 500.00,12700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,33200.00 500.00,33200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,33200.00 38400.00,33200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="22464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VGH1_N</text>
+<text x="500.00" y="33264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VGH1_N</text>
+<text x="38400.00" y="33264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VGH1_N</text>
+<polyline points="19700.00,22600.00 19500.00,22600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,33400.00 500.00,33400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,33400.00 38400.00,33400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="33464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VGL1_N</text>
+<text x="500.00" y="52064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VGL1_N</text>
+<polyline points="38700.00,33600.00 38400.00,33600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,52200.00 500.00,52200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="2764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AUX_5V</text>
+<text x="19500.00" y="2764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AUX_5V</text>
+<text x="500.00" y="33464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AUX_5V</text>
+<text x="38400.00" y="33664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AUX_5V</text>
+<text x="500.00" y="52264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AUX_5V</text>
+<text x="19500.00" y="52064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AUX_5V</text>
+<polyline points="800.00,2900.00 500.00,2900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,2900.00 19500.00,2900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,33600.00 500.00,33600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,33800.00 38400.00,33800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,52400.00 500.00,52400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,52200.00 19500.00,52200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="22864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_DUT</text>
+<text x="38400.00" y="33864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_DUT</text>
+<polyline points="800.00,23000.00 500.00,23000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,34000.00 38400.00,34000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="23064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_SNS_DUT</text>
+<text x="38400.00" y="34064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_SNS_DUT</text>
+<polyline points="800.00,23200.00 500.00,23200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,34200.00 38400.00,34200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="23264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_SNS_SRC</text>
+<text x="38400.00" y="34264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_SNS_SRC</text>
+<polyline points="800.00,23400.00 500.00,23400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,34400.00 38400.00,34400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="23464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_SRC</text>
+<text x="38400.00" y="34464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_SRC</text>
+<text x="19500.00" y="42164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH1_SRC</text>
+<polyline points="800.00,23600.00 500.00,23600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,34600.00 38400.00,34600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,42300.00 19500.00,42300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="23564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_GM_DUT</text>
+<text x="38400.00" y="34664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_GM_DUT</text>
+<polyline points="800.00,23700.00 500.00,23700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,34800.00 38400.00,34800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="23764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_SRC</text>
+<text x="38400.00" y="34764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_SRC</text>
+<text x="19500.00" y="42364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_SRC</text>
+<polyline points="800.00,23900.00 500.00,23900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,34900.00 38400.00,34900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,42500.00 19500.00,42500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="23964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_S_O_DUT</text>
+<text x="38400.00" y="34964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_S_O_DUT</text>
+<polyline points="800.00,24100.00 500.00,24100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,35100.00 38400.00,35100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="24164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_S_O_SNS_DUT</text>
+<text x="38400.00" y="35164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_S_O_SNS_DUT</text>
+<polyline points="800.00,24300.00 500.00,24300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,35300.00 38400.00,35300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="24364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_S_O_SNS_SRC</text>
+<text x="38400.00" y="35364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AVDDH2_S_O_SNS_SRC</text>
+<polyline points="800.00,24500.00 500.00,24500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,35500.00 38400.00,35500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="2964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="19500.00" y="2964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="38400.00" y="2964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="500.00" y="12764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="19500.00" y="12764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="38400.00" y="12564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="500.00" y="24564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="19500.00" y="22664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="38400.00" y="22464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="500.00" y="33664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="19500.00" y="32264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="38400.00" y="35564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<text x="500.00" y="42164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
+<polyline points="800.00,3100.00 500.00,3100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,3100.00 19500.00,3100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,3100.00 38400.00,3100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,12900.00 500.00,12900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,12900.00 19500.00,12900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,12700.00 38400.00,12700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,24700.00 500.00,24700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,22800.00 19500.00,22800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,22600.00 38400.00,22600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,33800.00 500.00,33800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,32400.00 19500.00,32400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,35700.00 38400.00,35700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,42300.00 500.00,42300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="12764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_SYS_1V8</text>
+<text x="500.00" y="33864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_SYS_1V8</text>
+<text x="38400.00" y="35764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_SYS_1V8</text>
+<polyline points="38700.00,12900.00 38400.00,12900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,34000.00 500.00,34000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,35900.00 38400.00,35900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="3164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VBAT</text>
+<text x="500.00" y="34064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VBAT</text>
+<text x="38400.00" y="35964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VBAT</text>
+<polyline points="19700.00,3300.00 19500.00,3300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,34200.00 500.00,34200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,36100.00 38400.00,36100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="12964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VCI</text>
+<text x="500.00" y="34264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VCI</text>
+<text x="38400.00" y="36164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VCI</text>
+<polyline points="19700.00,13100.00 19500.00,13100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,34400.00 500.00,34400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,36300.00 38400.00,36300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="12964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDI</text>
+<text x="500.00" y="34464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDI</text>
+<text x="38400.00" y="36364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDI</text>
+<polyline points="800.00,13100.00 500.00,13100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,34600.00 500.00,34600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,36500.00 38400.00,36500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="12964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDIO1V2</text>
+<text x="500.00" y="34664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDIO1V2</text>
+<text x="38400.00" y="36564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDIO1V2</text>
+<polyline points="38700.00,13100.00 38400.00,13100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,34800.00 500.00,34800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,36700.00 38400.00,36700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="3164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDI_DIG</text>
+<text x="500.00" y="34764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDI_DIG</text>
+<text x="38400.00" y="36764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EN_VDDI_DIG</text>
+<polyline points="38700.00,3300.00 38400.00,3300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,34900.00 500.00,34900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,36900.00 38400.00,36900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="42564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_AVDDH1</text>
+<text x="38400.00" y="42164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_AVDDH1</text>
+<polyline points="19700.00,42700.00 19500.00,42700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,42300.00 38400.00,42300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="42764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_AVDDH2</text>
+<text x="38400.00" y="42364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_AVDDH2</text>
+<polyline points="19700.00,42900.00 19500.00,42900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,42500.00 38400.00,42500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="42964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_PP1V2</text>
+<text x="38400.00" y="42564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_PP1V2</text>
+<polyline points="19700.00,43100.00 19500.00,43100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,42700.00 38400.00,42700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="43164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_PP1V8</text>
+<text x="38400.00" y="42764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_PP1V8</text>
+<polyline points="19700.00,43300.00 19500.00,43300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,42900.00 38400.00,42900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="43364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VBAT</text>
+<text x="38400.00" y="42964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VBAT</text>
+<polyline points="19700.00,43500.00 19500.00,43500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,43100.00 38400.00,43100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="43464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VCI</text>
+<text x="38400.00" y="43164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VCI</text>
+<polyline points="19700.00,43600.00 19500.00,43600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,43300.00 38400.00,43300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="43664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VDDEL</text>
+<text x="38400.00" y="43364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VDDEL</text>
+<polyline points="19700.00,43800.00 19500.00,43800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,43500.00 38400.00,43500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="43864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VDDI</text>
+<text x="38400.00" y="43464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VDDI</text>
+<polyline points="19700.00,44000.00 19500.00,44000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,43600.00 38400.00,43600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="44064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VDDI_DIG</text>
+<text x="38400.00" y="43664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VDDI_DIG</text>
+<polyline points="19700.00,44200.00 19500.00,44200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,43800.00 38400.00,43800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="44264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGH1</text>
+<text x="38400.00" y="43864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGH1</text>
+<polyline points="19700.00,44400.00 19500.00,44400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,44000.00 38400.00,44000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="44464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGH2</text>
+<text x="38400.00" y="44064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGH2</text>
+<polyline points="19700.00,44600.00 19500.00,44600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,44200.00 38400.00,44200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="44664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGL1</text>
+<text x="38400.00" y="44264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGL1</text>
+<polyline points="19700.00,44800.00 19500.00,44800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,44400.00 38400.00,44400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="44864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGL2</text>
+<text x="38400.00" y="44464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGL2</text>
+<polyline points="19700.00,45000.00 19500.00,45000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,44600.00 38400.00,44600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="45064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGL3</text>
+<text x="38400.00" y="44664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VGL3</text>
+<polyline points="19700.00,45200.00 19500.00,45200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,44800.00 38400.00,44800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="45264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VSSEL</text>
+<text x="48500.00" y="42164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">EXT_VSSEL</text>
+<polyline points="19700.00,45400.00 19500.00,45400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,42300.00 48500.00,42300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="22664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">F1_3V3</text>
+<text x="38400.00" y="36964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">F1_3V3</text>
+<text x="500.00" y="52364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">F1_3V3</text>
+<polyline points="38700.00,22800.00 38400.00,22800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,37100.00 38400.00,37100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,52500.00 500.00,52500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="22864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">F2_3V3</text>
+<text x="48500.00" y="42364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">F2_3V3</text>
+<text x="19500.00" y="52264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">F2_3V3</text>
+<polyline points="38700.00,23000.00 38400.00,23000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,42500.00 48500.00,42500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,52400.00 19500.00,52400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="3164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="19500.00" y="3364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="38400.00" y="3364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="500.00" y="13164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="19500.00" y="13164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="38400.00" y="13164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="500.00" y="24764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="19500.00" y="22864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="38400.00" y="23064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="500.00" y="34964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="19500.00" y="32464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="38400.00" y="37064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="500.00" y="42364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="48500.00" y="42564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="500.00" y="52564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<text x="19500.00" y="52364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND</text>
+<polyline points="800.00,3300.00 500.00,3300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,3500.00 19500.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,3500.00 38400.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,13300.00 500.00,13300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,13300.00 19500.00,13300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,13300.00 38400.00,13300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,24900.00 500.00,24900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,23000.00 19500.00,23000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,23200.00 38400.00,23200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,35100.00 500.00,35100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,32600.00 19500.00,32600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,37200.00 38400.00,37200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,42500.00 500.00,42500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,42700.00 48500.00,42700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,52700.00 500.00,52700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,52500.00 19500.00,52500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="23264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND_F1</text>
+<text x="38400.00" y="37264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND_F1</text>
+<text x="500.00" y="52764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND_F1</text>
+<polyline points="38700.00,23400.00 38400.00,23400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,37400.00 38400.00,37400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,52900.00 500.00,52900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="23464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND_F2</text>
+<text x="48500.00" y="42764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND_F2</text>
+<text x="19500.00" y="52564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">GND_F2</text>
+<polyline points="38700.00,23600.00 38400.00,23600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,42900.00 48500.00,42900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,52700.00 19500.00,52700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="3464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SCL</text>
+<text x="500.00" y="13364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SCL</text>
+<text x="19500.00" y="13364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SCL</text>
+<text x="500.00" y="24964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SCL</text>
+<text x="19500.00" y="23064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SCL</text>
+<text x="500.00" y="35164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SCL</text>
+<text x="38400.00" y="37464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SCL</text>
+<polyline points="38700.00,3600.00 38400.00,3600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,13500.00 500.00,13500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,13500.00 19500.00,13500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,25100.00 500.00,25100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,23200.00 19500.00,23200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,35300.00 500.00,35300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,37600.00 38400.00,37600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="3664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SDA</text>
+<text x="500.00" y="13564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SDA</text>
+<text x="19500.00" y="13564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SDA</text>
+<text x="500.00" y="25164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SDA</text>
+<text x="19500.00" y="23264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SDA</text>
+<text x="500.00" y="35364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SDA</text>
+<text x="38400.00" y="37664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C1_SDA</text>
+<polyline points="38700.00,3800.00 38400.00,3800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,13700.00 500.00,13700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,13700.00 19500.00,13700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,25300.00 500.00,25300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,23400.00 19500.00,23400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,35500.00 500.00,35500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,37800.00 38400.00,37800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="22464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL</text>
+<text x="500.00" y="35564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL</text>
+<text x="38400.00" y="37864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL</text>
+<polyline points="48300.00,22600.00 48500.00,22600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,35700.00 500.00,35700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,38000.00 38400.00,38000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="22664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL_F1</text>
+<text x="38400.00" y="38064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL_F1</text>
+<text x="500.00" y="52964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL_F1</text>
+<polyline points="48300.00,22800.00 48500.00,22800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,38200.00 38400.00,38200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,53100.00 500.00,53100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="22864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL_F2</text>
+<text x="48500.00" y="42964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL_F2</text>
+<text x="19500.00" y="52764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL_F2</text>
+<polyline points="48300.00,23000.00 48500.00,23000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,43100.00 48500.00,43100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,52900.00 19500.00,52900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="23064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA</text>
+<text x="500.00" y="35764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA</text>
+<text x="38400.00" y="38264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA</text>
+<polyline points="48300.00,23200.00 48500.00,23200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,35900.00 500.00,35900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,38400.00 38400.00,38400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="23264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA_F1</text>
+<text x="38400.00" y="38464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA_F1</text>
+<text x="500.00" y="53164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA_F1</text>
+<polyline points="48300.00,23400.00 48500.00,23400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,38600.00 38400.00,38600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,53300.00 500.00,53300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="23464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA_F2</text>
+<text x="48500.00" y="43164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA_F2</text>
+<text x="29600.00" y="52064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SDA_F2</text>
+<polyline points="48300.00,23600.00 48500.00,23600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,43300.00 48500.00,43300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,52200.00 29600.00,52200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="13364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO_RESET_N_1V2</text>
+<text x="10600.00" y="22464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO_RESET_N_1V2</text>
+<text x="10600.00" y="32264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO_RESET_N_1V2</text>
+<text x="38400.00" y="38664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO_RESET_N_1V2</text>
+<polyline points="38700.00,13500.00 38400.00,13500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,22600.00 10600.00,22600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,32400.00 10600.00,32400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,38800.00 38400.00,38800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="22664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO_SCL_1V8</text>
+<text x="500.00" y="42564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO_SCL_1V8</text>
+<polyline points="10400.00,22800.00 10600.00,22800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,42700.00 500.00,42700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="22864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO_SDA_1V8</text>
+<text x="500.00" y="42764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOSCATO_SDA_1V8</text>
+<polyline points="10400.00,23000.00 10600.00,23000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="800.00,42900.00 500.00,42900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="23064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_AVDDH1</text>
+<text x="19500.00" y="45464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_AVDDH1</text>
+<polyline points="10400.00,23200.00 10600.00,23200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,45600.00 19500.00,45600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="23264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_AVDDH2</text>
+<text x="19500.00" y="45664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_AVDDH2</text>
+<polyline points="10400.00,23400.00 10600.00,23400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,45800.00 19500.00,45800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="32464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_I2C2_SCL_3V3</text>
+<text x="10600.00" y="42164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_I2C2_SCL_3V3</text>
+<polyline points="10400.00,32600.00 10600.00,32600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,42300.00 10600.00,42300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="32664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_I2C2_SDA_3V3</text>
+<text x="10600.00" y="42364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_I2C2_SDA_3V3</text>
+<polyline points="10400.00,32800.00 10600.00,32800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,42500.00 10600.00,42500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="32864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_OE_REQ</text>
+<text x="10600.00" y="42564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_OE_REQ</text>
+<polyline points="10400.00,33000.00 10600.00,33000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,42700.00 10600.00,42700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="13564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_RESET_N_3V3</text>
+<text x="10600.00" y="33064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_RESET_N_3V3</text>
+<polyline points="38700.00,13700.00 38400.00,13700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,33200.00 10600.00,33200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="23464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VDDEL</text>
+<text x="19500.00" y="45864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VDDEL</text>
+<polyline points="10400.00,23600.00 10600.00,23600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,46000.00 19500.00,46000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="23564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGH1</text>
+<text x="19500.00" y="45964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGH1</text>
+<polyline points="10400.00,23700.00 10600.00,23700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,46100.00 19500.00,46100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="23764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGH2</text>
+<text x="19500.00" y="46164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGH2</text>
+<polyline points="10400.00,23900.00 10600.00,23900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,46300.00 19500.00,46300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="23964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGL1</text>
+<text x="19500.00" y="46364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGL1</text>
+<polyline points="10400.00,24100.00 10600.00,24100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,46500.00 19500.00,46500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="24164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGL2</text>
+<text x="29600.00" y="42164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGL2</text>
+<polyline points="10400.00,24300.00 10600.00,24300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,42300.00 29600.00,42300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="24364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGL3</text>
+<text x="29600.00" y="42364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VGL3</text>
+<polyline points="10400.00,24500.00 10600.00,24500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,42500.00 29600.00,42500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="24564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VSSEL</text>
+<text x="29600.00" y="42564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">MOS_VSSEL</text>
+<polyline points="10400.00,24700.00 10600.00,24700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,42700.00 29600.00,42700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="3364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_AUX_5V</text>
+<text x="10600.00" y="33264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_AUX_5V</text>
+<text x="38400.00" y="38864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_AUX_5V</text>
+<polyline points="800.00,3500.00 500.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,33400.00 10600.00,33400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,39000.00 38400.00,39000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="2764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_CTRL_3V3</text>
+<text x="10600.00" y="33464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_CTRL_3V3</text>
+<text x="38400.00" y="39064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_CTRL_3V3</text>
+<polyline points="29300.00,2900.00 29600.00,2900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,33600.00 10600.00,33600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,39200.00 38400.00,39200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="38400.00" y="39264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_F1_3V3</text>
+<text x="10600.00" y="52064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_F1_3V3</text>
+<polyline points="38700.00,39400.00 38400.00,39400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,52200.00 10600.00,52200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="43364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_F2_3V3</text>
+<text x="29600.00" y="52264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_F2_3V3</text>
+<polyline points="48300.00,43500.00 48500.00,43500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,52400.00 29600.00,52400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="12564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_SYS_1V8</text>
+<text x="10600.00" y="33664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_SYS_1V8</text>
+<text x="38400.00" y="39464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_SYS_1V8</text>
+<polyline points="48300.00,12700.00 48500.00,12700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,33800.00 10600.00,33800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="38700.00,39600.00 38400.00,39600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="2964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VBAT</text>
+<text x="10600.00" y="33864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VBAT</text>
+<text x="48500.00" y="32264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VBAT</text>
+<polyline points="29300.00,3100.00 29600.00,3100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,34000.00 10600.00,34000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,32400.00 48500.00,32400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="12564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VCI</text>
+<text x="10600.00" y="34064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VCI</text>
+<text x="48500.00" y="32464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VCI</text>
+<polyline points="29300.00,12700.00 29600.00,12700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,34200.00 10600.00,34200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,32600.00 48500.00,32600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="500.00" y="13764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDI</text>
+<text x="10600.00" y="34264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDI</text>
+<text x="48500.00" y="32664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDI</text>
+<polyline points="800.00,13900.00 500.00,13900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,34400.00 10600.00,34400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,32800.00 48500.00,32800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="12764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDIO1V2</text>
+<text x="10600.00" y="34464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDIO1V2</text>
+<text x="48500.00" y="32864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDIO1V2</text>
+<polyline points="48300.00,12900.00 48500.00,12900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,34600.00 10600.00,34600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,33000.00 48500.00,33000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="2764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDI_DIG</text>
+<text x="10600.00" y="34664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDI_DIG</text>
+<text x="48500.00" y="33064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_VDDI_DIG</text>
+<polyline points="48300.00,2900.00 48500.00,2900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,34800.00 10600.00,34800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,33200.00 48500.00,33200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="12964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PP1V2_INT</text>
+<text x="29600.00" y="42764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PP1V2_INT</text>
+<polyline points="48300.00,13100.00 48500.00,13100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,42900.00 29600.00,42900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="13164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PP1V8_INT</text>
+<text x="29600.00" y="42964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PP1V8_INT</text>
+<polyline points="48300.00,13300.00 48500.00,13300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,43100.00 29600.00,43100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="2764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PWR_FLT_N</text>
+<text x="10600.00" y="34764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PWR_FLT_N</text>
+<text x="48500.00" y="33264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PWR_FLT_N</text>
+<polyline points="10400.00,2900.00 10600.00,2900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,34900.00 10600.00,34900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,33400.00 48500.00,33400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="2964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PWR_RTN</text>
+<text x="48500.00" y="33464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PWR_RTN</text>
+<polyline points="10400.00,3100.00 10600.00,3100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,33600.00 48500.00,33600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="33664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">RAW_5V_F1</text>
+<text x="10600.00" y="52264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">RAW_5V_F1</text>
+<polyline points="48300.00,33800.00 48500.00,33800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,52400.00 10600.00,52400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="43464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">RAW_5V_F2</text>
+<text x="29600.00" y="52364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">RAW_5V_F2</text>
+<polyline points="48300.00,43600.00 48500.00,43600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,52500.00 29600.00,52500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="24764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">SYS_1V8</text>
+<text x="48500.00" y="33864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">SYS_1V8</text>
+<text x="10600.00" y="42764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">SYS_1V8</text>
+<text x="29600.00" y="43164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">SYS_1V8</text>
+<polyline points="10400.00,24900.00 10600.00,24900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,34000.00 48500.00,34000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,42900.00 10600.00,42900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,43300.00 29600.00,43300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="34964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_ATTACH_3V3</text>
+<text x="19500.00" y="32664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_ATTACH_3V3</text>
+<polyline points="10400.00,35100.00 10600.00,35100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,32800.00 19500.00,32800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="35164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_DM_MCU</text>
+<text x="19500.00" y="32864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_DM_MCU</text>
+<polyline points="10400.00,35300.00 10600.00,35300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="19700.00,33000.00 19500.00,33000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="35364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_DP_MCU</text>
+<text x="29600.00" y="32264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_DP_MCU</text>
+<polyline points="10400.00,35500.00 10600.00,35500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,32400.00 29600.00,32400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="35564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_GND</text>
+<text x="29600.00" y="32464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_GND</text>
+<polyline points="10400.00,35700.00 10600.00,35700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,32600.00 29600.00,32600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="35764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_VBUS</text>
+<text x="29600.00" y="32664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_VBUS</text>
+<polyline points="10400.00,35900.00 10600.00,35900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,32800.00 29600.00,32800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="24964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VBAT</text>
+<text x="48500.00" y="34064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VBAT</text>
+<text x="29600.00" y="43364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VBAT</text>
+<polyline points="10400.00,25100.00 10600.00,25100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,34200.00 48500.00,34200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,43500.00 29600.00,43500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="3164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VBAT_INT</text>
+<text x="29600.00" y="43464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VBAT_INT</text>
+<polyline points="29300.00,3300.00 29600.00,3300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,43600.00 29600.00,43600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="12764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_DUT</text>
+<text x="48500.00" y="34264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_DUT</text>
+<polyline points="29300.00,12900.00 29600.00,12900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,34400.00 48500.00,34400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="12964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_INT</text>
+<text x="29600.00" y="43664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_INT</text>
+<polyline points="29300.00,13100.00 29600.00,13100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,43800.00 29600.00,43800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="13164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_SNS_DUT</text>
+<text x="48500.00" y="34464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_SNS_DUT</text>
+<polyline points="29300.00,13300.00 29600.00,13300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,34600.00 48500.00,34600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="13364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_SNS_SRC</text>
+<text x="48500.00" y="34664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_SNS_SRC</text>
+<polyline points="29300.00,13500.00 29600.00,13500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,34800.00 48500.00,34800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="13564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_SRC</text>
+<text x="48500.00" y="34764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_SRC</text>
+<text x="29600.00" y="43864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VCI_SRC</text>
+<polyline points="29300.00,13700.00 29600.00,13700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,34900.00 48500.00,34900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,44000.00 29600.00,44000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="44064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDEL_DUT</text>
+<text x="48500.00" y="43664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDEL_DUT</text>
+<polyline points="29300.00,44200.00 29600.00,44200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,43800.00 48500.00,43800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="13364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDIO1V2</text>
+<text x="10600.00" y="25164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDIO1V2</text>
+<text x="48500.00" y="34964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDIO1V2</text>
+<text x="29600.00" y="44264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDIO1V2</text>
+<polyline points="48300.00,13500.00 48500.00,13500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,25300.00 10600.00,25300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,35100.00 48500.00,35100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,44400.00 29600.00,44400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="2964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_DUT</text>
+<text x="48500.00" y="35164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_DUT</text>
+<polyline points="48300.00,3100.00 48500.00,3100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,35300.00 48500.00,35300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="3164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_INT</text>
+<text x="29600.00" y="44464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_INT</text>
+<polyline points="48300.00,3300.00 48500.00,3300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,44600.00 29600.00,44600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="3364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_SNS_DUT</text>
+<text x="48500.00" y="35364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_SNS_DUT</text>
+<polyline points="48300.00,3500.00 48500.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,35500.00 48500.00,35500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="3464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_SNS_SRC</text>
+<text x="48500.00" y="35564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_SNS_SRC</text>
+<polyline points="48300.00,3600.00 48500.00,3600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,35700.00 48500.00,35700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="3664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_SRC</text>
+<text x="48500.00" y="35764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_SRC</text>
+<text x="29600.00" y="44664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DIG_SRC</text>
+<polyline points="48300.00,3800.00 48500.00,3800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,35900.00 48500.00,35900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,44800.00 29600.00,44800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="12564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DUT</text>
+<text x="48500.00" y="35964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_DUT</text>
+<polyline points="10400.00,12700.00 10600.00,12700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,36100.00 48500.00,36100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="12764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_INT</text>
+<text x="29600.00" y="44864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_INT</text>
+<polyline points="10400.00,12900.00 10600.00,12900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,45000.00 29600.00,45000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="12964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_LPDP_DUT</text>
+<text x="48500.00" y="36164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_LPDP_DUT</text>
+<polyline points="10400.00,13100.00 10600.00,13100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,36300.00 48500.00,36300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="13164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_OSC_DUT</text>
+<text x="48500.00" y="36364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_OSC_DUT</text>
+<polyline points="10400.00,13300.00 10600.00,13300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,36500.00 48500.00,36500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="13364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_SNS_DUT</text>
+<text x="48500.00" y="36564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_SNS_DUT</text>
+<polyline points="10400.00,13500.00 10600.00,13500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,36700.00 48500.00,36700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="13564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_SNS_SRC</text>
+<text x="48500.00" y="36764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_SNS_SRC</text>
+<polyline points="10400.00,13700.00 10600.00,13700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,36900.00 48500.00,36900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="13764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_SRC</text>
+<text x="48500.00" y="36964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_SRC</text>
+<text x="29600.00" y="45064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VDDI_SRC</text>
+<polyline points="10400.00,13900.00 10600.00,13900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,37100.00 48500.00,37100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,45200.00 29600.00,45200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="19500.00" y="23464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_DUT</text>
+<text x="48500.00" y="37064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_DUT</text>
+<polyline points="19700.00,23600.00 19500.00,23600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,37200.00 48500.00,37200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="22464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_SNS_DUT</text>
+<text x="48500.00" y="37264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_SNS_DUT</text>
+<polyline points="29300.00,22600.00 29600.00,22600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,37400.00 48500.00,37400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="22664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_SNS_SRC</text>
+<text x="48500.00" y="37464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_SNS_SRC</text>
+<polyline points="29300.00,22800.00 29600.00,22800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,37600.00 48500.00,37600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="22864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_SRC</text>
+<text x="48500.00" y="37664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_SRC</text>
+<text x="29600.00" y="45264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH1_SRC</text>
+<polyline points="29300.00,23000.00 29600.00,23000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,37800.00 48500.00,37800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,45400.00 29600.00,45400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="23064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH2_DUT</text>
+<text x="48500.00" y="37864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH2_DUT</text>
+<polyline points="29300.00,23200.00 29600.00,23200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,38000.00 48500.00,38000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="23264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH2_SRC</text>
+<text x="29600.00" y="45464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH2_SRC</text>
+<text x="48500.00" y="43864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGH2_SRC</text>
+<polyline points="29300.00,23400.00 29600.00,23400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,45600.00 29600.00,45600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,44000.00 48500.00,44000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="38064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_DUT</text>
+<text x="10600.00" y="52364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_DUT</text>
+<polyline points="48300.00,38200.00 48500.00,38200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,52500.00 10600.00,52500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="38264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_SNS_DUT</text>
+<text x="10600.00" y="52564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_SNS_DUT</text>
+<polyline points="48300.00,38400.00 48500.00,38400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,52700.00 10600.00,52700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="38464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_SNS_SRC</text>
+<text x="10600.00" y="52764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_SNS_SRC</text>
+<polyline points="48300.00,38600.00 48500.00,38600.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,52900.00 10600.00,52900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="38664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_SRC</text>
+<text x="29600.00" y="45664.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_SRC</text>
+<text x="10600.00" y="52964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_SRC</text>
+<polyline points="48300.00,38800.00 48500.00,38800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,45800.00 29600.00,45800.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="10400.00,53100.00 10600.00,53100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="48500.00" y="38864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL2_DUT</text>
+<text x="29600.00" y="52564.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL2_DUT</text>
+<polyline points="48300.00,39000.00 48500.00,39000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,52700.00 29600.00,52700.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="45864.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL2_SRC</text>
+<text x="48500.00" y="44064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL2_SRC</text>
+<text x="29600.00" y="52764.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL2_SRC</text>
+<polyline points="29300.00,46000.00 29600.00,46000.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,44200.00 48500.00,44200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,52900.00 29600.00,52900.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="45964.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL3_DUT</text>
+<text x="48500.00" y="44264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL3_DUT</text>
+<polyline points="29300.00,46100.00 29600.00,46100.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,44400.00 48500.00,44400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="3164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VIN_12V_PROT</text>
+<text x="29600.00" y="3364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VIN_12V_PROT</text>
+<text x="48500.00" y="39064.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VIN_12V_PROT</text>
+<polyline points="10400.00,3300.00 10600.00,3300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="29300.00,3500.00 29600.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,39200.00 48500.00,39200.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="10600.00" y="3364.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VIN_12V_RAW</text>
+<text x="48500.00" y="39264.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VIN_12V_RAW</text>
+<polyline points="10400.00,3500.00 10600.00,3500.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,39400.00 48500.00,39400.00" fill="none" stroke="#117247" stroke-width="5"/>
+<text x="29600.00" y="46164.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VSSEL_DUT</text>
+<text x="48500.00" y="44464.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">VSSEL_DUT</text>
+<polyline points="29300.00,46300.00 29600.00,46300.00" fill="none" stroke="#117247" stroke-width="5"/>
+<polyline points="48300.00,44600.00 48500.00,44600.00" fill="none" stroke="#117247" stroke-width="5"/>
+</svg>
