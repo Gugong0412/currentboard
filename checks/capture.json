@@ -76,31 +76,31 @@
   },
   "X_P06_IO_SYS": {
     "old_mil": [
-      43800,
-      25700
+      44000,
+      21800
     ],
     "new_mil": [
-      28008,
-      16456
+      28124,
+      13980
     ],
     "geometry": {
-      "segments": 120,
-      "labels": 88,
+      "segments": 122,
+      "labels": 50,
       "pins": 115
     }
   },
   "X_P07_ANALOG": {
     "old_mil": [
-      43800,
-      29400
+      45300,
+      26500
     ],
     "new_mil": [
-      28008,
-      18856
+      29044,
+      16936
     ],
     "geometry": {
-      "segments": 140,
-      "labels": 94,
+      "segments": 138,
+      "labels": 63,
       "pins": 106
     }
   },
@@ -121,16 +121,16 @@
   },
   "X_P09_VGL": {
     "old_mil": [
-      43800,
-      20200
+      42300,
+      22800
     ],
     "new_mil": [
-      28008,
-      12956
+      27052,
+      14604
     ],
     "geometry": {
-      "segments": 115,
-      "labels": 81,
+      "segments": 111,
+      "labels": 53,
       "pins": 101
     }
   },
@@ -144,8 +144,8 @@
       19820
     ],
     "geometry": {
-      "segments": 193,
-      "labels": 107,
+      "segments": 213,
+      "labels": 100,
       "pins": 132
     }
   },
@@ -181,27 +181,27 @@
   },
   "X_P13_MOSCATO_I2C": {
     "old_mil": [
-      43800,
-      19100
+      42000,
+      21800
     ],
     "new_mil": [
-      28008,
-      12256
+      26860,
+      13932
     ],
     "geometry": {
-      "segments": 68,
-      "labels": 45,
-      "pins": 56
+      "segments": 46,
+      "labels": 22,
+      "pins": 40
     }
   },
   "X_P14_SELECT": {
     "old_mil": [
       43800,
-      22400
+      22000
     ],
     "new_mil": [
       28008,
-      14332
+      14036
     ],
     "geometry": {
       "segments": 90,
@@ -211,16 +211,16 @@
   },
   "X_P15_EXT_DUT": {
     "old_mil": [
-      43800,
-      19700
+      42100,
+      21600
     ],
     "new_mil": [
-      28008,
-      12612
+      26932,
+      13844
     ],
     "geometry": {
       "segments": 83,
-      "labels": 47,
+      "labels": 44,
       "pins": 66
     }
   },
@@ -234,8 +234,8 @@
       12512
     ],
     "geometry": {
-      "segments": 84,
-      "labels": 35,
+      "segments": 86,
+      "labels": 33,
       "pins": 72
     }
   },
@@ -249,8 +249,8 @@
       12512
     ],
     "geometry": {
-      "segments": 84,
-      "labels": 35,
+      "segments": 86,
+      "labels": 33,
       "pins": 71
     }
   },

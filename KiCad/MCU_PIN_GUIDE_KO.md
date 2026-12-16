@@ -5,7 +5,7 @@ U1100은 **STM32G0B1CBT6 / GP LQFP48 / N 접미사 없는 부품**입니다. F07
 | 버스 | 핀 / AF | 대상 | 설계 속도 |
 |---|---|---|---|
 | I2C1 | PB6 SCL / PB7 SDA, AF6 | 일반 INA228 10개 | 400kHz |
-| I2C2 | PB10 SCL / PB11 SDA, AF6 | TCA9406을 거친 MOSCATO 1.8V | 최대 1MHz 목표 |
+| I2C2 | PB10 SCL / PB11 SDA, AF6 | TCA9517A를 거친 MOSCATO 1.8V | 100 kHz 기동, 최대 400 kHz |
 | I2C3 | PA7 SCL / PA6 SDA, AF9 | U890과 ISO1641을 거친 VGL1·2 | 400kHz |
 
 VGL1·2는 polling 유지입니다. 서로 다른 버스의 동일 주소는 충돌하지 않습니다. 같은 버스 안에서는 주소 중복을 피해야 합니다. EN_SYS_1V8은 PB0, MOS_RESET_N_3V3는 PB9로 이동했습니다. DDI RESET 출력·저항·테스트포인트는 삭제했고 J1400.11은 NC입니다. MCU 자체 NRST·리셋 버튼·SWD는 유지합니다.
@@ -20,7 +20,7 @@ VGL1·2는 polling 유지입니다. 서로 다른 버스의 동일 주소는 충
 
 J1312의 세 신호를 J1310 **또는** J1311의 같은 번호에 점퍼선으로 연결합니다. 두 제어원을 동시에 연결하지 않습니다. 헤더에 전원 출력 핀은 없습니다. DUT GND도 보드 GND와 연결하고, 1.8V I²C만 입력합니다. 이 선택용 신호쌍은 PCB 내부에서 서로 분리되어 있습니다.
 
-PD0는 U1320을 거쳐 U1310 OE를 제어합니다. 기동 중 LOW를 유지하고 두 전원이 안정된 MCU 모드에서만 HIGH로 올립니다. DUT 모드와 종료 전에는 LOW로 내립니다. R1310·11은 4.7 kΩ, R1312·13은 DNP입니다. MOSCATO 1 kΩ과 DUT 2.2 kΩ은 사용자 회로에 있습니다.
+PD0는 직접 U1310 EN를 제어합니다. 기동 중 LOW를 유지하고 두 전원이 안정된 MCU 모드에서만 HIGH로 올립니다. DUT 모드와 종료 전에는 LOW로 내립니다. R1310·11은 4.7 kΩ, R1312·13은 DNP입니다. MOSCATO 1 kΩ과 DUT 2.2 kΩ은 사용자 회로에 있습니다.
   
 J1300 1–2에서 PB9 LOW는 리셋, HIGH는 해제입니다. 2–3은 수동이며 SW1300을 길게 눌러 전원 안정 후 놓습니다. 최소 유지시간과 VIH는 미확인입니다.
 
@@ -88,4 +88,4 @@ I²C3의 U890은 7비트 0x70입니다. VGL1은 0x01을 쓰고 STOP 후 0x40, VG
 | 47 | PB8 | LED_FAULT | GPIO output |
 | 48 | PB9 | MOS_RESET_N_3V3 | GPIO output |
 
-근거: [ST DS13560, GP pinout / alternate functions / power scheme](https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf), [ST RM0444](https://www.st.com/resource/en/reference_manual/rm0444-stm32g0x1-advanced-armbased-32bit-mcus-stmicroelectronics.pdf), [ST ES0548](https://www.st.com/resource/en/errata_sheet/dm00760234-stm32g0b1xbxcxe-device-errata-stmicroelectronics.pdf), [TI TCA9406, DCU8 pinout / pullups / power-off behavior](https://www.ti.com/lit/ds/symlink/tca9406.pdf).
+근거: [ST DS13560, GP pinout / alternate functions / power scheme](https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf), [ST RM0444](https://www.st.com/resource/en/reference_manual/rm0444-stm32g0x1-advanced-armbased-32bit-mcus-stmicroelectronics.pdf), [ST ES0548](https://www.st.com/resource/en/errata_sheet/dm00760234-stm32g0b1xbxcxe-device-errata-stmicroelectronics.pdf), [TI TCA9517A, DGK8 pinout / EN](https://www.ti.com/lit/ds/symlink/tca9517a.pdf).

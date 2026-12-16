@@ -2,7 +2,9 @@
 <rect width="19840" height="12512" fill="white"/>
 <text x="267.00" y="192.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">P16 VGL1</text>
 <text x="133.00" y="575.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">AUX_5V -&gt; floating 5 V -&gt; local 3.3 V     /     Kelvin current sensing     /     GND_F independent</text>
+<text x="667.00" y="5550.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">P14 J1607.2   &gt;   Kelvin shunt     |     P09 U830   &gt;   isolated I2C3</text>
 <text x="133.00" y="12192.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">NT800: GND_F1 to VGL1_SRC only. INA228 + on DUT / - on SRC.</text>
+<text x="133.00" y="12333.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3 via P09 / U830 CH0    |    P14 J1607 -&gt; R807    |    ALERT -&gt; P12 TP1069</text>
 <polyline points="2700.00,1597.00 2700.00,3550.00 4700.00,3550.00 4700.00,1597.00 2700.00,1597.00" fill="none" stroke="#923633" stroke-width="6"/>
 <text x="2767.00" y="2255.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">2 VIN_PLUS</text>
 <text x="2767.00" y="3165.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">1 VIN_MINUS</text>
@@ -46,12 +48,12 @@
 <text x="11350.00" y="8265.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">10 IN_PLUS</text>
 <text x="11350.00" y="9653.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">9 IN_MINUS</text>
 <text x="11350.00" y="10353.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">7 GND</text>
-<text x="13833.00" y="7365.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">6 VS</text>
-<text x="13833.00" y="7865.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">4 SDA</text>
-<text x="13833.00" y="8365.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">5 SCL</text>
-<text x="13833.00" y="8930.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">3 ALERT</text>
-<text x="13833.00" y="9430.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">1 A1</text>
-<text x="13833.00" y="9930.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">2 A0</text>
+<text x="13825.00" y="7365.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">6 VS</text>
+<text x="13825.00" y="7865.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">4 SDA</text>
+<text x="13825.00" y="8365.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">5 SCL</text>
+<text x="13825.00" y="8930.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">3 ALERT</text>
+<text x="13825.00" y="9430.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">1 A1</text>
+<text x="13825.00" y="9930.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">2 A0</text>
 <polyline points="14100.00,9500.00 13900.00,9500.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="14100.00,10000.00 13900.00,10000.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="14100.00,9000.00 13900.00,9000.00" fill="none" stroke="#923633" stroke-width="6"/>
@@ -62,8 +64,8 @@
 <polyline points="11100.00,7400.00 11300.00,7400.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="11100.00,9700.00 11300.00,9700.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="11100.00,8300.00 11300.00,8300.00" fill="none" stroke="#923633" stroke-width="6"/>
-<text x="12533.00" y="6861.00" font-family="Arial,sans-serif" font-size="136" text-anchor="middle" dominant-baseline="central" fill="#21364a">U820</text>
-<text x="12533.00" y="7038.00" font-family="Arial,sans-serif" font-size="136" text-anchor="middle" dominant-baseline="central" fill="#21364a">INA228AIDGSR</text>
+<text x="12532.00" y="6861.00" font-family="Arial,sans-serif" font-size="136" text-anchor="middle" dominant-baseline="central" fill="#21364a">U820</text>
+<text x="12532.00" y="7038.00" font-family="Arial,sans-serif" font-size="136" text-anchor="middle" dominant-baseline="central" fill="#21364a">INA228AIDGSR</text>
 <polyline points="3500.00,7000.00 4840.00,7000.00 4893.00,7075.00 4935.00,6937.00 4975.00,7075.00 5018.00,6937.00 5066.00,7075.00 5114.00,7000.00 6400.00,7000.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="3800.00,7700.00 3500.00,7000.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="6100.00,7700.00 6400.00,7000.00" fill="none" stroke="#923633" stroke-width="6"/>
@@ -226,11 +228,9 @@
 <circle cx="14500.0" cy="2300.0" r="12" fill="#923633"/>
 <circle cx="15700.0" cy="2300.0" r="12" fill="#923633"/>
 <circle cx="16300.0" cy="7400.0" r="12" fill="#923633"/>
-<text x="12300.00" y="2691.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_F1_3V3</text>
-<text x="14500.00" y="3291.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_F1_3V3</text>
+<text x="11900.00" y="2691.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">PG_F1_3V3</text>
 <polyline points="11800.00,2800.00 11600.00,2800.00" fill="none" stroke="#923633" stroke-width="6"/>
-<polyline points="11800.00,2800.00 12300.00,2800.00" fill="none" stroke="#923633" stroke-width="6"/>
-<polyline points="14500.00,3200.00 14500.00,3400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="11800.00,2800.00 13600.00,2800.00 13600.00,3200.00 14500.00,3200.00" fill="none" stroke="#923633" stroke-width="6"/>
 <text x="9400.00" y="8191.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">VGL1_INA_P</text>
 <polyline points="11100.00,8300.00 8000.00,8300.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="9300.00,8700.00 9300.00,8300.00" fill="none" stroke="#923633" stroke-width="6"/>
@@ -245,11 +245,9 @@
 <text x="14500.00" y="8291.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3_SCL_F1</text>
 <polyline points="14100.00,8400.00 13900.00,8400.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="14100.00,8400.00 14500.00,8400.00" fill="none" stroke="#923633" stroke-width="6"/>
-<text x="14500.00" y="8891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VGL1_N</text>
-<text x="16100.00" y="10091.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VGL1_N</text>
+<text x="14100.00" y="8891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">ALERT_VGL1_N</text>
 <polyline points="14100.00,9000.00 13900.00,9000.00" fill="none" stroke="#923633" stroke-width="6"/>
-<polyline points="14100.00,9000.00 14500.00,9000.00" fill="none" stroke="#923633" stroke-width="6"/>
-<polyline points="16100.00,9900.00 16100.00,10200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="14100.00,9000.00 15300.00,9000.00 15300.00,9900.00 16100.00,9900.00" fill="none" stroke="#923633" stroke-width="6"/>
 <text x="3100.00" y="6891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">VGL1_SRC</text>
 <polyline points="3500.00,7000.00 3100.00,7000.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="1800.00,7300.00 1800.00,7000.00" fill="none" stroke="#923633" stroke-width="6"/>

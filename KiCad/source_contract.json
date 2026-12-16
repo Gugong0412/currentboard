@@ -12358,64 +12358,64 @@
     {
       "block": "B13",
       "ref": "U1310",
-      "function": "R012: A=1.8V, B=3.3V; OE tied VCCA. Internal10k pullups each bus pin; external pullups included in RC budget.",
-      "Value": "TCA9406DCUR",
-      "MPN": "TCA9406DCUR",
+      "function": "1.8 V A to 3.3 V B I2C repeater",
+      "Value": "TCA9517ADGKR",
+      "MPN": "TCA9517ADGKR",
       "Manufacturer": "Texas Instruments",
       "Symbol": "Project:U1310",
-      "Footprint": "Package_SO:VSSOP-8_2.3x2mm_P0.5mm",
-      "Rating": "SCPS221G DCU8 pinout; I2C Fm+1MHz target; no direct3.3V to MOSCATO",
+      "Footprint": "Package_SO:VSSOP-8_3x3mm_P0.65mm",
+      "Rating": "DGK8 / MCU 400 kHz max",
       "Population": "FIT",
-      "Note": "R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.",
+      "Note": "PD0 drives EN directly. J1310 to J1312 only in MCU mode.",
       "Unit_USD": null,
       "pins": [
         {
           "number": "1",
-          "name": "SDA_B",
-          "net": "MOS_I2C2_SDA_3V3",
-          "type": "bidirectional"
-        },
-        {
-          "number": "2",
-          "name": "GND",
-          "net": "GND",
-          "type": "power_in"
-        },
-        {
-          "number": "3",
           "name": "VCCA",
           "net": "SYS_1V8",
           "type": "power_in"
         },
         {
-          "number": "4",
-          "name": "SDA_A",
-          "net": "MOS_MCU_SDA_1V8",
-          "type": "bidirectional"
-        },
-        {
-          "number": "5",
-          "name": "SCL_A",
+          "number": "2",
+          "name": "SCLA",
           "net": "MOS_MCU_SCL_1V8",
           "type": "bidirectional"
         },
         {
-          "number": "6",
-          "name": "OE",
-          "net": "MOS_OE_1V8",
-          "type": "input"
+          "number": "3",
+          "name": "SDAA",
+          "net": "MOS_MCU_SDA_1V8",
+          "type": "bidirectional"
         },
         {
-          "number": "7",
-          "name": "VCCB",
-          "net": "CTRL_3V3",
+          "number": "4",
+          "name": "GND",
+          "net": "GND",
           "type": "power_in"
         },
         {
-          "number": "8",
-          "name": "SCL_B",
+          "number": "5",
+          "name": "EN",
+          "net": "MOS_OE_REQ",
+          "type": "input"
+        },
+        {
+          "number": "6",
+          "name": "SDAB",
+          "net": "MOS_I2C2_SDA_3V3",
+          "type": "bidirectional"
+        },
+        {
+          "number": "7",
+          "name": "SCLB",
           "net": "MOS_I2C2_SCL_3V3",
           "type": "bidirectional"
+        },
+        {
+          "number": "8",
+          "name": "VCCB",
+          "net": "CTRL_3V3",
+          "type": "power_in"
         }
       ]
     },
@@ -14961,158 +14961,22 @@
     },
     {
       "block": "B13_I2C",
-      "ref": "U1320",
-      "function": "SN74AXC1T45DCKR",
-      "Value": "SN74AXC1T45DCKR",
-      "MPN": "SN74AXC1T45DCKR",
-      "Manufacturer": "Texas Instruments",
-      "Symbol": "DDI_Project:U1320_R014",
-      "Footprint": "DDI_Verified:SOT-363_SC-70-6",
-      "Rating": "R014 review",
-      "Population": "FIT",
-      "Note": "Check PCB land pattern before release",
-      "Unit_USD": null,
-      "pins": [
-        {
-          "number": "1",
-          "name": "VCCA",
-          "net": "CTRL_3V3",
-          "type": "power_in"
-        },
-        {
-          "number": "2",
-          "name": "GND",
-          "net": "GND",
-          "type": "power_in"
-        },
-        {
-          "number": "3",
-          "name": "A",
-          "net": "MOS_OE_REQ",
-          "type": "input"
-        },
-        {
-          "number": "4",
-          "name": "B",
-          "net": "MOS_OE_1V8",
-          "type": "output"
-        },
-        {
-          "number": "5",
-          "name": "DIR",
-          "net": "CTRL_3V3",
-          "type": "input"
-        },
-        {
-          "number": "6",
-          "name": "VCCB",
-          "net": "SYS_1V8",
-          "type": "power_in"
-        }
-      ]
-    },
-    {
-      "block": "B13_I2C",
       "ref": "R1320",
       "function": "bias",
-      "Value": "10k",
-      "MPN": "TBD 0603 10k",
+      "Value": "4.7k",
+      "MPN": "TBD 4.7k 0603",
       "Manufacturer": "확인 필요",
       "Symbol": "Device:R",
       "Footprint": "Resistor_SMD:R_0603_1608Metric",
       "Rating": "1%, ≥0.1W, ≥50V",
       "Population": "FIT",
-      "Note": "R014 bias / MOS_OE_REQ to GND",
+      "Note": "EN default low / MOS_OE_REQ to GND",
       "Unit_USD": null,
       "pins": [
         {
           "number": "1",
           "name": "1",
           "net": "MOS_OE_REQ",
-          "type": "passive"
-        },
-        {
-          "number": "2",
-          "name": "2",
-          "net": "GND",
-          "type": "passive"
-        }
-      ]
-    },
-    {
-      "block": "B13_I2C",
-      "ref": "C1320",
-      "function": "R012: translator local supply bypass",
-      "Value": "100n",
-      "MPN": "확인 필요: 유효용량·공차 구매품",
-      "Manufacturer": "확인 필요",
-      "Symbol": "Device:C",
-      "Footprint": "Capacitor_SMD:C_0603_1608Metric",
-      "Rating": "16V X7R ±10%",
-      "Population": "FIT",
-      "Note": "U1320 bypass",
-      "Unit_USD": null,
-      "pins": [
-        {
-          "number": "1",
-          "name": "1",
-          "net": "CTRL_3V3",
-          "type": "passive"
-        },
-        {
-          "number": "2",
-          "name": "2",
-          "net": "GND",
-          "type": "passive"
-        }
-      ]
-    },
-    {
-      "block": "B13_I2C",
-      "ref": "R1321",
-      "function": "bias",
-      "Value": "10k",
-      "MPN": "TBD 0603 10k",
-      "Manufacturer": "확인 필요",
-      "Symbol": "Device:R",
-      "Footprint": "Resistor_SMD:R_0603_1608Metric",
-      "Rating": "1%, ≥0.1W, ≥50V",
-      "Population": "FIT",
-      "Note": "R014 bias / MOS_OE_1V8 to GND",
-      "Unit_USD": null,
-      "pins": [
-        {
-          "number": "1",
-          "name": "1",
-          "net": "MOS_OE_1V8",
-          "type": "passive"
-        },
-        {
-          "number": "2",
-          "name": "2",
-          "net": "GND",
-          "type": "passive"
-        }
-      ]
-    },
-    {
-      "block": "B13_I2C",
-      "ref": "C1321",
-      "function": "R012: translator local supply bypass",
-      "Value": "100n",
-      "MPN": "확인 필요: 유효용량·공차 구매품",
-      "Manufacturer": "확인 필요",
-      "Symbol": "Device:C",
-      "Footprint": "Capacitor_SMD:C_0603_1608Metric",
-      "Rating": "16V X7R ±10%",
-      "Population": "FIT",
-      "Note": "U1320 bypass",
-      "Unit_USD": null,
-      "pins": [
-        {
-          "number": "1",
-          "name": "1",
-          "net": "SYS_1V8",
           "type": "passive"
         },
         {
@@ -15463,7 +15327,6 @@
         "C1204.1",
         "C1300.1",
         "C1310.1",
-        "C1320.1",
         "C403.1",
         "C404.1",
         "C406.1",
@@ -15548,9 +15411,7 @@
         "U1200.16",
         "U1300.1",
         "U1300.5",
-        "U1310.7",
-        "U1320.1",
-        "U1320.5",
+        "U1310.8",
         "U400.1",
         "U400.2",
         "U500.10",
@@ -15883,8 +15744,6 @@
         "C1301.2",
         "C1310.2",
         "C1311.2",
-        "C1320.2",
-        "C1321.2",
         "C200.2",
         "C201.2",
         "C202.2",
@@ -16009,7 +15868,6 @@
         "R1300.2",
         "R1304.2",
         "R1320.2",
-        "R1321.2",
         "R202.2",
         "R302.2",
         "R304.2",
@@ -16035,8 +15893,7 @@
         "U1200.9",
         "U1300.3",
         "U1300.4",
-        "U1310.2",
-        "U1320.2",
+        "U1310.4",
         "U200.15",
         "U200.16",
         "U200.17",
@@ -16405,7 +16262,7 @@
       "nodes": [
         "R1311.2",
         "U1100.22",
-        "U1310.8"
+        "U1310.7"
       ],
       "scope": "GLOBAL"
     },
@@ -16414,7 +16271,7 @@
       "nodes": [
         "R1310.2",
         "U1100.23",
-        "U1310.1"
+        "U1310.6"
       ],
       "scope": "GLOBAL"
     },
@@ -16422,7 +16279,7 @@
       "name": "MOS_MCU_SCL_1V8",
       "nodes": [
         "J1310.3",
-        "U1310.5"
+        "U1310.2"
       ],
       "scope": "GLOBAL"
     },
@@ -16430,16 +16287,7 @@
       "name": "MOS_MCU_SDA_1V8",
       "nodes": [
         "J1310.1",
-        "U1310.4"
-      ],
-      "scope": "GLOBAL"
-    },
-    {
-      "name": "MOS_OE_1V8",
-      "nodes": [
-        "R1321.1",
-        "U1310.6",
-        "U1320.4"
+        "U1310.3"
       ],
       "scope": "GLOBAL"
     },
@@ -16448,7 +16296,7 @@
       "nodes": [
         "R1320.1",
         "U1100.38",
-        "U1320.3"
+        "U1310.5"
       ],
       "scope": "GLOBAL"
     },
@@ -16840,14 +16688,12 @@
       "nodes": [
         "#FLG1612.1",
         "C1311.1",
-        "C1321.1",
         "J1400.9",
         "J1612.2",
         "R1312.1",
         "R1313.1",
         "TP1008.1",
-        "U1310.3",
-        "U1320.6",
+        "U1310.1",
         "U900.2"
       ],
       "scope": "GLOBAL"
@@ -18518,7 +18364,6 @@
       "MOS_I2C2_SDA_3V3",
       "MOS_MCU_SCL_1V8",
       "MOS_MCU_SDA_1V8",
-      "MOS_OE_1V8",
       "MOS_OE_REQ",
       "SYS_1V8"
     ],

@@ -529,8 +529,8 @@
         "bus": 2,
         "SCL": "PB10 AF6",
         "SDA": "PB11 AF6",
-        "purpose": "MOSCATO via TCA9406 1.8V",
-        "target_Hz": 1000000
+        "purpose": "MOSCATO via TCA9517A 1.8V",
+        "target_Hz": 400000
       },
       {
         "bus": 3,
@@ -586,7 +586,7 @@
     "Sleep nearly zero means powered DUT consumption near zero, not disabled power and not forced-zero samples.",
     "User-confirmed DUT DIG and VCI capacitance: 2.2uF each; external DUT capacitance, not a board BOM change. CHARGE-based averaging is intended; executable firmware implementation remains unverified.",
     "R012: no DDI RESET output. PA14 is SWCLK/BOOT0; use SWD and Flash boot option bytes. Disable unused UCPD dead-battery functions at startup.",
-    "R012: MOSCATO I2C2 at1MHz is a design target, NOT cable-level qualification. External1.8V master connects to J1312 through J1311; MCU path through J1310; only one master connected.",
+    "MCU I2C2 start 100 kHz, max 400 kHz. DUT direct 1 MHz is a design target, NOT cable-level qualification. External1.8V master connects to J1312 through J1311; MCU path through J1310; only one master connected.",
     "PD0 low until both rails verified. INT PG is not selected rail status. J1311 DUT only. 0x39 MOSCATO."
   ]
 }

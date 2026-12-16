@@ -2,6 +2,11 @@
 <rect width="28144" height="19820" fill="white"/>
 <text x="260.00" y="188.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">10 / MCU + supplies + clock + reset + SWD + service</text>
 <text x="130.00" y="562.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">STM32G0B1CBT6 / GP LQFP48 / 3 independent I2C buses</text>
+<text x="18771.00" y="15267.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">CONTROL   /   sheets</text>
+<text x="18771.00" y="16000.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PB9   RESET_N   &gt;   P06 U1300.2</text>
+<text x="18771.00" y="16740.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PD0   OE_REQ    &gt;   P13 U1310.5</text>
+<text x="18771.00" y="17540.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">PB10 / PB11     &gt;   P13 U1310</text>
+<text x="18771.00" y="18284.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">I2C3            &gt;   P09 U890</text>
 <text x="130.00" y="19500.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU reset remains; DDI RESET removed. No external BOOT0 header. SWD / option-byte Flash boot.</text>
 <text x="130.00" y="19641.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">C1100/4 at pin6; C1101/1110 at pin31; C1103 at VBAT; C1105/6 at VREF+. Placement matters.</text>
 <text x="130.00" y="19782.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">Signals sharing an exact net label are connected. Firmware migration and timing validation required.</text>
@@ -19,7 +24,7 @@
 <text x="10963.00" y="7353.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">36 PA14_BOOT0</text>
 <text x="10963.00" y="7853.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">12 PA1</text>
 <text x="10963.00" y="8330.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">13 PA2</text>
-<text x="10963.00" y="8856.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">14 PA3</text>
+<text x="10963.00" y="8865.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">14 PA3</text>
 <text x="10963.00" y="9365.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">15 PA4</text>
 <text x="10963.00" y="9853.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">16 PA5</text>
 <text x="10963.00" y="10430.00" font-family="Arial,sans-serif" font-size="102" text-anchor="start" dominant-baseline="central" fill="#21364a">19 PB0</text>
@@ -43,7 +48,7 @@
 <text x="15334.00" y="7353.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">25 PB13</text>
 <text x="15334.00" y="7853.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">26 PB14</text>
 <text x="15334.00" y="8330.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">27 PB15</text>
-<text x="15334.00" y="8856.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">28 PA8</text>
+<text x="15334.00" y="8865.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">28 PA8</text>
 <text x="15334.00" y="9365.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">29 PA9</text>
 <text x="15334.00" y="9853.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">32 PA10</text>
 <text x="15334.00" y="10430.00" font-family="Arial,sans-serif" font-size="102" text-anchor="end" dominant-baseline="central" fill="#21364a">33 PA11</text>
@@ -142,8 +147,8 @@
 <polyline points="6792.00,2634.00 7008.00,2634.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="8300.00,2300.00 8300.00,2566.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="8300.00,2900.00 8300.00,2634.00" fill="none" stroke="#923633" stroke-width="6"/>
-<text x="8462.00" y="2510.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">C1110</text>
-<text x="8462.00" y="2660.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">4.7u</text>
+<text x="8453.00" y="2510.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">C1110</text>
+<text x="8453.00" y="2660.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">4.7u</text>
 <polyline points="8192.00,2566.00 8408.00,2566.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="8192.00,2634.00 8408.00,2634.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="1700.00,4500.00 1810.00,4500.00" fill="none" stroke="#923633" stroke-width="6"/>
@@ -330,9 +335,6 @@
 <polyline points="24643.00,13100.00 24642.65,13094.65 24641.60,13089.39 24639.88,13084.31 24637.51,13079.50 24634.53,13075.04 24630.99,13071.01 24626.96,13067.47 24622.50,13064.49 24617.69,13062.12 24612.61,13060.40 24607.35,13059.35 24602.00,13059.00 24596.65,13059.35 24591.39,13060.40 24586.31,13062.12 24581.50,13064.49 24577.04,13067.47 24573.01,13071.01 24569.47,13075.04 24566.49,13079.50 24564.12,13084.31 24562.40,13089.39 24561.35,13094.65 24561.00,13100.00 24561.35,13105.35 24562.40,13110.61 24564.12,13115.69 24566.49,13120.50 24569.47,13124.96 24573.01,13128.99 24577.04,13132.53 24581.50,13135.51 24586.31,13137.88 24591.39,13139.60 24596.65,13140.65 24602.00,13141.00 24607.35,13140.65 24612.61,13139.60 24617.69,13137.88 24622.50,13135.51 24626.96,13132.53 24630.99,13128.99 24634.53,13124.96 24637.51,13120.50 24639.88,13115.69 24641.60,13110.61 24642.65,13105.35 24643.00,13100.00" fill="none" stroke="#923633" stroke-width="6"/>
 <text x="24600.00" y="12794.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">TP1508</text>
 <text x="24600.00" y="12926.00" font-family="Arial,sans-serif" font-size="136" text-anchor="start" dominant-baseline="central" fill="#21364a">USB_GND</text>
-<text x="10200.00" y="2091.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
-<text x="10200.00" y="2691.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
-<text x="10200.00" y="3191.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
 <text x="1300.00" y="1891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
 <text x="2700.00" y="1891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
 <text x="4100.00" y="1891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">CTRL_3V3</text>
@@ -365,11 +367,17 @@
 <polyline points="5500.00,2300.00 5500.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="6900.00,2300.00 6900.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="8300.00,2300.00 8300.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10700.00,2200.00 9500.00,2200.00 9500.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10700.00,2800.00 9500.00,2800.00 9500.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10700.00,3300.00 9500.00,3300.00 9500.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="8300.00,2000.00 9500.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
 <circle cx="4100.0" cy="2000.0" r="12" fill="#923633"/>
+<circle cx="9500.0" cy="2200.0" r="12" fill="#923633"/>
+<circle cx="8300.0" cy="2000.0" r="12" fill="#923633"/>
 <circle cx="5500.0" cy="2000.0" r="12" fill="#923633"/>
 <circle cx="2700.0" cy="2000.0" r="12" fill="#923633"/>
 <circle cx="6900.0" cy="2000.0" r="12" fill="#923633"/>
-<text x="10200.00" y="3691.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">MCU_VREF</text>
+<circle cx="9500.0" cy="2800.0" r="12" fill="#923633"/>
 <text x="2500.00" y="4391.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU_VREF</text>
 <text x="3800.00" y="3891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU_VREF</text>
 <text x="5800.00" y="3891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU_VREF</text>
@@ -383,6 +391,8 @@
 <polyline points="2200.00,4500.00 6700.00,4500.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="3800.00,4200.00 3800.00,4000.00 6700.00,4000.00 6700.00,4500.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="5800.00,4200.00 5800.00,4000.00 6700.00,4000.00 6700.00,4500.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10700.00,3800.00 7600.00,3800.00 7600.00,4000.00 6700.00,4000.00" fill="none" stroke="#923633" stroke-width="6"/>
+<circle cx="6700.0" cy="4000.0" r="12" fill="#923633"/>
 <circle cx="5800.0" cy="4000.0" r="12" fill="#923633"/>
 <polyline points="10700.00,4300.00 10900.00,4300.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="10700.00,4800.00 10900.00,4800.00" fill="none" stroke="#923633" stroke-width="6"/>
@@ -413,7 +423,6 @@
 <polyline points="19200.00,4600.00 19200.00,4300.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="21800.00,4600.00 21800.00,4300.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="24300.00,4600.00 24300.00,4300.00" fill="none" stroke="#923633" stroke-width="6"/>
-<text x="10200.00" y="5191.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">HSE_IN</text>
 <text x="2300.00" y="10291.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">HSE_IN</text>
 <text x="1900.00" y="11491.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">HSE_IN</text>
 <polyline points="10700.00,5300.00 10900.00,5300.00" fill="none" stroke="#923633" stroke-width="6"/>
@@ -422,11 +431,12 @@
 <polyline points="2700.00,10400.00 2300.00,10400.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="1900.00,11800.00 1900.00,11600.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="2700.00,10400.00 1900.00,10400.00 1900.00,11800.00" fill="none" stroke="#923633" stroke-width="6"/>
-<text x="10200.00" y="5691.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">HSE_OUT</text>
+<polyline points="10700.00,5300.00 8100.00,5300.00 8100.00,8800.00 1900.00,8800.00 1900.00,10400.00" fill="none" stroke="#923633" stroke-width="6"/>
+<circle cx="1900.0" cy="10400.0" r="12" fill="#923633"/>
 <text x="7800.00" y="10291.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">HSE_OUT</text>
 <polyline points="10700.00,5800.00 10200.00,5800.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="7300.00,10400.00 7800.00,10400.00" fill="none" stroke="#923633" stroke-width="6"/>
-<text x="10200.00" y="6291.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">MCU_NRST</text>
+<polyline points="10700.00,5800.00 8600.00,5800.00 8600.00,10400.00 7300.00,10400.00" fill="none" stroke="#923633" stroke-width="6"/>
 <text x="1900.00" y="6891.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU_NRST</text>
 <text x="3800.00" y="7091.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU_NRST</text>
 <text x="5800.00" y="7091.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">MCU_NRST</text>
@@ -443,7 +453,9 @@
 <polyline points="1900.00,6800.00 1900.00,7200.00 5800.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="3800.00,7500.00 3800.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
 <polyline points="5800.00,7500.00 5800.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
+<polyline points="10700.00,6400.00 8000.00,6400.00 8000.00,7200.00 5800.00,7200.00" fill="none" stroke="#923633" stroke-width="6"/>
 <circle cx="3800.0" cy="7200.0" r="12" fill="#923633"/>
+<circle cx="5800.0" cy="7200.0" r="12" fill="#923633"/>
 <text x="10200.00" y="6791.00" font-family="Arial,sans-serif" font-size="109" text-anchor="end" dominant-baseline="central" fill="#21364a">SWDIO_MCU</text>
 <text x="8200.00" y="15291.00" font-family="Arial,sans-serif" font-size="109" text-anchor="start" dominant-baseline="central" fill="#21364a">SWDIO_MCU</text>
 <polyline points="10700.00,6900.00 10900.00,6900.00" fill="none" stroke="#923633" stroke-width="6"/>

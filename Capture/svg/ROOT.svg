@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1520.3424mm" height="1527.7592mm" viewBox="0 0 59856 60148">
 <rect width="59856" height="60148" fill="white"/>
-<text x="1000.00" y="500.00" font-family="Arial,sans-serif" font-size="190" text-anchor="start" dominant-baseline="central" fill="#21364a">R014 / 17 functional pages / 12 measurement channels / 452 parts</text>
+<text x="1000.00" y="500.00" font-family="Arial,sans-serif" font-size="190" text-anchor="start" dominant-baseline="central" fill="#21364a">R014 / 17 functional pages / 12 measurement channels / 448 parts</text>
 <text x="1000.00" y="875.00" font-family="Arial,sans-serif" font-size="190" text-anchor="start" dominant-baseline="central" fill="#21364a">Each block opens a connected circuit page. One EDIF import includes all pages.</text>
 <polyline points="1000.00,2000.00 1000.00,3929.00 10142.00,3929.00 10142.00,2000.00 1000.00,2000.00" fill="none" stroke="#923633" stroke-width="6"/>
 <text x="5571.00" y="2249.00" font-family="Arial,sans-serif" font-size="190" text-anchor="middle" dominant-baseline="central" fill="#21364a">P01_INPUT_AUX</text>

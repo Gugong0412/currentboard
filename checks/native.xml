@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>C:\Users\bagpa\OneDrive\Documents\GitHub\currentboard\R2_COMPACT_014_V2\KiCad\DDI_Phase2_2_R2.kicad_sch</source>
-    <date>2026-12-15T19:34:11</date>
+    <source>C:\Users\bagpa\OneDrive\Documents\GitHub\currentboard\R2_COMPACT_014_V4\KiCad\DDI_Phase2_2_R2.kicad_sch</source>
+    <date>2026-12-17T08:42:43</date>
     <tool>Eeschema 10.0.7</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -15464,9 +15464,9 @@
       <value>100n</value>
       <footprint>DDI_Verified:C_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">확인 필요: 유효용량·공차 구매품</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">16V X7R ±10%</field>
+        <field name="MPN">\ud655\uc778 \ud544\uc694: \uc720\ud6a8\uc6a9\ub7c9\u00b7\uacf5\ucc28 \uad6c\ub9e4\ud488</field>
+        <field name="Manufacturer">\ud655\uc778 \ud544\uc694</field>
+        <field name="Rating">16V X7R \u00b110%</field>
         <field name="Population">FIT</field>
         <field name="Note">R012: translator local supply bypass</field>
         <field name="SourceSymbol">Device:C</field>
@@ -15477,9 +15477,9 @@
         <field name="Description"/>
       </fields>
       <libsource lib="DDI_Project" part="Compact_C1310" description=""/>
-      <property name="MPN" value="확인 필요: 유효용량·공차 구매품"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="16V X7R ±10%"/>
+      <property name="MPN" value="\ud655\uc778 \ud544\uc694: \uc720\ud6a8\uc6a9\ub7c9\u00b7\uacf5\ucc28 \uad6c\ub9e4\ud488"/>
+      <property name="Manufacturer" value="\ud655\uc778 \ud544\uc694"/>
+      <property name="Rating" value="16V X7R \u00b110%"/>
       <property name="Population" value="FIT"/>
       <property name="Note" value="R012: translator local supply bypass"/>
       <property name="SourceSymbol" value="Device:C"/>
@@ -15502,9 +15502,9 @@
       <value>100n</value>
       <footprint>DDI_Verified:C_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">확인 필요: 유효용량·공차 구매품</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">16V X7R ±10%</field>
+        <field name="MPN">\ud655\uc778 \ud544\uc694: \uc720\ud6a8\uc6a9\ub7c9\u00b7\uacf5\ucc28 \uad6c\ub9e4\ud488</field>
+        <field name="Manufacturer">\ud655\uc778 \ud544\uc694</field>
+        <field name="Rating">16V X7R \u00b110%</field>
         <field name="Population">FIT</field>
         <field name="Note">R012: translator local supply bypass</field>
         <field name="SourceSymbol">Device:C</field>
@@ -15515,9 +15515,9 @@
         <field name="Description"/>
       </fields>
       <libsource lib="DDI_Project" part="Compact_C1311" description=""/>
-      <property name="MPN" value="확인 필요: 유효용량·공차 구매품"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="16V X7R ±10%"/>
+      <property name="MPN" value="\ud655\uc778 \ud544\uc694: \uc720\ud6a8\uc6a9\ub7c9\u00b7\uacf5\ucc28 \uad6c\ub9e4\ud488"/>
+      <property name="Manufacturer" value="\ud655\uc778 \ud544\uc694"/>
+      <property name="Rating" value="16V X7R \u00b110%"/>
       <property name="Population" value="FIT"/>
       <property name="Note" value="R012: translator local supply bypass"/>
       <property name="SourceSymbol" value="Device:C"/>
@@ -15527,82 +15527,6 @@
       <property name="Sheetfile" value="B13_I2C.kicad_sch"/>
       <sheetpath names="/B13_I2C/" tstamps="/aa1c489d-e9eb-5390-80d2-9b218c57f40f/"/>
       <tstamps>857ee3eb-7802-52aa-af61-ac0b901e0ae5</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="C1320">
-      <value>100n</value>
-      <footprint>DDI_Verified:C_0603_1608Metric</footprint>
-      <fields>
-        <field name="MPN">확인 필요: 유효용량·공차 구매품</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">16V X7R ±10%</field>
-        <field name="Population">FIT</field>
-        <field name="Note">U1320 bypass</field>
-        <field name="SourceSymbol">Device:C</field>
-        <field name="RequestedFootprint">Capacitor_SMD:C_0603_1608Metric</field>
-        <field name="DesignStatus">SCHEMATIC REVIEW - NOT RELEASED</field>
-        <field name="Footprint">DDI_Verified:C_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DDI_Project" part="Compact_C1320" description=""/>
-      <property name="MPN" value="확인 필요: 유효용량·공차 구매품"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="16V X7R ±10%"/>
-      <property name="Population" value="FIT"/>
-      <property name="Note" value="U1320 bypass"/>
-      <property name="SourceSymbol" value="Device:C"/>
-      <property name="RequestedFootprint" value="Capacitor_SMD:C_0603_1608Metric"/>
-      <property name="DesignStatus" value="SCHEMATIC REVIEW - NOT RELEASED"/>
-      <property name="Sheetname" value="B13_I2C"/>
-      <property name="Sheetfile" value="B13_I2C.kicad_sch"/>
-      <sheetpath names="/B13_I2C/" tstamps="/aa1c489d-e9eb-5390-80d2-9b218c57f40f/"/>
-      <tstamps>5e3bfaad-529d-57c6-91b4-91a13d7d3fcc</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="C1321">
-      <value>100n</value>
-      <footprint>DDI_Verified:C_0603_1608Metric</footprint>
-      <fields>
-        <field name="MPN">확인 필요: 유효용량·공차 구매품</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">16V X7R ±10%</field>
-        <field name="Population">FIT</field>
-        <field name="Note">U1320 bypass</field>
-        <field name="SourceSymbol">Device:C</field>
-        <field name="RequestedFootprint">Capacitor_SMD:C_0603_1608Metric</field>
-        <field name="DesignStatus">SCHEMATIC REVIEW - NOT RELEASED</field>
-        <field name="Footprint">DDI_Verified:C_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DDI_Project" part="Compact_C1321" description=""/>
-      <property name="MPN" value="확인 필요: 유효용량·공차 구매품"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="16V X7R ±10%"/>
-      <property name="Population" value="FIT"/>
-      <property name="Note" value="U1320 bypass"/>
-      <property name="SourceSymbol" value="Device:C"/>
-      <property name="RequestedFootprint" value="Capacitor_SMD:C_0603_1608Metric"/>
-      <property name="DesignStatus" value="SCHEMATIC REVIEW - NOT RELEASED"/>
-      <property name="Sheetname" value="B13_I2C"/>
-      <property name="Sheetfile" value="B13_I2C.kicad_sch"/>
-      <sheetpath names="/B13_I2C/" tstamps="/aa1c489d-e9eb-5390-80d2-9b218c57f40f/"/>
-      <tstamps>c8f5b87c-fb38-5a30-a3ea-597e897539d2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -15734,8 +15658,8 @@
       <footprint>DDI_Verified:R_0603_1608Metric</footprint>
       <fields>
         <field name="MPN">TBD 4.7k 0603</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">1%, ≥0.1W, ≥50V</field>
+        <field name="Manufacturer">\ud655\uc778 \ud544\uc694</field>
+        <field name="Rating">1%, \u22650.1W, \u226550V</field>
         <field name="Population">FIT</field>
         <field name="Note">MCU I2C2 pullup</field>
         <field name="SourceSymbol">Device:R</field>
@@ -15747,8 +15671,8 @@
       </fields>
       <libsource lib="DDI_Project" part="Compact_R1310" description=""/>
       <property name="MPN" value="TBD 4.7k 0603"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="1%, ≥0.1W, ≥50V"/>
+      <property name="Manufacturer" value="\ud655\uc778 \ud544\uc694"/>
+      <property name="Rating" value="1%, \u22650.1W, \u226550V"/>
       <property name="Population" value="FIT"/>
       <property name="Note" value="MCU I2C2 pullup"/>
       <property name="SourceSymbol" value="Device:R"/>
@@ -15772,8 +15696,8 @@
       <footprint>DDI_Verified:R_0603_1608Metric</footprint>
       <fields>
         <field name="MPN">TBD 4.7k 0603</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">1%, ≥0.1W, ≥50V</field>
+        <field name="Manufacturer">\ud655\uc778 \ud544\uc694</field>
+        <field name="Rating">1%, \u22650.1W, \u226550V</field>
         <field name="Population">FIT</field>
         <field name="Note">MCU I2C2 pullup</field>
         <field name="SourceSymbol">Device:R</field>
@@ -15785,8 +15709,8 @@
       </fields>
       <libsource lib="DDI_Project" part="Compact_R1311" description=""/>
       <property name="MPN" value="TBD 4.7k 0603"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="1%, ≥0.1W, ≥50V"/>
+      <property name="Manufacturer" value="\ud655\uc778 \ud544\uc694"/>
+      <property name="Rating" value="1%, \u22650.1W, \u226550V"/>
       <property name="Population" value="FIT"/>
       <property name="Note" value="MCU I2C2 pullup"/>
       <property name="SourceSymbol" value="Device:R"/>
@@ -15809,9 +15733,9 @@
       <value>2.2k [DNP]</value>
       <footprint>DDI_Verified:R_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">확인 필요: 지정값·정격 구매품</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">1%, ≥0.1W, ≥50V</field>
+        <field name="MPN">\ud655\uc778 \ud544\uc694: \uc9c0\uc815\uac12\u00b7\uc815\uaca9 \uad6c\ub9e4\ud488</field>
+        <field name="Manufacturer">\ud655\uc778 \ud544\uc694</field>
+        <field name="Rating">1%, \u22650.1W, \u226550V</field>
         <field name="Population">DNP</field>
         <field name="Note">Use fitted 1k on MOSCATO</field>
         <field name="SourceSymbol">Device:R</field>
@@ -15822,9 +15746,9 @@
         <field name="Description"/>
       </fields>
       <libsource lib="DDI_Project" part="Compact_R1312" description=""/>
-      <property name="MPN" value="확인 필요: 지정값·정격 구매품"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="1%, ≥0.1W, ≥50V"/>
+      <property name="MPN" value="\ud655\uc778 \ud544\uc694: \uc9c0\uc815\uac12\u00b7\uc815\uaca9 \uad6c\ub9e4\ud488"/>
+      <property name="Manufacturer" value="\ud655\uc778 \ud544\uc694"/>
+      <property name="Rating" value="1%, \u22650.1W, \u226550V"/>
       <property name="Population" value="DNP"/>
       <property name="Note" value="Use fitted 1k on MOSCATO"/>
       <property name="SourceSymbol" value="Device:R"/>
@@ -15848,9 +15772,9 @@
       <value>2.2k [DNP]</value>
       <footprint>DDI_Verified:R_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">확인 필요: 지정값·정격 구매품</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">1%, ≥0.1W, ≥50V</field>
+        <field name="MPN">\ud655\uc778 \ud544\uc694: \uc9c0\uc815\uac12\u00b7\uc815\uaca9 \uad6c\ub9e4\ud488</field>
+        <field name="Manufacturer">\ud655\uc778 \ud544\uc694</field>
+        <field name="Rating">1%, \u22650.1W, \u226550V</field>
         <field name="Population">DNP</field>
         <field name="Note">Use fitted 1k on MOSCATO</field>
         <field name="SourceSymbol">Device:R</field>
@@ -15861,9 +15785,9 @@
         <field name="Description"/>
       </fields>
       <libsource lib="DDI_Project" part="Compact_R1313" description=""/>
-      <property name="MPN" value="확인 필요: 지정값·정격 구매품"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="1%, ≥0.1W, ≥50V"/>
+      <property name="MPN" value="\ud655\uc778 \ud544\uc694: \uc9c0\uc815\uac12\u00b7\uc815\uaca9 \uad6c\ub9e4\ud488"/>
+      <property name="Manufacturer" value="\ud655\uc778 \ud544\uc694"/>
+      <property name="Rating" value="1%, \u22650.1W, \u226550V"/>
       <property name="Population" value="DNP"/>
       <property name="Note" value="Use fitted 1k on MOSCATO"/>
       <property name="SourceSymbol" value="Device:R"/>
@@ -15884,27 +15808,27 @@
       </units>
     </comp>
     <comp ref="R1320">
-      <value>10k</value>
-      <footprint>DDI_Verified:R_0603_1608Metric</footprint>
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">TBD 0603 10k</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">1%, ≥0.1W, ≥50V</field>
+        <field name="MPN">TBD 4.7k 0603</field>
+        <field name="Manufacturer">\ud655\uc778 \ud544\uc694</field>
+        <field name="Rating">1%, \u22650.1W, \u226550V</field>
         <field name="Population">FIT</field>
-        <field name="Note">R014 bias / MOS_OE_REQ to GND</field>
+        <field name="Note">EN default low / MOS_OE_REQ to GND</field>
         <field name="SourceSymbol">Device:R</field>
         <field name="RequestedFootprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="DesignStatus">SCHEMATIC REVIEW - NOT RELEASED</field>
-        <field name="Footprint">DDI_Verified:R_0603_1608Metric</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="DDI_Project" part="Compact_R1320" description=""/>
-      <property name="MPN" value="TBD 0603 10k"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="1%, ≥0.1W, ≥50V"/>
+      <property name="MPN" value="TBD 4.7k 0603"/>
+      <property name="Manufacturer" value="\ud655\uc778 \ud544\uc694"/>
+      <property name="Rating" value="1%, \u22650.1W, \u226550V"/>
       <property name="Population" value="FIT"/>
-      <property name="Note" value="R014 bias / MOS_OE_REQ to GND"/>
+      <property name="Note" value="EN default low / MOS_OE_REQ to GND"/>
       <property name="SourceSymbol" value="Device:R"/>
       <property name="RequestedFootprint" value="Resistor_SMD:R_0603_1608Metric"/>
       <property name="DesignStatus" value="SCHEMATIC REVIEW - NOT RELEASED"/>
@@ -15921,51 +15845,13 @@
         </unit>
       </units>
     </comp>
-    <comp ref="R1321">
-      <value>10k</value>
-      <footprint>DDI_Verified:R_0603_1608Metric</footprint>
-      <fields>
-        <field name="MPN">TBD 0603 10k</field>
-        <field name="Manufacturer">확인 필요</field>
-        <field name="Rating">1%, ≥0.1W, ≥50V</field>
-        <field name="Population">FIT</field>
-        <field name="Note">R014 bias / MOS_OE_1V8 to GND</field>
-        <field name="SourceSymbol">Device:R</field>
-        <field name="RequestedFootprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="DesignStatus">SCHEMATIC REVIEW - NOT RELEASED</field>
-        <field name="Footprint">DDI_Verified:R_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DDI_Project" part="Compact_R1321" description=""/>
-      <property name="MPN" value="TBD 0603 10k"/>
-      <property name="Manufacturer" value="확인 필요"/>
-      <property name="Rating" value="1%, ≥0.1W, ≥50V"/>
-      <property name="Population" value="FIT"/>
-      <property name="Note" value="R014 bias / MOS_OE_1V8 to GND"/>
-      <property name="SourceSymbol" value="Device:R"/>
-      <property name="RequestedFootprint" value="Resistor_SMD:R_0603_1608Metric"/>
-      <property name="DesignStatus" value="SCHEMATIC REVIEW - NOT RELEASED"/>
-      <property name="Sheetname" value="B13_I2C"/>
-      <property name="Sheetfile" value="B13_I2C.kicad_sch"/>
-      <sheetpath names="/B13_I2C/" tstamps="/aa1c489d-e9eb-5390-80d2-9b218c57f40f/"/>
-      <tstamps>b2581768-7531-57ce-a694-7ae634d7c6b2</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="TP1310">
       <value>MOS_DUT_SDA_1V8</value>
       <footprint>DDI_Verified:TestPoint_Pad_D1.5mm</footprint>
       <fields>
         <field name="MPN">N/A</field>
         <field name="Manufacturer">N/A</field>
-        <field name="Rating">패드</field>
+        <field name="Rating">\ud328\ub4dc</field>
         <field name="Population">VIRTUAL</field>
         <field name="Note">DUT master probe on J1311</field>
         <field name="SourceSymbol">Connector:TestPoint</field>
@@ -15978,7 +15864,7 @@
       <libsource lib="DDI_Project" part="Compact_TP1310" description=""/>
       <property name="MPN" value="N/A"/>
       <property name="Manufacturer" value="N/A"/>
-      <property name="Rating" value="패드"/>
+      <property name="Rating" value="\ud328\ub4dc"/>
       <property name="Population" value="VIRTUAL"/>
       <property name="Note" value="DUT master probe on J1311"/>
       <property name="SourceSymbol" value="Connector:TestPoint"/>
@@ -16002,7 +15888,7 @@
       <fields>
         <field name="MPN">N/A</field>
         <field name="Manufacturer">N/A</field>
-        <field name="Rating">패드</field>
+        <field name="Rating">\ud328\ub4dc</field>
         <field name="Population">VIRTUAL</field>
         <field name="Note">DUT master probe on J1311</field>
         <field name="SourceSymbol">Connector:TestPoint</field>
@@ -16015,7 +15901,7 @@
       <libsource lib="DDI_Project" part="Compact_TP1311" description=""/>
       <property name="MPN" value="N/A"/>
       <property name="Manufacturer" value="N/A"/>
-      <property name="Rating" value="패드"/>
+      <property name="Rating" value="\ud328\ub4dc"/>
       <property name="Population" value="VIRTUAL"/>
       <property name="Note" value="DUT master probe on J1311"/>
       <property name="SourceSymbol" value="Connector:TestPoint"/>
@@ -16034,28 +15920,28 @@
       </units>
     </comp>
     <comp ref="U1310">
-      <value>TCA9406DCUR</value>
-      <footprint>DDI_Verified:VSSOP-8_2.3x2mm_P0.5mm</footprint>
-      <datasheet>https://www.ti.com/lit/ds/symlink/tca9406.pdf</datasheet>
+      <value>TCA9517ADGKR</value>
+      <footprint>DDI_Verified:VSSOP-8_3x3mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tca9517a.pdf</datasheet>
       <fields>
-        <field name="MPN">TCA9406DCUR</field>
+        <field name="MPN">TCA9517ADGKR</field>
         <field name="Manufacturer">Texas Instruments</field>
-        <field name="Rating">SCPS221G DCU8 pinout; I2C Fm+1MHz target; no direct3.3V to MOSCATO</field>
+        <field name="Rating">DGK8 / MCU 400 kHz max</field>
         <field name="Population">FIT</field>
-        <field name="Note">R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.</field>
+        <field name="Note">PD0 drives EN directly. J1310 to J1312 only in MCU mode.</field>
         <field name="SourceSymbol">Project:U1310</field>
         <field name="RequestedFootprint">Package_SO:VSSOP-8_2.3x2mm_P0.5mm</field>
         <field name="DesignStatus">SCHEMATIC REVIEW - NOT RELEASED</field>
-        <field name="Footprint">DDI_Verified:VSSOP-8_2.3x2mm_P0.5mm</field>
-        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tca9406.pdf</field>
+        <field name="Footprint">DDI_Verified:VSSOP-8_3x3mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tca9517a.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="DDI_Project" part="Compact_U1310" description=""/>
-      <property name="MPN" value="TCA9406DCUR"/>
+      <property name="MPN" value="TCA9517ADGKR"/>
       <property name="Manufacturer" value="Texas Instruments"/>
-      <property name="Rating" value="SCPS221G DCU8 pinout; I2C Fm+1MHz target; no direct3.3V to MOSCATO"/>
+      <property name="Rating" value="DGK8 / MCU 400 kHz max"/>
       <property name="Population" value="FIT"/>
-      <property name="Note" value="R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only."/>
+      <property name="Note" value="PD0 drives EN directly. J1310 to J1312 only in MCU mode."/>
       <property name="SourceSymbol" value="Project:U1310"/>
       <property name="RequestedFootprint" value="Package_SO:VSSOP-8_2.3x2mm_P0.5mm"/>
       <property name="DesignStatus" value="SCHEMATIC REVIEW - NOT RELEASED"/>
@@ -16066,57 +15952,14 @@
       <units>
         <unit name="A">
           <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-            <pin num="3"/>
-            <pin num="4"/>
-            <pin num="5"/>
             <pin num="6"/>
-            <pin num="7"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="5"/>
             <pin num="8"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="U1320">
-      <value>SN74AXC1T45DCKR</value>
-      <footprint>DDI_Verified:SOT-363_SC-70-6</footprint>
-      <datasheet>https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf</datasheet>
-      <fields>
-        <field name="MPN">SN74AXC1T45DCKR</field>
-        <field name="Manufacturer">Texas Instruments</field>
-        <field name="Rating">R014 review</field>
-        <field name="Population">FIT</field>
-        <field name="Note">Check PCB land pattern before release</field>
-        <field name="SourceSymbol">DDI_Project:U1320_R014</field>
-        <field name="RequestedFootprint">DDI_Verified:SOT-363_SC-70-6</field>
-        <field name="DesignStatus">SCHEMATIC REVIEW - NOT RELEASED</field>
-        <field name="Footprint">DDI_Verified:SOT-363_SC-70-6</field>
-        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf</field>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DDI_Project" part="Compact_U1320" description=""/>
-      <property name="MPN" value="SN74AXC1T45DCKR"/>
-      <property name="Manufacturer" value="Texas Instruments"/>
-      <property name="Rating" value="R014 review"/>
-      <property name="Population" value="FIT"/>
-      <property name="Note" value="Check PCB land pattern before release"/>
-      <property name="SourceSymbol" value="DDI_Project:U1320_R014"/>
-      <property name="RequestedFootprint" value="DDI_Verified:SOT-363_SC-70-6"/>
-      <property name="DesignStatus" value="SCHEMATIC REVIEW - NOT RELEASED"/>
-      <property name="Sheetname" value="B13_I2C"/>
-      <property name="Sheetfile" value="B13_I2C.kicad_sch"/>
-      <sheetpath names="/B13_I2C/" tstamps="/aa1c489d-e9eb-5390-80d2-9b218c57f40f/"/>
-      <tstamps>392ef557-6d03-5527-9589-cf57c2337359</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-            <pin num="3"/>
-            <pin num="4"/>
-            <pin num="5"/>
-            <pin num="6"/>
+            <pin num="7"/>
           </pins>
         </unit>
       </units>
@@ -18726,32 +18569,6 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="DDI_Project" part="Compact_C1320">
-      <fields>
-        <field name="Reference">C</field>
-        <field name="Value">C</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="passive"/>
-        <pin num="2" name="2" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="DDI_Project" part="Compact_C1321">
-      <fields>
-        <field name="Reference">C</field>
-        <field name="Value">C</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="passive"/>
-        <pin num="2" name="2" type="passive"/>
-      </pins>
-    </libpart>
     <libpart lib="DDI_Project" part="Compact_C200">
       <fields>
         <field name="Reference">C</field>
@@ -21118,20 +20935,7 @@
     <libpart lib="DDI_Project" part="Compact_R1320">
       <fields>
         <field name="Reference">R</field>
-        <field name="Value">R</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="passive"/>
-        <pin num="2" name="2" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="DDI_Project" part="Compact_R1321">
-      <fields>
-        <field name="Reference">R</field>
-        <field name="Value">R</field>
+        <field name="Value">4.7k</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -23954,37 +23758,20 @@
     <libpart lib="DDI_Project" part="Compact_U1310">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">TCA9406DCUR</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="SDA_B" type="bidirectional"/>
-        <pin num="2" name="GND" type="power_in"/>
-        <pin num="3" name="VCCA" type="power_in"/>
-        <pin num="4" name="SDA_A" type="bidirectional"/>
-        <pin num="5" name="SCL_A" type="bidirectional"/>
-        <pin num="6" name="OE" type="input"/>
-        <pin num="7" name="VCCB" type="power_in"/>
-        <pin num="8" name="SCL_B" type="bidirectional"/>
-      </pins>
-    </libpart>
-    <libpart lib="DDI_Project" part="Compact_U1320">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">SN74AXC1T45DCKR</field>
+        <field name="Value">TCA9517ADGKR</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
         <pin num="1" name="VCCA" type="power_in"/>
-        <pin num="2" name="GND" type="power_in"/>
-        <pin num="3" name="A" type="input"/>
-        <pin num="4" name="B" type="output"/>
-        <pin num="5" name="DIR" type="input"/>
-        <pin num="6" name="VCCB" type="power_in"/>
+        <pin num="2" name="SCLA" type="bidirectional"/>
+        <pin num="3" name="SDAA" type="bidirectional"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="SDAB" type="bidirectional"/>
+        <pin num="7" name="SCLB" type="bidirectional"/>
+        <pin num="8" name="VCCB" type="power_in"/>
       </pins>
     </libpart>
     <libpart lib="DDI_Project" part="Compact_U200">
@@ -25010,7 +24797,6 @@
       <node ref="C1204" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C1300" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C1310" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="C1320" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C403" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C404" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C406" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -25095,9 +24881,7 @@
       <node ref="U1200" pin="16" pinfunction="VBUS2_16" pintype="power_in"/>
       <node ref="U1300" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
       <node ref="U1300" pin="5" pinfunction="DIR_5" pintype="input"/>
-      <node ref="U1310" pin="7" pinfunction="VCCB_7" pintype="power_in"/>
-      <node ref="U1320" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
-      <node ref="U1320" pin="5" pinfunction="DIR_5" pintype="input"/>
+      <node ref="U1310" pin="8" pinfunction="VCCB_8" pintype="power_in"/>
       <node ref="U400" pin="1" pinfunction="OUT_1" pintype="power_out"/>
       <node ref="U400" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="U500" pin="10" pinfunction="IN_10" pintype="passive"/>
@@ -25295,8 +25079,6 @@
       <node ref="C1301" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="C1310" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="C1311" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="C1320" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="C1321" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="C200" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="C201" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="C202" pin="2" pinfunction="2_2" pintype="passive"/>
@@ -25421,7 +25203,6 @@
       <node ref="R1300" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R1304" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R1320" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="R1321" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R202" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R302" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R304" pin="2" pinfunction="2_2" pintype="passive"/>
@@ -25447,8 +25228,7 @@
       <node ref="U1200" pin="9" pinfunction="GND2_9" pintype="power_in"/>
       <node ref="U1300" pin="3" pinfunction="A2_3" pintype="input"/>
       <node ref="U1300" pin="4" pinfunction="GND_4" pintype="power_in"/>
-      <node ref="U1310" pin="2" pinfunction="GND_2" pintype="power_in"/>
-      <node ref="U1320" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U1310" pin="4" pinfunction="GND_4" pintype="power_in"/>
       <node ref="U200" pin="15" pinfunction="PGND_15" pintype="passive"/>
       <node ref="U200" pin="16" pinfunction="PGND_16" pintype="passive"/>
       <node ref="U200" pin="17" pinfunction="EP_GND_17" pintype="passive"/>
@@ -25701,165 +25481,160 @@
     <net code="127" name="MOS_I2C2_SCL_3V3" class="Default">
       <node ref="R1311" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U1100" pin="22" pinfunction="PB10_22" pintype="bidirectional"/>
-      <node ref="U1310" pin="8" pinfunction="SCL_B_8" pintype="bidirectional"/>
+      <node ref="U1310" pin="7" pinfunction="SCLB_7" pintype="bidirectional"/>
     </net>
     <net code="128" name="MOS_I2C2_SDA_3V3" class="Default">
       <node ref="R1310" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U1100" pin="23" pinfunction="PB11_23" pintype="bidirectional"/>
-      <node ref="U1310" pin="1" pinfunction="SDA_B_1" pintype="bidirectional"/>
+      <node ref="U1310" pin="6" pinfunction="SDAB_6" pintype="bidirectional"/>
     </net>
     <net code="129" name="MOS_MCU_SCL_1V8" class="Default">
       <node ref="J1310" pin="3" pinfunction="SCL_3" pintype="passive"/>
-      <node ref="U1310" pin="5" pinfunction="SCL_A_5" pintype="bidirectional"/>
+      <node ref="U1310" pin="2" pinfunction="SCLA_2" pintype="bidirectional"/>
     </net>
     <net code="130" name="MOS_MCU_SDA_1V8" class="Default">
       <node ref="J1310" pin="1" pinfunction="SDA_1" pintype="passive"/>
-      <node ref="U1310" pin="4" pinfunction="SDA_A_4" pintype="bidirectional"/>
+      <node ref="U1310" pin="3" pinfunction="SDAA_3" pintype="bidirectional"/>
     </net>
-    <net code="131" name="MOS_OE_1V8" class="Default">
-      <node ref="R1321" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U1310" pin="6" pinfunction="OE_6" pintype="input"/>
-      <node ref="U1320" pin="4" pinfunction="B_4" pintype="output"/>
-    </net>
-    <net code="132" name="MOS_OE_REQ" class="Default">
+    <net code="131" name="MOS_OE_REQ" class="Default">
       <node ref="R1320" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="38" pinfunction="PD0_38" pintype="bidirectional"/>
-      <node ref="U1320" pin="3" pinfunction="A_3" pintype="input"/>
+      <node ref="U1310" pin="5" pinfunction="EN_5" pintype="input"/>
     </net>
-    <net code="133" name="MOS_RESET_B" class="Default">
+    <net code="132" name="MOS_RESET_B" class="Default">
       <node ref="R1302" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1300" pin="7" pinfunction="B1_7" pintype="output"/>
     </net>
-    <net code="134" name="MOS_RESET_N_3V3" class="Default">
+    <net code="133" name="MOS_RESET_N_3V3" class="Default">
       <node ref="R1300" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1503" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="48" pinfunction="PB9_48" pintype="bidirectional"/>
       <node ref="U1300" pin="2" pinfunction="A1_2" pintype="input"/>
     </net>
-    <net code="135" name="MOS_VDDEL" class="Default">
+    <net code="134" name="MOS_VDDEL" class="Default">
       <node ref="J1610" pin="1" pinfunction="INT_1" pintype="passive"/>
       <node ref="U900" pin="13" pinfunction="VDDEL_13" pintype="power_out"/>
     </net>
-    <net code="136" name="MOS_VGH1" class="Default">
+    <net code="135" name="MOS_VGH1" class="Default">
       <node ref="J1605" pin="1" pinfunction="INT_1" pintype="passive"/>
       <node ref="U900" pin="8" pinfunction="VGH1_8" pintype="power_out"/>
     </net>
-    <net code="137" name="MOS_VGH2" class="Default">
+    <net code="136" name="MOS_VGH2" class="Default">
       <node ref="J1606" pin="1" pinfunction="INT_1" pintype="passive"/>
       <node ref="U900" pin="9" pinfunction="VGH2_9" pintype="power_out"/>
     </net>
-    <net code="138" name="MOS_VGL1" class="Default">
+    <net code="137" name="MOS_VGL1" class="Default">
       <node ref="J1607" pin="1" pinfunction="INT_1" pintype="passive"/>
       <node ref="U900" pin="10" pinfunction="VGL1_10" pintype="power_out"/>
     </net>
-    <net code="139" name="MOS_VGL2" class="Default">
+    <net code="138" name="MOS_VGL2" class="Default">
       <node ref="J1608" pin="1" pinfunction="INT_1" pintype="passive"/>
       <node ref="U900" pin="11" pinfunction="VGL2_11" pintype="power_out"/>
     </net>
-    <net code="140" name="MOS_VGL3" class="Default">
+    <net code="139" name="MOS_VGL3" class="Default">
       <node ref="J1609" pin="1" pinfunction="INT_1" pintype="passive"/>
       <node ref="U900" pin="12" pinfunction="VGL3_12" pintype="power_out"/>
     </net>
-    <net code="141" name="MOS_VSSEL" class="Default">
+    <net code="140" name="MOS_VSSEL" class="Default">
       <node ref="J1611" pin="1" pinfunction="INT_1" pintype="passive"/>
       <node ref="U900" pin="14" pinfunction="VSSEL_14" pintype="power_out"/>
     </net>
-    <net code="142" name="MUX0_SCL" class="Default">
+    <net code="141" name="MUX0_SCL" class="Default">
       <node ref="R831" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U830" pin="6" pinfunction="SCL1_6" pintype="input"/>
       <node ref="U890" pin="6" pinfunction="SC0_6" pintype="bidirectional"/>
     </net>
-    <net code="143" name="MUX0_SDA" class="Default">
+    <net code="142" name="MUX0_SDA" class="Default">
       <node ref="R830" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U830" pin="5" pinfunction="SDA1_5" pintype="bidirectional"/>
       <node ref="U890" pin="5" pinfunction="SD0_5" pintype="bidirectional"/>
     </net>
-    <net code="144" name="MUX1_SCL" class="Default">
+    <net code="143" name="MUX1_SCL" class="Default">
       <node ref="R881" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U880" pin="6" pinfunction="SCL1_6" pintype="input"/>
       <node ref="U890" pin="10" pinfunction="SC1_10" pintype="bidirectional"/>
     </net>
-    <net code="145" name="MUX1_SDA" class="Default">
+    <net code="144" name="MUX1_SDA" class="Default">
       <node ref="R880" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U880" pin="5" pinfunction="SDA1_5" pintype="bidirectional"/>
       <node ref="U890" pin="9" pinfunction="SD1_9" pintype="bidirectional"/>
     </net>
-    <net code="146" name="MUX_INT0_N" class="Default">
+    <net code="145" name="MUX_INT0_N" class="Default">
       <node ref="R891" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U890" pin="4" pinfunction="INT0_N_4" pintype="input"/>
     </net>
-    <net code="147" name="MUX_INT1_N" class="Default">
+    <net code="146" name="MUX_INT1_N" class="Default">
       <node ref="R892" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U890" pin="8" pinfunction="INT1_N_8" pintype="input"/>
     </net>
-    <net code="148" name="MUX_INT_N" class="Default">
+    <net code="147" name="MUX_INT_N" class="Default">
       <node ref="R893" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U890" pin="11" pinfunction="INT_N_11" pintype="open_collector"/>
     </net>
-    <net code="149" name="MUX_RST_N" class="Default">
+    <net code="148" name="MUX_RST_N" class="Default">
       <node ref="R890" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP890" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U890" pin="3" pinfunction="RESET_N_3" pintype="input"/>
     </net>
-    <net code="150" name="PG_AUX_5V" class="Default">
+    <net code="149" name="PG_AUX_5V" class="Default">
       <node ref="R203" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1041" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="2" pinfunction="PC14_2" pintype="bidirectional"/>
       <node ref="U200" pin="4" pinfunction="PG_4" pintype="open_collector"/>
     </net>
-    <net code="151" name="PG_CTRL_3V3" class="Default">
+    <net code="150" name="PG_CTRL_3V3" class="Default">
       <node ref="R404" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1043" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="1" pinfunction="PC13_1" pintype="bidirectional"/>
       <node ref="U400" pin="5" pinfunction="PG_5" pintype="open_collector"/>
     </net>
-    <net code="152" name="PG_F1_3V3" class="Default">
+    <net code="151" name="PG_F1_3V3" class="Default">
       <node ref="R810" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1049" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U810" pin="3" pinfunction="PG_3" pintype="open_collector"/>
     </net>
-    <net code="153" name="PG_F2_3V3" class="Default">
+    <net code="152" name="PG_F2_3V3" class="Default">
       <node ref="R860" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1075" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U860" pin="3" pinfunction="PG_3" pintype="open_collector"/>
     </net>
-    <net code="154" name="PG_SYS_1V8" class="Default">
+    <net code="153" name="PG_SYS_1V8" class="Default">
       <node ref="R624" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1048" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="28" pinfunction="PA8_28" pintype="bidirectional"/>
       <node ref="U620" pin="5" pinfunction="PG_5" pintype="open_collector"/>
     </net>
-    <net code="155" name="PG_VBAT" class="Default">
+    <net code="154" name="PG_VBAT" class="Default">
       <node ref="R303" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1042" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="21" pinfunction="PB2_21" pintype="bidirectional"/>
       <node ref="U300" pin="4" pinfunction="PG_4" pintype="open_collector"/>
     </net>
-    <net code="156" name="PG_VCI" class="Default">
+    <net code="155" name="PG_VCI" class="Default">
       <node ref="R544" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1046" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="26" pinfunction="PB14_26" pintype="bidirectional"/>
       <node ref="U540" pin="5" pinfunction="PG_5" pintype="open_collector"/>
     </net>
-    <net code="157" name="PG_VDDI" class="Default">
+    <net code="156" name="PG_VDDI" class="Default">
       <node ref="R524" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1045" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="25" pinfunction="PB13_25" pintype="bidirectional"/>
       <node ref="U520" pin="5" pinfunction="PG_5" pintype="open_collector"/>
     </net>
-    <net code="158" name="PG_VDDIO1V2" class="Default">
+    <net code="157" name="PG_VDDIO1V2" class="Default">
       <node ref="R604" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1047" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="27" pinfunction="PB15_27" pintype="bidirectional"/>
       <node ref="U600" pin="5" pinfunction="PG_5" pintype="open_collector"/>
     </net>
-    <net code="159" name="PG_VDDI_DIG" class="Default">
+    <net code="158" name="PG_VDDI_DIG" class="Default">
       <node ref="R504" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1044" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="24" pinfunction="PB12_24" pintype="bidirectional"/>
       <node ref="U500" pin="5" pinfunction="PG_5" pintype="open_collector"/>
     </net>
-    <net code="160" name="PP1V2_INT" class="Default">
+    <net code="159" name="PP1V2_INT" class="Default">
       <node ref="C603" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C604" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C606" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -25868,7 +25643,7 @@
       <node ref="U600" pin="1" pinfunction="OUT_1" pintype="power_out"/>
       <node ref="U600" pin="2" pinfunction="OUT_2" pintype="passive"/>
     </net>
-    <net code="161" name="PP1V8_INT" class="Default">
+    <net code="160" name="PP1V8_INT" class="Default">
       <node ref="C623" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C624" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C626" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -25877,13 +25652,13 @@
       <node ref="U620" pin="1" pinfunction="OUT_1" pintype="power_out"/>
       <node ref="U620" pin="2" pinfunction="OUT_2" pintype="passive"/>
     </net>
-    <net code="162" name="PWR_FLT_N" class="Default">
+    <net code="161" name="PWR_FLT_N" class="Default">
       <node ref="R104" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="TP1040" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U100" pin="14" pinfunction="FLT_14" pintype="open_collector"/>
       <node ref="U1100" pin="3" pinfunction="PC15_3" pintype="bidirectional"/>
     </net>
-    <net code="163" name="PWR_RTN" class="Default">
+    <net code="162" name="PWR_RTN" class="Default">
       <node ref="C101" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R102" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R103" pin="2" pinfunction="2_2" pintype="passive"/>
@@ -25892,7 +25667,7 @@
       <node ref="U100" pin="6" pinfunction="MODE_6" pintype="input"/>
       <node ref="U100" pin="8" pinfunction="RTN_8" pintype="power_in"/>
     </net>
-    <net code="164" name="RAW_5V_F1" class="Default">
+    <net code="163" name="RAW_5V_F1" class="Default">
       <node ref="C810" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C811" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R800" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -25901,7 +25676,7 @@
       <node ref="U810" pin="5" pinfunction="EN_5" pintype="input"/>
       <node ref="U810" pin="8" pinfunction="IN_8" pintype="power_in"/>
     </net>
-    <net code="165" name="RAW_5V_F2" class="Default">
+    <net code="164" name="RAW_5V_F2" class="Default">
       <node ref="C860" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C861" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R850" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -25910,61 +25685,59 @@
       <node ref="U860" pin="5" pinfunction="EN_5" pintype="input"/>
       <node ref="U860" pin="8" pinfunction="IN_8" pintype="power_in"/>
     </net>
-    <net code="166" name="SWCLK" class="Default">
+    <net code="165" name="SWCLK" class="Default">
       <node ref="J1100" pin="4" pinfunction="SWCLK_4" pintype="passive"/>
       <node ref="R1105" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="167" name="SWCLK_MCU" class="Default">
+    <net code="166" name="SWCLK_MCU" class="Default">
       <node ref="R1105" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U1100" pin="36" pinfunction="PA14_BOOT0_36" pintype="bidirectional"/>
     </net>
-    <net code="168" name="SWDIO" class="Default">
+    <net code="167" name="SWDIO" class="Default">
       <node ref="J1100" pin="2" pinfunction="SWDIO_2" pintype="passive"/>
       <node ref="R1104" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="169" name="SWDIO_MCU" class="Default">
+    <net code="168" name="SWDIO_MCU" class="Default">
       <node ref="R1104" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U1100" pin="35" pinfunction="PA13_35" pintype="bidirectional"/>
     </net>
-    <net code="170" name="SYS_1V8" class="Default">
+    <net code="169" name="SYS_1V8" class="Default">
       <node ref="C1311" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="C1321" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="J1400" pin="9" pinfunction="SYS_1V8_9" pintype="passive"/>
       <node ref="J1612" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="R1312" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R1313" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1008" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U1310" pin="3" pinfunction="VCCA_3" pintype="power_in"/>
-      <node ref="U1320" pin="6" pinfunction="VCCB_6" pintype="power_in"/>
+      <node ref="U1310" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
       <node ref="U900" pin="2" pinfunction="PP1V8_2" pintype="power_in"/>
     </net>
-    <net code="171" name="USB_ATTACH_3V3" class="Default">
+    <net code="170" name="USB_ATTACH_3V3" class="Default">
       <node ref="R1207" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1504" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1100" pin="20" pinfunction="PB1_20" pintype="bidirectional"/>
       <node ref="U1200" pin="12" pinfunction="PIN_12" pintype="input"/>
     </net>
-    <net code="172" name="USB_DM_CONN" class="Default">
+    <net code="171" name="USB_DM_CONN" class="Default">
       <node ref="J1200" pin="A7" pinfunction="D-_A7" pintype="passive"/>
       <node ref="J1200" pin="B7" pinfunction="D-_B7" pintype="passive"/>
       <node ref="R1203" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1201" pin="2" pinfunction="D1_MINUS_2" pintype="passive"/>
     </net>
-    <net code="173" name="USB_DM_MCU" class="Default">
+    <net code="172" name="USB_DM_MCU" class="Default">
       <node ref="R1205" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U1100" pin="33" pinfunction="PA11_33" pintype="bidirectional"/>
     </net>
-    <net code="174" name="USB_DP_CONN" class="Default">
+    <net code="173" name="USB_DP_CONN" class="Default">
       <node ref="J1200" pin="A6" pinfunction="D+_A6" pintype="passive"/>
       <node ref="J1200" pin="B6" pinfunction="D+_B6" pintype="passive"/>
       <node ref="R1202" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1201" pin="1" pinfunction="D1_PLUS_1" pintype="passive"/>
     </net>
-    <net code="175" name="USB_DP_MCU" class="Default">
+    <net code="174" name="USB_DP_MCU" class="Default">
       <node ref="R1204" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U1100" pin="34" pinfunction="PA12_34" pintype="bidirectional"/>
     </net>
-    <net code="176" name="USB_GND" class="Default">
+    <net code="175" name="USB_GND" class="Default">
       <node ref="C1200" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="C1201" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="C1205" pin="2" pinfunction="2_2" pintype="passive"/>
@@ -25983,7 +25756,7 @@
       <node ref="U1203" pin="2" pinfunction="A2_2" pintype="passive"/>
       <node ref="U1204" pin="2" pinfunction="A2_2" pintype="passive"/>
     </net>
-    <net code="177" name="USB_VBUS" class="Default">
+    <net code="176" name="USB_VBUS" class="Default">
       <node ref="C1200" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C1205" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="J1200" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
@@ -25994,12 +25767,12 @@
       <node ref="U1200" pin="1" pinfunction="VBUS1_1" pintype="power_in"/>
       <node ref="U1204" pin="1" pinfunction="A1_1" pintype="passive"/>
     </net>
-    <net code="178" name="VBAT" class="Default">
+    <net code="177" name="VBAT" class="Default">
       <node ref="J1614" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="TP1005" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U900" pin="1" pinfunction="VBAT_1" pintype="power_in"/>
     </net>
-    <net code="179" name="VBAT_INT" class="Default">
+    <net code="178" name="VBAT_INT" class="Default">
       <node ref="C303" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C304" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="J1614" pin="1" pinfunction="INT_1" pintype="passive"/>
@@ -26008,29 +25781,29 @@
       <node ref="R305" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U300" pin="14" pinfunction="VOS_14" pintype="input"/>
     </net>
-    <net code="180" name="VCI_DUT" class="Default">
+    <net code="179" name="VCI_DUT" class="Default">
       <node ref="J1400" pin="5" pinfunction="VCI_DUT_5" pintype="passive"/>
       <node ref="R545" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R547" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
       <node ref="TP1018" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="181" name="VCI_FB" class="Default">
+    <net code="180" name="VCI_FB" class="Default">
       <node ref="C546" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R541" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R542" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U540" pin="3" pinfunction="FB_3" pintype="input"/>
     </net>
-    <net code="182" name="VCI_FB_MID" class="Default">
+    <net code="181" name="VCI_FB_MID" class="Default">
       <node ref="R540" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R541" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="183" name="VCI_FB_SEL" class="Default">
+    <net code="182" name="VCI_FB_SEL" class="Default">
       <node ref="C546" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R540" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R545" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R546" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
-    <net code="184" name="VCI_INT" class="Default">
+    <net code="183" name="VCI_INT" class="Default">
       <node ref="C543" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C544" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="J1602" pin="1" pinfunction="INT_1" pintype="passive"/>
@@ -26038,32 +25811,32 @@
       <node ref="U540" pin="1" pinfunction="OUT_1" pintype="power_out"/>
       <node ref="U540" pin="2" pinfunction="OUT_2" pintype="passive"/>
     </net>
-    <net code="185" name="VCI_NR_SS" class="Default">
+    <net code="184" name="VCI_NR_SS" class="Default">
       <node ref="C545" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U540" pin="8" pinfunction="NR_SS_8" pintype="passive"/>
     </net>
-    <net code="186" name="VCI_SNS_DUT" class="Default">
+    <net code="185" name="VCI_SNS_DUT" class="Default">
       <node ref="R547" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
       <node ref="R721" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1020" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="187" name="VCI_SNS_SRC" class="Default">
+    <net code="186" name="VCI_SNS_SRC" class="Default">
       <node ref="R547" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
       <node ref="R720" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1019" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="188" name="VCI_SRC" class="Default">
+    <net code="187" name="VCI_SRC" class="Default">
       <node ref="J1602" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="R547" pin="1" pinfunction="FORCE_SRC_1" pintype="passive"/>
       <node ref="TP1017" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U720" pin="8" pinfunction="VBUS_8" pintype="input"/>
     </net>
-    <net code="189" name="VDDEL_DUT" class="Default">
+    <net code="188" name="VDDEL_DUT" class="Default">
       <node ref="J1405" pin="1" pinfunction="VDDEL_DUT_1" pintype="passive"/>
       <node ref="J1610" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="TP1079" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="190" name="VDDIO1V2" class="Default">
+    <net code="189" name="VDDIO1V2" class="Default">
       <node ref="C1301" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="J1400" pin="7" pinfunction="VDDIO1V2_7" pintype="passive"/>
       <node ref="J1613" pin="2" pinfunction="OUT_2" pintype="passive"/>
@@ -26072,25 +25845,25 @@
       <node ref="U1300" pin="8" pinfunction="VCCB_8" pintype="power_in"/>
       <node ref="U900" pin="3" pinfunction="PP1V2_3" pintype="power_in"/>
     </net>
-    <net code="191" name="VDDI_DIG_DUT" class="Default">
+    <net code="190" name="VDDI_DIG_DUT" class="Default">
       <node ref="J1400" pin="1" pinfunction="VDDI_DIG_DUT_1" pintype="passive"/>
       <node ref="R505" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R507" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
       <node ref="TP1010" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="192" name="VDDI_DIG_FB" class="Default">
+    <net code="191" name="VDDI_DIG_FB" class="Default">
       <node ref="C506" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R500" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R502" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U500" pin="3" pinfunction="FB_3" pintype="input"/>
     </net>
-    <net code="193" name="VDDI_DIG_FB_SEL" class="Default">
+    <net code="192" name="VDDI_DIG_FB_SEL" class="Default">
       <node ref="C506" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R500" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R505" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R506" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
-    <net code="194" name="VDDI_DIG_INT" class="Default">
+    <net code="193" name="VDDI_DIG_INT" class="Default">
       <node ref="C503" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C504" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="J1600" pin="1" pinfunction="INT_1" pintype="passive"/>
@@ -26098,49 +25871,49 @@
       <node ref="U500" pin="1" pinfunction="OUT_1" pintype="power_out"/>
       <node ref="U500" pin="2" pinfunction="OUT_2" pintype="passive"/>
     </net>
-    <net code="195" name="VDDI_DIG_NR_SS" class="Default">
+    <net code="194" name="VDDI_DIG_NR_SS" class="Default">
       <node ref="C505" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U500" pin="8" pinfunction="NR_SS_8" pintype="passive"/>
     </net>
-    <net code="196" name="VDDI_DIG_SNS_DUT" class="Default">
+    <net code="195" name="VDDI_DIG_SNS_DUT" class="Default">
       <node ref="R507" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
       <node ref="R701" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1012" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="197" name="VDDI_DIG_SNS_SRC" class="Default">
+    <net code="196" name="VDDI_DIG_SNS_SRC" class="Default">
       <node ref="R507" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
       <node ref="R700" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1011" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="198" name="VDDI_DIG_SRC" class="Default">
+    <net code="197" name="VDDI_DIG_SRC" class="Default">
       <node ref="J1600" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="R507" pin="1" pinfunction="FORCE_SRC_1" pintype="passive"/>
       <node ref="TP1009" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U700" pin="8" pinfunction="VBUS_8" pintype="input"/>
     </net>
-    <net code="199" name="VDDI_DUT" class="Default">
+    <net code="198" name="VDDI_DUT" class="Default">
       <node ref="J1400" pin="3" pinfunction="VDDI_DUT_3" pintype="passive"/>
       <node ref="R525" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R527" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
       <node ref="TP1014" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="200" name="VDDI_FB" class="Default">
+    <net code="199" name="VDDI_FB" class="Default">
       <node ref="C526" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R521" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R522" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U520" pin="3" pinfunction="FB_3" pintype="input"/>
     </net>
-    <net code="201" name="VDDI_FB_MID" class="Default">
+    <net code="200" name="VDDI_FB_MID" class="Default">
       <node ref="R520" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R521" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="202" name="VDDI_FB_SEL" class="Default">
+    <net code="201" name="VDDI_FB_SEL" class="Default">
       <node ref="C526" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R520" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R525" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R526" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
-    <net code="203" name="VDDI_INT" class="Default">
+    <net code="202" name="VDDI_INT" class="Default">
       <node ref="C523" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C524" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="J1601" pin="1" pinfunction="INT_1" pintype="passive"/>
@@ -26148,45 +25921,45 @@
       <node ref="U520" pin="1" pinfunction="OUT_1" pintype="power_out"/>
       <node ref="U520" pin="2" pinfunction="OUT_2" pintype="passive"/>
     </net>
-    <net code="204" name="VDDI_LPDP_DUT" class="Default">
+    <net code="203" name="VDDI_LPDP_DUT" class="Default">
       <node ref="J1403" pin="1" pinfunction="VDDI_LPDP_DUT_1" pintype="passive"/>
       <node ref="R787" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
     </net>
-    <net code="205" name="VDDI_LPDP_SNS_DUT" class="Default">
+    <net code="204" name="VDDI_LPDP_SNS_DUT" class="Default">
       <node ref="R781" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R787" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
     </net>
-    <net code="206" name="VDDI_LPDP_SNS_SRC" class="Default">
+    <net code="205" name="VDDI_LPDP_SNS_SRC" class="Default">
       <node ref="R780" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R787" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
     </net>
-    <net code="207" name="VDDI_NR_SS" class="Default">
+    <net code="206" name="VDDI_NR_SS" class="Default">
       <node ref="C525" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U520" pin="8" pinfunction="NR_SS_8" pintype="passive"/>
     </net>
-    <net code="208" name="VDDI_OSC_DUT" class="Default">
+    <net code="207" name="VDDI_OSC_DUT" class="Default">
       <node ref="J1403" pin="3" pinfunction="VDDI_OSC_DUT_3" pintype="passive"/>
       <node ref="R797" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
     </net>
-    <net code="209" name="VDDI_OSC_SNS_DUT" class="Default">
+    <net code="208" name="VDDI_OSC_SNS_DUT" class="Default">
       <node ref="R791" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R797" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
     </net>
-    <net code="210" name="VDDI_OSC_SNS_SRC" class="Default">
+    <net code="209" name="VDDI_OSC_SNS_SRC" class="Default">
       <node ref="R790" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R797" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
     </net>
-    <net code="211" name="VDDI_SNS_DUT" class="Default">
+    <net code="210" name="VDDI_SNS_DUT" class="Default">
       <node ref="R527" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
       <node ref="R711" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1016" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="212" name="VDDI_SNS_SRC" class="Default">
+    <net code="211" name="VDDI_SNS_SRC" class="Default">
       <node ref="R527" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
       <node ref="R710" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1015" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="213" name="VDDI_SRC" class="Default">
+    <net code="212" name="VDDI_SRC" class="Default">
       <node ref="J1601" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="R527" pin="1" pinfunction="FORCE_SRC_1" pintype="passive"/>
       <node ref="R787" pin="1" pinfunction="FORCE_SRC_1" pintype="passive"/>
@@ -26196,110 +25969,110 @@
       <node ref="U780" pin="8" pinfunction="VBUS_8" pintype="input"/>
       <node ref="U790" pin="8" pinfunction="VBUS_8" pintype="input"/>
     </net>
-    <net code="214" name="VGH1_DUT" class="Default">
+    <net code="213" name="VGH1_DUT" class="Default">
       <node ref="J1401" pin="5" pinfunction="VGH_DUT_5" pintype="passive"/>
       <node ref="R757" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
       <node ref="TP1030" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="215" name="VGH1_SNS_DUT" class="Default">
+    <net code="214" name="VGH1_SNS_DUT" class="Default">
       <node ref="R751" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R757" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
       <node ref="TP1032" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="216" name="VGH1_SNS_SRC" class="Default">
+    <net code="215" name="VGH1_SNS_SRC" class="Default">
       <node ref="R750" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R757" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
       <node ref="TP1031" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="217" name="VGH1_SRC" class="Default">
+    <net code="216" name="VGH1_SRC" class="Default">
       <node ref="J1605" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="R757" pin="1" pinfunction="FORCE_SRC_1" pintype="passive"/>
       <node ref="TP1029" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U750" pin="8" pinfunction="VBUS_8" pintype="input"/>
     </net>
-    <net code="218" name="VGH2_DUT" class="Default">
+    <net code="217" name="VGH2_DUT" class="Default">
       <node ref="J1403" pin="7" pinfunction="VGH2_DUT_7" pintype="passive"/>
       <node ref="R777" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
     </net>
-    <net code="219" name="VGH2_SNS_DUT" class="Default">
+    <net code="218" name="VGH2_SNS_DUT" class="Default">
       <node ref="R771" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R777" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
     </net>
-    <net code="220" name="VGH2_SNS_SRC" class="Default">
+    <net code="219" name="VGH2_SNS_SRC" class="Default">
       <node ref="R770" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R777" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
     </net>
-    <net code="221" name="VGH2_SRC" class="Default">
+    <net code="220" name="VGH2_SRC" class="Default">
       <node ref="J1606" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="R777" pin="1" pinfunction="FORCE_SRC_1" pintype="passive"/>
       <node ref="TP1070" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U770" pin="8" pinfunction="VBUS_8" pintype="input"/>
     </net>
-    <net code="222" name="VGL1_DUT" class="Default">
+    <net code="221" name="VGL1_DUT" class="Default">
       <node ref="J1402" pin="1" pinfunction="VGL1_DUT_1" pintype="passive"/>
       <node ref="R807" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
       <node ref="TP1034" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="223" name="VGL1_INA_N" class="Default">
+    <net code="222" name="VGL1_INA_N" class="Default">
       <node ref="C821" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R821" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U820" pin="9" pinfunction="IN_MINUS_9" pintype="input"/>
     </net>
-    <net code="224" name="VGL1_INA_P" class="Default">
+    <net code="223" name="VGL1_INA_P" class="Default">
       <node ref="C821" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R820" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U820" pin="10" pinfunction="IN_PLUS_10" pintype="input"/>
     </net>
-    <net code="225" name="VGL1_SNS_DUT" class="Default">
+    <net code="224" name="VGL1_SNS_DUT" class="Default">
       <node ref="R807" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
       <node ref="R820" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1036" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="226" name="VGL1_SNS_SRC" class="Default">
+    <net code="225" name="VGL1_SNS_SRC" class="Default">
       <node ref="R807" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
       <node ref="R821" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="TP1035" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="227" name="VGL1_SRC" class="Default">
+    <net code="226" name="VGL1_SRC" class="Default">
       <node ref="J1607" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="NT800" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R807" pin="1" pinfunction="FORCE_SRC_1" pintype="passive"/>
       <node ref="TP1033" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="228" name="VGL2_DUT" class="Default">
+    <net code="227" name="VGL2_DUT" class="Default">
       <node ref="J1404" pin="1" pinfunction="VGL2_DUT_1" pintype="passive"/>
       <node ref="R847" pin="2" pinfunction="FORCE_DUT_2" pintype="passive"/>
     </net>
-    <net code="229" name="VGL2_INA_N" class="Default">
+    <net code="228" name="VGL2_INA_N" class="Default">
       <node ref="C841" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R841" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U840" pin="9" pinfunction="IN_MINUS_9" pintype="input"/>
     </net>
-    <net code="230" name="VGL2_INA_P" class="Default">
+    <net code="229" name="VGL2_INA_P" class="Default">
       <node ref="C841" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R840" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U840" pin="10" pinfunction="IN_PLUS_10" pintype="input"/>
     </net>
-    <net code="231" name="VGL2_SNS_DUT" class="Default">
+    <net code="230" name="VGL2_SNS_DUT" class="Default">
       <node ref="R840" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R847" pin="4" pinfunction="SENSE_DUT_4" pintype="passive"/>
     </net>
-    <net code="232" name="VGL2_SNS_SRC" class="Default">
+    <net code="231" name="VGL2_SNS_SRC" class="Default">
       <node ref="R841" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R847" pin="3" pinfunction="SENSE_SRC_3" pintype="passive"/>
     </net>
-    <net code="233" name="VGL2_SRC" class="Default">
+    <net code="232" name="VGL2_SRC" class="Default">
       <node ref="J1608" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="NT850" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R847" pin="1" pinfunction="FORCE_SRC_1" pintype="passive"/>
       <node ref="TP1071" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="234" name="VGL3_DUT" class="Default">
+    <net code="233" name="VGL3_DUT" class="Default">
       <node ref="J1405" pin="5" pinfunction="VGL3_DUT_5" pintype="passive"/>
       <node ref="J1609" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="TP1078" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="235" name="VIN_12V_PROT" class="Default">
+    <net code="234" name="VIN_12V_PROT" class="Default">
       <node ref="C102" pin="1" pinfunction="+_1" pintype="passive"/>
       <node ref="C103" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C200" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -26319,7 +26092,7 @@
       <node ref="U300" pin="11" pinfunction="PVIN_11" pintype="passive"/>
       <node ref="U300" pin="12" pinfunction="PVIN_12" pintype="passive"/>
     </net>
-    <net code="236" name="VIN_12V_RAW" class="Default">
+    <net code="235" name="VIN_12V_RAW" class="Default">
       <node ref="C100" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="C104" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="D100" pin="1" pinfunction="A1_1" pintype="passive"/>
@@ -26329,108 +26102,108 @@
       <node ref="U100" pin="1" pinfunction="IN_1" pintype="power_in"/>
       <node ref="U100" pin="2" pinfunction="IN_2" pintype="passive"/>
     </net>
-    <net code="237" name="VSSEL_DUT" class="Default">
+    <net code="236" name="VSSEL_DUT" class="Default">
       <node ref="J1405" pin="3" pinfunction="VSSEL_DUT_3" pintype="passive"/>
       <node ref="J1611" pin="2" pinfunction="OUT_2" pintype="passive"/>
       <node ref="TP1080" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="238" name="unconnected-(J100-SWITCH-Pad3)" class="Default">
+    <net code="237" name="unconnected-(J100-SWITCH-Pad3)" class="Default">
       <node ref="J100" pin="3" pinfunction="SWITCH_3" pintype="passive+no_connect"/>
     </net>
-    <net code="239" name="unconnected-(J1100-KEY-Pad7)" class="Default">
+    <net code="238" name="unconnected-(J1100-KEY-Pad7)" class="Default">
       <node ref="J1100" pin="7" pinfunction="KEY_7" pintype="passive+no_connect"/>
     </net>
-    <net code="240" name="unconnected-(J1100-NC-Pad8)" class="Default">
+    <net code="239" name="unconnected-(J1100-NC-Pad8)" class="Default">
       <node ref="J1100" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
     </net>
-    <net code="241" name="unconnected-(J1100-SWO_NA-Pad6)" class="Default">
+    <net code="240" name="unconnected-(J1100-SWO_NA-Pad6)" class="Default">
       <node ref="J1100" pin="6" pinfunction="SWO_NA_6" pintype="passive+no_connect"/>
     </net>
-    <net code="242" name="unconnected-(J1200-SBU-PadA8)" class="Default">
+    <net code="241" name="unconnected-(J1200-SBU-PadA8)" class="Default">
       <node ref="J1200" pin="A8" pinfunction="SBU_A8" pintype="passive+no_connect"/>
     </net>
-    <net code="243" name="unconnected-(J1200-SBU-PadB8)" class="Default">
+    <net code="242" name="unconnected-(J1200-SBU-PadB8)" class="Default">
       <node ref="J1200" pin="B8" pinfunction="SBU_B8" pintype="passive+no_connect"/>
     </net>
-    <net code="244" name="unconnected-(J1400-RESERVED_NC-Pad11)" class="Default">
+    <net code="243" name="unconnected-(J1400-RESERVED_NC-Pad11)" class="Default">
       <node ref="J1400" pin="11" pinfunction="RESERVED_NC_11" pintype="passive+no_connect"/>
     </net>
-    <net code="245" name="unconnected-(U100-IMON-Pad10)" class="Default">
+    <net code="244" name="unconnected-(U100-IMON-Pad10)" class="Default">
       <node ref="U100" pin="10" pinfunction="IMON_10" pintype="output+no_connect"/>
     </net>
-    <net code="246" name="unconnected-(U100-NC-Pad4)" class="Default">
+    <net code="245" name="unconnected-(U100-NC-Pad4)" class="Default">
       <node ref="U100" pin="4" pinfunction="NC_4" pintype="no_connect"/>
     </net>
-    <net code="247" name="unconnected-(U100-NC-Pad13)" class="Default">
+    <net code="246" name="unconnected-(U100-NC-Pad13)" class="Default">
       <node ref="U100" pin="13" pinfunction="NC_13" pintype="no_connect"/>
     </net>
-    <net code="248" name="unconnected-(U100-SHDN-Pad7)" class="Default">
+    <net code="247" name="unconnected-(U100-SHDN-Pad7)" class="Default">
       <node ref="U100" pin="7" pinfunction="SHDN_7" pintype="input+no_connect"/>
     </net>
-    <net code="249" name="unconnected-(U810-DELAY-Pad7)" class="Default">
+    <net code="248" name="unconnected-(U810-DELAY-Pad7)" class="Default">
       <node ref="U810" pin="7" pinfunction="DELAY_7" pintype="passive+no_connect"/>
     </net>
-    <net code="250" name="unconnected-(U810-DNC-Pad2)" class="Default">
+    <net code="249" name="unconnected-(U810-DNC-Pad2)" class="Default">
       <node ref="U810" pin="2" pinfunction="DNC_2" pintype="no_connect"/>
     </net>
-    <net code="251" name="unconnected-(U810-NC-Pad6)" class="Default">
+    <net code="250" name="unconnected-(U810-NC-Pad6)" class="Default">
       <node ref="U810" pin="6" pinfunction="NC_6" pintype="no_connect"/>
     </net>
-    <net code="252" name="unconnected-(U830-NC-Pad2)" class="Default">
+    <net code="251" name="unconnected-(U830-NC-Pad2)" class="Default">
       <node ref="U830" pin="2" pinfunction="NC_2" pintype="no_connect"/>
     </net>
-    <net code="253" name="unconnected-(U830-NC-Pad4)" class="Default">
+    <net code="252" name="unconnected-(U830-NC-Pad4)" class="Default">
       <node ref="U830" pin="4" pinfunction="NC_4" pintype="no_connect"/>
     </net>
-    <net code="254" name="unconnected-(U830-NC-Pad8)" class="Default">
+    <net code="253" name="unconnected-(U830-NC-Pad8)" class="Default">
       <node ref="U830" pin="8" pinfunction="NC_8" pintype="no_connect"/>
     </net>
-    <net code="255" name="unconnected-(U830-NC-Pad10)" class="Default">
+    <net code="254" name="unconnected-(U830-NC-Pad10)" class="Default">
       <node ref="U830" pin="10" pinfunction="NC_10" pintype="no_connect"/>
     </net>
-    <net code="256" name="unconnected-(U830-NC-Pad13)" class="Default">
+    <net code="255" name="unconnected-(U830-NC-Pad13)" class="Default">
       <node ref="U830" pin="13" pinfunction="NC_13" pintype="no_connect"/>
     </net>
-    <net code="257" name="unconnected-(U830-NC-Pad15)" class="Default">
+    <net code="256" name="unconnected-(U830-NC-Pad15)" class="Default">
       <node ref="U830" pin="15" pinfunction="NC_15" pintype="no_connect"/>
     </net>
-    <net code="258" name="unconnected-(U860-DELAY-Pad7)" class="Default">
+    <net code="257" name="unconnected-(U860-DELAY-Pad7)" class="Default">
       <node ref="U860" pin="7" pinfunction="DELAY_7" pintype="passive+no_connect"/>
     </net>
-    <net code="259" name="unconnected-(U860-DNC-Pad2)" class="Default">
+    <net code="258" name="unconnected-(U860-DNC-Pad2)" class="Default">
       <node ref="U860" pin="2" pinfunction="DNC_2" pintype="no_connect"/>
     </net>
-    <net code="260" name="unconnected-(U860-NC-Pad6)" class="Default">
+    <net code="259" name="unconnected-(U860-NC-Pad6)" class="Default">
       <node ref="U860" pin="6" pinfunction="NC_6" pintype="no_connect"/>
     </net>
-    <net code="261" name="unconnected-(U880-NC-Pad2)" class="Default">
+    <net code="260" name="unconnected-(U880-NC-Pad2)" class="Default">
       <node ref="U880" pin="2" pinfunction="NC_2" pintype="no_connect"/>
     </net>
-    <net code="262" name="unconnected-(U880-NC-Pad4)" class="Default">
+    <net code="261" name="unconnected-(U880-NC-Pad4)" class="Default">
       <node ref="U880" pin="4" pinfunction="NC_4" pintype="no_connect"/>
     </net>
-    <net code="263" name="unconnected-(U880-NC-Pad8)" class="Default">
+    <net code="262" name="unconnected-(U880-NC-Pad8)" class="Default">
       <node ref="U880" pin="8" pinfunction="NC_8" pintype="no_connect"/>
     </net>
-    <net code="264" name="unconnected-(U880-NC-Pad10)" class="Default">
+    <net code="263" name="unconnected-(U880-NC-Pad10)" class="Default">
       <node ref="U880" pin="10" pinfunction="NC_10" pintype="no_connect"/>
     </net>
-    <net code="265" name="unconnected-(U880-NC-Pad13)" class="Default">
+    <net code="264" name="unconnected-(U880-NC-Pad13)" class="Default">
       <node ref="U880" pin="13" pinfunction="NC_13" pintype="no_connect"/>
     </net>
-    <net code="266" name="unconnected-(U880-NC-Pad15)" class="Default">
+    <net code="265" name="unconnected-(U880-NC-Pad15)" class="Default">
       <node ref="U880" pin="15" pinfunction="NC_15" pintype="no_connect"/>
     </net>
-    <net code="267" name="unconnected-(U1100-PD1-Pad39)" class="Default">
+    <net code="266" name="unconnected-(U1100-PD1-Pad39)" class="Default">
       <node ref="U1100" pin="39" pinfunction="PD1_39" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="268" name="unconnected-(U1100-PD2-Pad40)" class="Default">
+    <net code="267" name="unconnected-(U1100-PD2-Pad40)" class="Default">
       <node ref="U1100" pin="40" pinfunction="PD2_40" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="269" name="unconnected-(U1100-PD3-Pad41)" class="Default">
+    <net code="268" name="unconnected-(U1100-PD3-Pad41)" class="Default">
       <node ref="U1100" pin="41" pinfunction="PD3_41" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="270" name="unconnected-(U1300-B2-Pad6)" class="Default">
+    <net code="269" name="unconnected-(U1300-B2-Pad6)" class="Default">
       <node ref="U1300" pin="6" pinfunction="B2_6" pintype="output+no_connect"/>
     </net>
   </nets>

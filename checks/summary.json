@@ -1,12 +1,26 @@
 {
-  "components": 452,
-  "pins": 1268,
+  "components": 448,
+  "pins": 1256,
   "erc": 0,
-  "net_changes": 0,
+  "ignored": [
+    "single_global_label",
+    "four_way_junction",
+    "simulation_model_issue",
+    "footprint_filter"
+  ],
   "grid_mil": 100,
   "centered_nc": 33,
-  "redrawn_rc": 264,
+  "redrawn_rc": 261,
   "hardware": "HOLD",
   "capture_import": "pending",
-  "edif_sha256": "90e0e73e17561c7927cf90b8d153d3329d813096ab244367d9a60c30492b35c8"
+  "unexpected_pin_net_changes": 0,
+  "removed": [
+    "C1320",
+    "C1321",
+    "R1321",
+    "U1320"
+  ],
+  "mpn_open": 261,
+  "footprint_open": 25,
+  "edif_sha256": "73a37bcacb1d5d37d57eb9d94c54bcc8d2061db3cf23b0723eccd433690286c0"
 }

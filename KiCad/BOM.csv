@@ -372,7 +372,7 @@ C842,B8_VGL2,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후
 J1403,B14,EXPANSION / 2x6,TSW-106-07-G-D,Samtec,FIT,Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical,TSW/SSW 4.7A(one pin/row powered); 시스템 설계≤0.1A/rail,Proposed expansion header; mating cable and mechanical validation UNVERIFIED
 J1404,B14,VGL2 / 1x2,TSW-102-07-G-S,Samtec,FIT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,TSW/SSW 4.7A(one pin/row powered); 시스템 설계≤0.1A/rail,Proposed expansion header; mating cable and mechanical validation UNVERIFIED
 C1110,B11,4.7u,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: 4.7uF local bulk at U1100 VDDIO2 pin31
-U1310,B13,TCA9406DCUR,TCA9406DCUR,Texas Instruments,FIT,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,SCPS221G DCU8 pinout; I2C Fm+1MHz target; no direct3.3V to MOSCATO,R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.
+U1310,B13_I2C,TCA9517ADGKR,TCA9517ADGKR,Texas Instruments,FIT,Package_SO:VSSOP-8_3x3mm_P0.65mm,DGK8 / MCU 400 kHz max,PD0 drives EN directly. J1310 to J1312 only in MCU mode.
 C1310,B13,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: translator local supply bypass
 C1311,B13,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: translator local supply bypass
 R1310,B13,4.7k,TBD 4.7k 0603,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",MCU I2C2 pullup
@@ -446,8 +446,4 @@ J1405,B14,DIRECT DUT,TSW-103-07-G-D,Samtec,FIT,DDI_Verified:PinHeader_2x03_P2.54
 J1300,B13,RESET 1-2 MCU / 2-3 MAN,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1.8V signals only; connector MPN pending,Change jumper only with all sources OFF
 R1306,B13,10k,TBD 0603 10k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / VDDIO1V2 to MAN_RESET_N
 SW1300,B13,MANUAL RESET,B3U-1000P,Omron,FIT,Button_Switch_SMD:SW_SPST_B3U-1000P,접점 정격 원문 확인 필요,Only active with J1300 2-3. Hold until rails stable.
-U1320,B13_I2C,SN74AXC1T45DCKR,SN74AXC1T45DCKR,Texas Instruments,FIT,DDI_Verified:SOT-363_SC-70-6,R014 review,Check PCB land pattern before release
-R1320,B13_I2C,10k,TBD 0603 10k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / MOS_OE_REQ to GND
-C1320,B13_I2C,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,U1320 bypass
-R1321,B13_I2C,10k,TBD 0603 10k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / MOS_OE_1V8 to GND
-C1321,B13_I2C,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,U1320 bypass
+R1320,B13_I2C,4.7k,TBD 4.7k 0603,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",EN default low / MOS_OE_REQ to GND
