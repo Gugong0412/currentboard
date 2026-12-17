@@ -1,0 +1,262 @@
+﻿RefDes,Sheet,Value,MPN,Manufacturer,Population,RequestedFootprint,Rating,Note
+R100,B1,110k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V","F1: R100/R101/R102=110k/4.99k/10k; 0.1%, <=25ppm/C. Leakage and reference corners included in report."
+R101,B1,4.99k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V","F1: R100/R101/R102=110k/4.99k/10k; 0.1%, <=25ppm/C. Leakage and reference corners included in report."
+R102,B1,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V","F1: R100/R101/R102=110k/4.99k/10k; 0.1%, <=25ppm/C. Leakage and reference corners included in report."
+R103,B1,8.06k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R104,B1,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C100,B1,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,TVS와eFuse 바로 옆; 입력 역전 시 비극성
+C101,B1,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V X7R ±10%,
+C102,B1,47u,확인 필요: 35V low-ESR,Panasonic 후보,FIT,Capacitor_SMD:CP_Elec_6.3x7.7 (확인 필요),35V ≥47µF ±20%; ripple/ESR 확인,
+C103,B1,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C104,B1,4.7u,확인 필요: 4.7µF/50V/X7R/1210 유효≥1µF,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,50V X7R ±20%; actual DC/temperature/tolerance effective≥1µF,R1: U100 IN/GND directly adjacent; C100100n remains. Nominal4.7uF is not proof of effective capacitance; qualify vendor DC bias curve and surge waveform.
+R200,B2,523k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R201,B2,2k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R202,B2,100k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R203,B2,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C200,B2,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,50V X7R ±10%,2개 병렬 합산 유효≥10µF 목표
+C201,B2,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,50V X7R ±10%,
+C202,B2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,AVIN pin10 바로 옆
+C203,B2,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,2개 병렬 합산 유효22~44µF 목표
+C204,B2,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C205,B2,3.3n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V C0G ±5%,
+R300,B3,374k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R301,B3,1k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R302,B3,100k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R303,B3,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R304,B3,100k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R305,B3,1k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","3.8mA,14.44mW; moscato 저장전하와 역급전 검증"
+C300,B3,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,50V X7R ±10%,2개 병렬 합산 유효≥10µF 목표
+C301,B3,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,50V X7R ±10%,
+C302,B3,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,AVIN pin10 바로 옆
+C303,B3,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,2개 병렬 합산 유효22~44µF 목표
+C304,B3,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C305,B3,3.3n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V C0G ±5%,
+R400,B4,30.9k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R401,B4,350R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R402,B4,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R404,B4,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C400,B4,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,입력2개 병렬; 유효합≥10µF
+C401,B4,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C402,B4,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C403,B4,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+C404,B4,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C405,B4,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V X7R ±10%,
+R500,B5_DIG,5.60k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R502,B5_DIG,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R503,B5_DIG,100k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R504,B5_DIG,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R506,B5_DIG,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R010: SRC feedback fitted; R505 DUT DNP. Fit exactly one link; change only with power off.
+R507,B5_DIG,5R,TBD-5R-2512-0.1PCT-1W,TBD,FIT,Project:R_2512_KELVIN4 (커스텀 풋프린트 필요),"5 ohm; target 0.1%, <=25ppm/C, >=1W; procurement and derating UNVERIFIED",R013: 5 ohm SRC feedback. Exact MPN pending; old 20 ohm MPN invalid. Existing 2512 two-terminal Kelvin split-pad footprint provisional. Regulated 1.248V short: 0.312W; 3.3V fault: 2.178W; hardware protection not qualified.
+C500,B5_DIG,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+C502,B5_DIG,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C503,B5_DIG,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+C504,B5_DIG,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C505,B5_DIG,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V X7R ±10%,
+R520,B5_VDDI,12.4k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R521,B5_VDDI,226R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R522,B5_VDDI,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R523,B5_VDDI,100k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R524,B5_VDDI,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R526,B5_VDDI,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R525 제거 후 실장; 전원OFF 상태에서 변경
+C520,B5_VDDI,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+C522,B5_VDDI,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C523,B5_VDDI,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+C524,B5_VDDI,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C525,B5_VDDI,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V X7R ±10%,
+R540,B5_VCI,27.4k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R541,B5_VCI,287R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R542,B5_VCI,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R543,B5_VCI,100k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R544,B5_VCI,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R546,B5_VCI,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",R011: SRC feedback fitted; R545 DUT DNP. Fit exactly one link; change only with power off.
+C540,B5_VCI,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+C542,B5_VCI,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C543,B5_VCI,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+C544,B5_VCI,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C545,B5_VCI,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V X7R ±10%,
+R600,B6_IO,5k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R602,B6_IO,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R603,B6_IO,100k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R604,B6_IO,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C600,B6_IO,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+C602,B6_IO,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C603,B6_IO,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+C604,B6_IO,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C605,B6_IO,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V X7R ±10%,
+R620,B6_SYS,12.4k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R621,B6_SYS,100R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R622,B6_SYS,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",
+R623,B6_SYS,100k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R624,B6_SYS,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C620,B6_SYS,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,F2: 입력 10µF 한 개 + 100nF 유지. DS §7.1.3 권장 명목값은 50% derating 반영. 실제 부품 곡선 확인 필요.
+C622,B6_SYS,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C623,B6_SYS,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,션트 전단 로컬 OUT; 유효합≥10µF
+C624,B6_SYS,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,
+C625,B6_SYS,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,25V X7R ±10%,
+R700,B7_VDDI_DIG,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R701,B7_VDDI_DIG,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R702,B7_VDDI_DIG,4.7k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C700,B7_VDDI_DIG,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C702,B7_VDDI_DIG,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R710,B7_VDDI,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R711,B7_VDDI,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R712,B7_VDDI,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C710,B7_VDDI,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C712,B7_VDDI,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R720,B7_VCI,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R721,B7_VCI,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R722,B7_VCI,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C720,B7_VCI,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C722,B7_VCI,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R730,B7_AVDDH1,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R731,B7_AVDDH1,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R732,B7_AVDDH1,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C730,B7_AVDDH1,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C732,B7_AVDDH1,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R740,B7_AVDDH2,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R741,B7_AVDDH2,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R742,B7_AVDDH2,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C740,B7_AVDDH2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C742,B7_AVDDH2,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R750,B7_VGH,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R751,B7_VGH,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R752,B7_VGH,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C750,B7_VGH,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C752,B7_VGH,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R708,B7_VDDI_DIG,2.2k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R709,B7_VDDI_DIG,2.2k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C800,B8,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,50V X7R ±10%,RFM Class-A 제안6.8µF 이상 유효용량 목표; EMC성적 아님
+C801,B8,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+R800,B8,220R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_2512_6332Metric,"1%, ≥0.5W, ≥25V","1%,≥0.5W로 필드 Override; 4.75V에서21.6mA; 열원으로 분류"
+R810,B8,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C810,B8,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,25V X7R ±10%,
+C811,B8,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C812,B8,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,최소유효2.2µF; 권장10µF 유효 목표
+C813,B8,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+R820,B8,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R821,B8,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R822,B8,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C820,B8,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C822,B8,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R830,B8,4.7k,TBD 4.7k 0603,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","MUX branch pull-up, select one channel only"
+R831,B8,4.7k,TBD 4.7k 0603,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","MUX branch pull-up, select one channel only"
+R832,B8,2.2k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R833,B8,2.2k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C830,B8,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C831,B8,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C832,B8,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C833,B8,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C1100,B11,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: 100nF at U1100 pin6 VDD/VDDA
+C1101,B11,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: 100nF at U1100 pin31 VDDIO2
+C1102,B11,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: Extra CTRL_3V3 local bypass
+C1103,B11,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: 100nF at U1100 pin4 VBAT
+C1104,B11,4.7u,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0805_2012Metric,16V X7R ±10%,R012: 4.7uF near U1100 pin6
+R1103,B11,0R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,jumper;≤50mΩ 목표; ≥0.1W,R012: 0R supply link to VREF+ pin5; not VDDA; internal VREFBUF disabled
+C1105,B11,1u,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: 1uF on VREF+ pin5
+C1106,B11,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: 100nF on VREF+ pin5
+R1102,B11,0R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","drive 제한/기동 margin 조정용; 초기0Ω, 최종 drive≤100µW 실측"
+C1107,B11,12p,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,50V C0G ±1%,
+C1108,B11,12p,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,50V C0G ±1%,
+R1100,B11,10k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",NRST 외부 pull-up; 내부 pull-up과 병렬
+C1109,B11,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R1104,B11,33R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R1105,B11,33R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R1200,B12,5.1k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",CC1 독립 Rd
+R1201,B12,5.1k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",CC2 독립 Rd; CC1과 합치지 않음
+R1202,B12,24R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",ADuM full-speed 양측 D+/D- 직렬 종단; ADuM 핀 근처
+R1203,B12,24R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",ADuM full-speed 양측 D+/D- 직렬 종단; ADuM 핀 근처
+R1204,B12,24R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",ADuM full-speed 양측 D+/D- 직렬 종단; ADuM 핀 근처
+R1205,B12,24R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",ADuM full-speed 양측 D+/D- 직렬 종단; ADuM 핀 근처
+R1206,B12,0R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",실드의 리턴은 host측만; GND 또는 GND_F에 연결 금지
+R1207,B12,100k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",부팅 중 detach; MCU 내부 USB pull-up 준비 후 PIN=1
+C1200,B12,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,pin1 bypass
+C1201,B12,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,pin3 internal LDO bypass
+C1202,B12,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,pin14 bypass
+C1203,B12,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,pin16 bypass
+C1204,B12,1u,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C1205,B12,1u,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,"host VBUS 총직접용량1.1uF, 10uF보다작음"
+C1300,B13,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C1301,B13,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.
+R1300,B13,10k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.
+R1302,B13,47R,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.
+R1304,B13,10k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.
+R1500,B15,3.3k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",POWER GREEN LED 전류 제한
+D1500,B15,POWER GREEN,확인 필요: green 0603 LED,Lite-On 후보,FIT,LED_SMD:LED_0603_1608Metric,Vf/밝기/핀 극성 발주품 확인 필요,측정 rail에서 LED 전원을 끌어오지 않음
+R1501,B15,1.5k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",STATUS GREEN LED 전류 제한
+D1501,B15,STATUS GREEN,확인 필요: green 0603 LED,Lite-On 후보,FIT,LED_SMD:LED_0603_1608Metric,Vf/밝기/핀 극성 발주품 확인 필요,측정 rail에서 LED 전원을 끌어오지 않음
+R1502,B15,1.5k,확인 필요: 지정값·정격 구매품,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",FAULT RED LED 전류 제한
+D1502,B15,FAULT RED,확인 필요: red 0603 LED,Lite-On 후보,FIT,LED_SMD:LED_0603_1608Metric,Vf/밝기/핀 극성 발주품 확인 필요,측정 rail에서 LED 전원을 끌어오지 않음
+R760,B7_AVDDH2_GM,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R761,B7_AVDDH2_GM,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R762,B7_AVDDH2_GM,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C760,B7_AVDDH2_GM,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C762,B7_AVDDH2_GM,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R770,B7_VGH2,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R771,B7_VGH2,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R772,B7_VGH2,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C770,B7_VGH2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C772,B7_VGH2,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R780,B7_VDDI_LPDP,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R781,B7_VDDI_LPDP,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R782,B7_VDDI_LPDP,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C780,B7_VDDI_LPDP,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C782,B7_VDDI_LPDP,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R790,B7_VDDI_OSC,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R791,B7_VDDI_OSC,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R792,B7_VDDI_OSC,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C790,B7_VDDI_OSC,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C792,B7_VDDI_OSC,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R840,B8_VGL2,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",기본0Ω; 선택10Ω는 재교정·bias/gain 오차 검증
+R841,B8_VGL2,0R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"jumper; ≤50mΩ 목표, ≥0.1W",P와 동일값; 불균형 금지
+R842,B8_VGL2,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C840,B8_VGL2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C842,B8_VGL2,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C1110,B11,4.7u,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: 4.7uF local bulk at U1100 VDDIO2 pin31
+C1310,B13,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: translator local supply bypass
+C1311,B13,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,R012: translator local supply bypass
+R1310,B13,4.7k,TBD 4.7k 0603,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",MCU I2C2 pullup
+R1311,B13,4.7k,TBD 4.7k 0603,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",MCU I2C2 pullup
+J1310,B13,MCU 1V8 I2C,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1.8V signals only; connector MPN pending,R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.
+J1311,B13,DUT MASTER,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1.8V signals only; connector MPN pending,DUT 1.8 V / 2.2k fitted. Never bridge to MCU.
+J1312,B13,MOSCATO I2C,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1.8V signals only; connector MPN pending,R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.
+C850,B8_PWR2,10u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,50V X7R ±10%,RFM Class-A 제안6.8µF 이상 유효용량 목표; EMC성적 아님
+C851,B8_PWR2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C860,B8_PWR2,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,25V X7R ±10%,
+C861,B8_PWR2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+C862,B8_PWR2,22u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_1210_3225Metric,16V X7R ±10%,최소유효2.2µF; 권장10µF 유효 목표
+C863,B8_PWR2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,50V X7R ±10%,
+R850,B8_PWR2,220R,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_2512_6332Metric,"1%, ≥0.5W, ≥25V","1%,≥0.5W로 필드 Override; 4.75V에서21.6mA; 열원으로 분류"
+R860,B8_PWR2,10k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+C880,B8_ISO2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C881,B8_ISO2,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C882,B8_ISO2,100n,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+C883,B8_ISO2,1u,확인 필요: 유효용량·누설 검증 후 선정,Murata 후보,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,
+R880,B8_ISO2,4.7k,TBD 4.7k 0603,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","MUX branch pull-up, select one channel only"
+R881,B8_ISO2,4.7k,TBD 4.7k 0603,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V","MUX branch pull-up, select one channel only"
+R882,B8_ISO2,2.2k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R883,B8_ISO2,2.2k,확인 필요: 지정값·정격 구매품,YAGEO 후보,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",
+R890,B8_MUX,10k,TBD 0603 10k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / CTRL_3V3 to MUX_RST_N
+R891,B8_MUX,10k,TBD 0603 10k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / CTRL_3V3 to MUX_INT0_N
+R892,B8_MUX,10k,TBD 0603 10k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / CTRL_3V3 to MUX_INT1_N
+R893,B8_MUX,10k,TBD 0603 10k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / CTRL_3V3 to MUX_INT_N
+R894,B8_MUX,4.7k,TBD 0603 4.7k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / CTRL_3V3 to I2C3_SDA
+R895,B8_MUX,4.7k,TBD 0603 4.7k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / CTRL_3V3 to I2C3_SCL
+C890,B8_MUX,100n,확인 필요: 유효용량·공차 구매품,확인 필요,FIT,Capacitor_SMD:C_0603_1608Metric,16V X7R ±10%,U890 bypass
+J1600,POWER_SELECT,VDDI_DIG / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1601,POWER_SELECT,VDDI / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1602,POWER_SELECT,VCI / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1603,POWER_SELECT,AVDDH1 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1604,POWER_SELECT,AVDDH2 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1605,POWER_SELECT,VGH1 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1606,POWER_SELECT,VGH2 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1607,POWER_SELECT,VGL1 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1608,POWER_SELECT,VGL2 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1609,POWER_SELECT,VGL3 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1610,POWER_SELECT,VDDEL / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1611,POWER_SELECT,VSSEL / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1612,POWER_SELECT,PP1V8 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1613,POWER_SELECT,PP1V2 / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1614,POWER_SELECT,VBAT / INT 1-2,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"2.54 mm jumper + header. Verify DC rating, contact drop, polarity and insulation. VBAT 1 A target.",Change jumper only with all sources OFF
+J1300,B13,RESET 1-2 MCU / 2-3 MAN,TBD-1x03-2.54mm,TBD,FIT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1.8V signals only; connector MPN pending,Change jumper only with all sources OFF
+R1306,B13,10k,TBD 0603 10k,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",R014 bias / VDDIO1V2 to MAN_RESET_N
+R1320,B13_I2C,4.7k,TBD 4.7k 0603,확인 필요,FIT,Resistor_SMD:R_0603_1608Metric,"1%, ≥0.1W, ≥50V",EN default low / MOS_OE_REQ to GND

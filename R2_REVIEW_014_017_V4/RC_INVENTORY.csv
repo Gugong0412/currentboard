@@ -1,0 +1,274 @@
+﻿쪽,부품,값,실장,MPN,사양,지정 풋프린트,핀과 넷
+P01,C100,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → VIN_12V_RAW / 2 2_2 → GND
+P01,C101,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B1/PWR_DVDT / 2 2_2 → PWR_RTN
+P01,C102,47u,FIT,확인 필요: 35V low-ESR,35V ≥47µF ±20%; ripple/ESR 확인,—,1 +_1 → VIN_12V_PROT / 2 -_2 → GND
+P01,C103,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → VIN_12V_PROT / 2 2_2 → GND
+P01,C104,4.7u,FIT,확인 필요: 4.7µF/50V/X7R/1210 유효≥1µF,50V X7R ±20%; actual DC/temperature/tolerance effective≥1µF,DDI_Verified:C_1210_3225Metric,1 1_1 → VIN_12V_RAW / 2 2_2 → GND
+P01,C200,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VIN_12V_PROT / 2 2_2 → GND
+P01,C201,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VIN_12V_PROT / 2 2_2 → GND
+P01,C202,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → VIN_12V_PROT / 2 2_2 → GND
+P01,C203,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P01,C204,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P01,C205,3.3n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B2/AUX_5V_SS / 2 2_2 → GND
+P01,R100,110k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VIN_12V_RAW / 2 2_2 → /B1/PWR_UVLO
+P01,R101,4.99k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B1/PWR_UVLO / 2 2_2 → /B1/PWR_OVP
+P01,R102,10k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B1/PWR_OVP / 2 2_2 → PWR_RTN
+P01,R103,8.06k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B1/PWR_ILIM / 2 2_2 → PWR_RTN
+P01,R104,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PWR_FLT_N
+P01,R200,523k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → AUX_5V / 2 2_2 → /B2/AUX_5V_FB_MID
+P01,R201,2k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B2/AUX_5V_FB_MID / 2 2_2 → /B2/AUX_5V_FB
+P01,R202,100k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B2/AUX_5V_FB / 2 2_2 → GND
+P01,R203,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PG_AUX_5V
+P02,C300,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VIN_12V_PROT / 2 2_2 → GND
+P02,C301,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VIN_12V_PROT / 2 2_2 → GND
+P02,C302,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → VIN_12V_PROT / 2 2_2 → GND
+P02,C303,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VBAT_INT / 2 2_2 → GND
+P02,C304,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VBAT_INT / 2 2_2 → GND
+P02,C305,3.3n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B3/VBAT_SS / 2 2_2 → GND
+P02,C400,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P02,C401,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P02,C402,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P02,C403,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P02,C404,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P02,C405,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B4/CTRL_3V3_NR_SS / 2 2_2 → GND
+P02,C406,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → /B4/CTRL_3V3_FB
+P02,R300,374k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VBAT_INT / 2 2_2 → /B3/VBAT_FB_MID
+P02,R301,1k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B3/VBAT_FB_MID / 2 2_2 → /B3/VBAT_FB
+P02,R302,100k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B3/VBAT_FB / 2 2_2 → GND
+P02,R303,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VBAT
+P02,R304,100k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → EN_VBAT / 2 2_2 → GND
+P02,R305,1k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → VBAT_INT / 2 2_2 → GND
+P02,R400,30.9k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → /B4/CTRL_3V3_FB_MID
+P02,R401,350R,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B4/CTRL_3V3_FB_MID / 2 2_2 → /B4/CTRL_3V3_FB
+P02,R402,10k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B4/CTRL_3V3_FB / 2 2_2 → GND
+P02,R404,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PG_CTRL_3V3
+P03,C500,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,DDI_Verified:C_1210_3225Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P03,C502,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P03,C503,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VDDI_DIG_INT / 2 2_2 → GND
+P03,C504,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VDDI_DIG_INT / 2 2_2 → GND
+P03,C505,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → VDDI_DIG_NR_SS / 2 2_2 → GND
+P03,C506,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VDDI_DIG_FB_SEL / 2 2_2 → VDDI_DIG_FB
+P03,C700,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P03,C701,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VDDI_DIG/VDDI_DIG_INA_P / 2 2_2 → /B7_VDDI_DIG/VDDI_DIG_INA_N
+P03,C702,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P03,R500,5.60k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DIG_FB_SEL / 2 2_2 → VDDI_DIG_FB
+P03,R502,10k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DIG_FB / 2 2_2 → GND
+P03,R503,100k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → EN_VDDI_DIG / 2 2_2 → GND
+P03,R504,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VDDI_DIG
+P03,R505,0R,DNP,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DIG_DUT / 2 2_2 → VDDI_DIG_FB_SEL
+P03,R506,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DIG_INT / 2 2_2 → VDDI_DIG_FB_SEL
+P03,R507,5R,FIT,TBD-5R-2512-0.1PCT-1W,"5 ohm; target 0.1%, <=25ppm/C, >=1W; procurement and derating UNVERIFIED",—,1 FORCE_SRC_1 → VDDI_DIG_SRC / 2 FORCE_DUT_2 → VDDI_DIG_DUT / 3 SENSE_SRC_3 → VDDI_DIG_SNS_SRC / 4 SENSE_DUT_4 → VDDI_DIG_SNS_DUT
+P03,R700,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DIG_SNS_SRC / 2 2_2 → /B7_VDDI_DIG/VDDI_DIG_INA_P
+P03,R701,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DIG_SNS_DUT / 2 2_2 → /B7_VDDI_DIG/VDDI_DIG_INA_N
+P03,R702,4.7k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VDDI_DIG_N
+P03,R708,2.2k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → I2C1_SDA
+P03,R709,2.2k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → I2C1_SCL
+P04,C520,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,DDI_Verified:C_1210_3225Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P04,C522,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P04,C523,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VDDI_INT / 2 2_2 → GND
+P04,C524,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VDDI_INT / 2 2_2 → GND
+P04,C525,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → VDDI_NR_SS / 2 2_2 → GND
+P04,C526,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VDDI_FB_SEL / 2 2_2 → VDDI_FB
+P04,C710,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P04,C711,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VDDI/VDDI_INA_P / 2 2_2 → /B7_VDDI/VDDI_INA_N
+P04,C712,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P04,C780,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P04,C781,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VDDI_LPDP/VDDI_LPDP_INA_P / 2 2_2 → /B7_VDDI_LPDP/VDDI_LPDP_INA_N
+P04,C782,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P04,C790,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P04,C791,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VDDI_OSC/VDDI_OSC_INA_P / 2 2_2 → /B7_VDDI_OSC/VDDI_OSC_INA_N
+P04,C792,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P04,R520,12.4k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_FB_SEL / 2 2_2 → VDDI_FB_MID
+P04,R521,226R,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_FB_MID / 2 2_2 → VDDI_FB
+P04,R522,10k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_FB / 2 2_2 → GND
+P04,R523,100k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → EN_VDDI / 2 2_2 → GND
+P04,R524,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VDDI
+P04,R525,0R,DNP,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DUT / 2 2_2 → VDDI_FB_SEL
+P04,R526,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_INT / 2 2_2 → VDDI_FB_SEL
+P04,R527,20R,FIT,RT2512BKD7W20RL,"20Ω 0.1%,25ppm/°C;1W@70°C,derate to0W@125°C;local ambient≤85°C;MPN 발주 확인 필요",—,1 FORCE_SRC_1 → VDDI_SRC / 2 FORCE_DUT_2 → VDDI_DUT / 3 SENSE_SRC_3 → VDDI_SNS_SRC / 4 SENSE_DUT_4 → VDDI_SNS_DUT
+P04,R710,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_SNS_SRC / 2 2_2 → /B7_VDDI/VDDI_INA_P
+P04,R711,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_SNS_DUT / 2 2_2 → /B7_VDDI/VDDI_INA_N
+P04,R712,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VDDI_N
+P04,R780,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_LPDP_SNS_SRC / 2 2_2 → /B7_VDDI_LPDP/VDDI_LPDP_INA_P
+P04,R781,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_LPDP_SNS_DUT / 2 2_2 → /B7_VDDI_LPDP/VDDI_LPDP_INA_N
+P04,R782,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VDDI_LPDP_N
+P04,R787,20R,FIT,RT2512BKD7W20RL,"0.1%, ≤25ppm/°C, 1W candidate; 2512 manufacturer pad drawing/peak current UNVERIFIED",—,1 FORCE_SRC_1 → VDDI_SRC / 2 FORCE_DUT_2 → VDDI_LPDP_DUT / 3 SENSE_SRC_3 → VDDI_LPDP_SNS_SRC / 4 SENSE_DUT_4 → VDDI_LPDP_SNS_DUT
+P04,R790,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_OSC_SNS_SRC / 2 2_2 → /B7_VDDI_OSC/VDDI_OSC_INA_P
+P04,R791,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_OSC_SNS_DUT / 2 2_2 → /B7_VDDI_OSC/VDDI_OSC_INA_N
+P04,R792,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VDDI_OSC_N
+P04,R797,20R,FIT,RT2512BKD7W20RL,"0.1%, ≤25ppm/°C, 1W candidate; 2512 manufacturer pad drawing/peak current UNVERIFIED",—,1 FORCE_SRC_1 → VDDI_SRC / 2 FORCE_DUT_2 → VDDI_OSC_DUT / 3 SENSE_SRC_3 → VDDI_OSC_SNS_SRC / 4 SENSE_DUT_4 → VDDI_OSC_SNS_DUT
+P05,C540,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,DDI_Verified:C_1210_3225Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P05,C542,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P05,C543,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VCI_INT / 2 2_2 → GND
+P05,C544,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → VCI_INT / 2 2_2 → GND
+P05,C545,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → VCI_NR_SS / 2 2_2 → GND
+P05,C546,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VCI_FB_SEL / 2 2_2 → VCI_FB
+P05,C720,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P05,C721,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VCI/VCI_INA_P / 2 2_2 → /B7_VCI/VCI_INA_N
+P05,C722,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P05,R540,27.4k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_FB_SEL / 2 2_2 → VCI_FB_MID
+P05,R541,287R,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_FB_MID / 2 2_2 → VCI_FB
+P05,R542,10k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_FB / 2 2_2 → GND
+P05,R543,100k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → EN_VCI / 2 2_2 → GND
+P05,R544,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VCI
+P05,R545,0R,DNP,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_DUT / 2 2_2 → VCI_FB_SEL
+P05,R546,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_INT / 2 2_2 → VCI_FB_SEL
+P05,R547,100R,FIT,RT1206BRD07100RL,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인",—,1 FORCE_SRC_1 → VCI_SRC / 2 FORCE_DUT_2 → VCI_DUT / 3 SENSE_SRC_3 → VCI_SNS_SRC / 4 SENSE_DUT_4 → VCI_SNS_DUT
+P05,R720,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_SNS_SRC / 2 2_2 → /B7_VCI/VCI_INA_P
+P05,R721,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_SNS_DUT / 2 2_2 → /B7_VCI/VCI_INA_N
+P05,R722,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VCI_N
+P06,C600,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,DDI_Verified:C_1210_3225Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P06,C602,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P06,C603,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → PP1V2_INT / 2 2_2 → GND
+P06,C604,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → PP1V2_INT / 2 2_2 → GND
+P06,C605,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B6_IO/VDDIO1V2_NR_SS / 2 2_2 → GND
+P06,C606,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → PP1V2_INT / 2 2_2 → /B6_IO/VDDIO1V2_FB
+P06,C620,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±20%; 3.3V DC·온도·공차 포함 유효≥5µF 요구,DDI_Verified:C_1210_3225Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P06,C622,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P06,C623,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → PP1V8_INT / 2 2_2 → GND
+P06,C624,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → PP1V8_INT / 2 2_2 → GND
+P06,C625,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B6_SYS/SYS_1V8_NR_SS / 2 2_2 → GND
+P06,C626,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → PP1V8_INT / 2 2_2 → /B6_SYS/SYS_1V8_FB
+P06,C1300,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P06,C1301,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → VDDIO1V2 / 2 2_2 → GND
+P06,R600,5k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → PP1V2_INT / 2 2_2 → /B6_IO/VDDIO1V2_FB
+P06,R602,10k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B6_IO/VDDIO1V2_FB / 2 2_2 → GND
+P06,R603,100k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → EN_VDDIO1V2 / 2 2_2 → GND
+P06,R604,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VDDIO1V2
+P06,R620,12.4k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → PP1V8_INT / 2 2_2 → /B6_SYS/SYS_1V8_FB_MID
+P06,R621,100R,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B6_SYS/SYS_1V8_FB_MID / 2 2_2 → /B6_SYS/SYS_1V8_FB
+P06,R622,10k,FIT,확인 필요: 지정값·정격 구매품,"0.1%, ≤25ppm/°C, ≥0.1W, ≥25V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B6_SYS/SYS_1V8_FB / 2 2_2 → GND
+P06,R623,100k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → EN_SYS_1V8 / 2 2_2 → GND
+P06,R624,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → PG_SYS_1V8
+P06,R1300,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → MOS_RESET_N_3V3 / 2 2_2 → GND
+P06,R1302,47R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → MOS_RESET_B / 2 2_2 → MCU_RESET_N_1V2
+P06,R1304,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → MCU_RESET_N_1V2 / 2 2_2 → GND
+P06,R1306,10k,FIT,TBD 0603 10k,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDIO1V2 / 2 2_2 → MAN_RESET_N
+P07,C730,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P07,C731,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_AVDDH1/AVDDH1_INA_P / 2 2_2 → /B7_AVDDH1/AVDDH1_INA_N
+P07,C732,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P07,C740,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P07,C741,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_AVDDH2/AVDDH2_S_O_INA_P / 2 2_2 → /B7_AVDDH2/AVDDH2_S_O_INA_N
+P07,C742,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P07,C760,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P07,C761,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_AVDDH2_GM/AVDDH2_GM_INA_P / 2 2_2 → /B7_AVDDH2_GM/AVDDH2_GM_INA_N
+P07,C762,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P07,R730,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → AVDDH1_SNS_SRC / 2 2_2 → /B7_AVDDH1/AVDDH1_INA_P
+P07,R731,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → AVDDH1_SNS_DUT / 2 2_2 → /B7_AVDDH1/AVDDH1_INA_N
+P07,R732,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_AVDDH1_N
+P07,R737,3.01R,FIT,RT1206BRD073R01L,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인",—,1 FORCE_SRC_1 → AVDDH1_SRC / 2 FORCE_DUT_2 → AVDDH1_DUT / 3 SENSE_SRC_3 → AVDDH1_SNS_SRC / 4 SENSE_DUT_4 → AVDDH1_SNS_DUT
+P07,R740,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → AVDDH2_S_O_SNS_SRC / 2 2_2 → /B7_AVDDH2/AVDDH2_S_O_INA_P
+P07,R741,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → AVDDH2_S_O_SNS_DUT / 2 2_2 → /B7_AVDDH2/AVDDH2_S_O_INA_N
+P07,R742,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_AVDDH2_S_O_N
+P07,R747,3.01R,FIT,RT1206BRD073R01L,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인",—,1 FORCE_SRC_1 → AVDDH2_SRC / 2 FORCE_DUT_2 → AVDDH2_S_O_DUT / 3 SENSE_SRC_3 → AVDDH2_S_O_SNS_SRC / 4 SENSE_DUT_4 → AVDDH2_S_O_SNS_DUT
+P07,R760,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → AVDDH2_GM_SNS_SRC / 2 2_2 → /B7_AVDDH2_GM/AVDDH2_GM_INA_P
+P07,R761,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → AVDDH2_GM_SNS_DUT / 2 2_2 → /B7_AVDDH2_GM/AVDDH2_GM_INA_N
+P07,R762,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_AVDDH2_GM_N
+P07,R767,3.01R,FIT,RT1206BRD073R01L,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인",—,1 FORCE_SRC_1 → AVDDH2_SRC / 2 FORCE_DUT_2 → AVDDH2_GM_DUT / 3 SENSE_SRC_3 → AVDDH2_GM_SNS_SRC / 4 SENSE_DUT_4 → AVDDH2_GM_SNS_DUT
+P08,C750,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P08,C751,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VGH/VGH1_INA_P / 2 2_2 → /B7_VGH/VGH1_INA_N
+P08,C752,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P08,C770,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P08,C771,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VGH2/VGH2_INA_P / 2 2_2 → /B7_VGH2/VGH2_INA_N
+P08,C772,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P08,R750,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VGH1_SNS_SRC / 2 2_2 → /B7_VGH/VGH1_INA_P
+P08,R751,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VGH1_SNS_DUT / 2 2_2 → /B7_VGH/VGH1_INA_N
+P08,R752,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VGH1_N
+P08,R757,3.01R,FIT,RT1206BRD073R01L,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인",—,1 FORCE_SRC_1 → VGH1_SRC / 2 FORCE_DUT_2 → VGH1_DUT / 3 SENSE_SRC_3 → VGH1_SNS_SRC / 4 SENSE_DUT_4 → VGH1_SNS_DUT
+P08,R770,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VGH2_SNS_SRC / 2 2_2 → /B7_VGH2/VGH2_INA_P
+P08,R771,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VGH2_SNS_DUT / 2 2_2 → /B7_VGH2/VGH2_INA_N
+P08,R772,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VGH2_N
+P08,R777,3.01R,FIT,RT1206BRD073R01L,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인",—,1 FORCE_SRC_1 → VGH2_SRC / 2 FORCE_DUT_2 → VGH2_DUT / 3 SENSE_SRC_3 → VGH2_SNS_SRC / 4 SENSE_DUT_4 → VGH2_SNS_DUT
+P09,C830,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P09,C831,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P09,C832,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → GND_F1
+P09,C833,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → GND_F1
+P09,C880,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P09,C881,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P09,C882,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → GND_F2
+P09,C883,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → GND_F2
+P09,C890,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P09,R830,4.7k,FIT,TBD 4.7k 0603,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MUX0_SDA
+P09,R831,4.7k,FIT,TBD 4.7k 0603,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MUX0_SCL
+P09,R832,2.2k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → I2C3_SDA_F1
+P09,R833,2.2k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → I2C3_SCL_F1
+P09,R880,4.7k,FIT,TBD 4.7k 0603,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MUX1_SDA
+P09,R881,4.7k,FIT,TBD 4.7k 0603,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MUX1_SCL
+P09,R882,2.2k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → I2C3_SDA_F2
+P09,R883,2.2k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → I2C3_SCL_F2
+P09,R890,10k,FIT,TBD 0603 10k,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MUX_RST_N
+P09,R891,10k,FIT,TBD 0603 10k,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MUX_INT0_N
+P09,R892,10k,FIT,TBD 0603 10k,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MUX_INT1_N
+P09,R893,10k,FIT,TBD 0603 10k,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MUX_INT_N
+P09,R894,4.7k,FIT,TBD 0603 4.7k,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → I2C3_SDA
+P09,R895,4.7k,FIT,TBD 0603 4.7k,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → I2C3_SCL
+P10,C1100,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P10,C1101,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P10,C1102,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P10,C1103,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P10,C1104,4.7u,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,Capacitor_SMD:C_0805_2012Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P10,C1105,1u,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → MCU_VREF / 2 2_2 → GND
+P10,C1106,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → MCU_VREF / 2 2_2 → GND
+P10,C1107,12p,FIT,확인 필요: 유효용량·공차 구매품,50V C0G ±1%,DDI_Verified:C_0603_1608Metric,1 1_1 → HSE_IN / 2 2_2 → GND
+P10,C1108,12p,FIT,확인 필요: 유효용량·공차 구매품,50V C0G ±1%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B11_CLOCK/HSE_XTAL_OUT / 2 2_2 → GND
+P10,C1109,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → MCU_NRST / 2 2_2 → GND
+P10,C1110,4.7u,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P10,R1100,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MCU_NRST
+P10,R1102,0R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → HSE_OUT / 2 2_2 → /B11_CLOCK/HSE_XTAL_OUT
+P10,R1103,0R,FIT,확인 필요: 지정값·정격 구매품,jumper;≤50mΩ 목표; ≥0.1W,DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MCU_VREF
+P10,R1104,33R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → SWDIO / 2 2_2 → SWDIO_MCU
+P10,R1105,33R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → SWCLK / 2 2_2 → SWCLK_MCU
+P10,R1500,3.3k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → AUX_5V / 2 2_2 → D1500_A
+P10,R1501,1.5k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → LED_STATUS / 2 2_2 → D1501_A
+P10,R1502,1.5k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → LED_FAULT / 2 2_2 → D1502_A
+P11,C1200,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → USB_VBUS / 2 2_2 → USB_GND
+P11,C1201,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B12_ISOLATOR/USB_3V3_LOCAL / 2 2_2 → USB_GND
+P11,C1202,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P11,C1203,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P11,C1204,1u,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P11,C1205,1u,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → USB_VBUS / 2 2_2 → USB_GND
+P11,R1200,5.1k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B12_CONNECTOR/USB_CC1 / 2 2_2 → USB_GND
+P11,R1201,5.1k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B12_CONNECTOR/USB_CC2 / 2 2_2 → USB_GND
+P11,R1202,24R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → USB_DP_CONN / 2 2_2 → /B12_ISOLATOR/USB_DP_UP
+P11,R1203,24R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → USB_DM_CONN / 2 2_2 → /B12_ISOLATOR/USB_DM_UP
+P11,R1204,24R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B12_ISOLATOR/USB_DP_ISO / 2 2_2 → USB_DP_MCU
+P11,R1205,24R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B12_ISOLATOR/USB_DM_ISO / 2 2_2 → USB_DM_MCU
+P11,R1206,0R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → /B12_CONNECTOR/USB_SHIELD / 2 2_2 → USB_GND
+P11,R1207,100k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → USB_ATTACH_3V3 / 2 2_2 → GND
+P13,C1310,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → GND
+P13,C1311,100n,FIT,확인 필요: 유효용량·공차 구매품,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → SYS_1V8 / 2 2_2 → GND
+P13,R1310,4.7k,FIT,TBD 4.7k 0603,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MOS_I2C2_SDA_3V3
+P13,R1311,4.7k,FIT,TBD 4.7k 0603,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → MOS_I2C2_SCL_3V3
+P13,R1312,2.2k,DNP,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → SYS_1V8 / 2 2_2 → MOSCATO_SDA_1V8
+P13,R1313,2.2k,DNP,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → SYS_1V8 / 2 2_2 → MOSCATO_SCL_1V8
+P13,R1320,4.7k,FIT,TBD 4.7k 0603,"1%, ≥0.1W, ≥50V",Resistor_SMD:R_0603_1608Metric,1 1_1 → MOS_OE_REQ / 2 2_2 → GND
+P16,C800,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P16,C801,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P16,C810,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → RAW_5V_F1 / 2 2_2 → GND_F1
+P16,C811,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → RAW_5V_F1 / 2 2_2 → GND_F1
+P16,C812,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → F1_3V3 / 2 2_2 → GND_F1
+P16,C813,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → GND_F1
+P16,C820,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → GND_F1
+P16,C821,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VGL1_INA_P / 2 2_2 → VGL1_INA_N
+P16,C822,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → GND_F1
+P16,R800,220R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.5W, ≥25V",DDI_Verified:R_2512_6332Metric,1 1_1 → RAW_5V_F1 / 2 2_2 → GND_F1
+P16,R807,20R,FIT,RT1206BRD0720RL,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인",—,1 FORCE_SRC_1 → VGL1_SRC / 2 FORCE_DUT_2 → VGL1_DUT / 3 SENSE_SRC_3 → VGL1_SNS_SRC / 4 SENSE_DUT_4 → VGL1_SNS_DUT
+P16,R810,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → PG_F1_3V3
+P16,R820,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VGL1_SNS_DUT / 2 2_2 → VGL1_INA_P
+P16,R821,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VGL1_SNS_SRC / 2 2_2 → VGL1_INA_N
+P16,R822,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → F1_3V3 / 2 2_2 → ALERT_VGL1_N
+P17,C840,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → GND_F2
+P17,C841,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VGL2_INA_P / 2 2_2 → VGL2_INA_N
+P17,C842,1u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → GND_F2
+P17,C850,10u,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P17,C851,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → AUX_5V / 2 2_2 → GND
+P17,C860,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,25V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → RAW_5V_F2 / 2 2_2 → GND_F2
+P17,C861,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → RAW_5V_F2 / 2 2_2 → GND_F2
+P17,C862,22u,FIT,확인 필요: 유효용량·누설 검증 후 선정,16V X7R ±10%,DDI_Verified:C_1210_3225Metric,1 1_1 → F2_3V3 / 2 2_2 → GND_F2
+P17,C863,100n,FIT,확인 필요: 유효용량·누설 검증 후 선정,50V X7R ±10%,DDI_Verified:C_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → GND_F2
+P17,R840,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VGL2_SNS_DUT / 2 2_2 → VGL2_INA_P
+P17,R841,0R,FIT,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VGL2_SNS_SRC / 2 2_2 → VGL2_INA_N
+P17,R842,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → ALERT_VGL2_N
+P17,R847,20R,FIT,RT1206BRD0720RL,"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인",—,1 FORCE_SRC_1 → VGL2_SRC / 2 FORCE_DUT_2 → VGL2_DUT / 3 SENSE_SRC_3 → VGL2_SNS_SRC / 4 SENSE_DUT_4 → VGL2_SNS_DUT
+P17,R850,220R,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.5W, ≥25V",DDI_Verified:R_2512_6332Metric,1 1_1 → RAW_5V_F2 / 2 2_2 → GND_F2
+P17,R860,10k,FIT,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → F2_3V3 / 2 2_2 → PG_F2_3V3

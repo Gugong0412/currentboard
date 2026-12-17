@@ -1,5 +1,15 @@
 # DDI R2 회로도 V4 · KiCad R014 / Capture 017
 
+## Capture P01~P17 설계 검토 보고서
+
+**[회로도·보고서·데이터시트 통합 ZIP 다운로드](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_KiCad014_Capture017_Review_V4.zip)**
+
+압축을 모두 풀고 `START_HERE.html`을 여세요. 회로도 17페이지, 계산 근거 132건과 PDF 15개가 포함됩니다. ADuM4160은 제조사 링크로 제공합니다.
+
+[보고서 바로 읽기](R2_REVIEW_014_017_V4/REVIEW_KO.md) · [페이지별 계산표](R2_REVIEW_014_017_V4/PAGE_CALCULATIONS.csv) · [제작 전 확인 목록](R2_REVIEW_014_017_V4/OPEN_ITEMS.csv)
+
+## 회로도 단독 자료
+
 **[V4 전체 ZIP 다운로드](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_Compact_014_017_V4.zip)**
 
 압축을 풀고 START.html을 열면 전체 페이지를 볼 수 있습니다. [P13 회로도](Capture/svg/P13_MOSCATO_I2C.svg)에서 U1310 TCA9517ADGKR과 PD0의 EN 직접 연결을 확인하세요.
