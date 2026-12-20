@@ -1,0 +1,26 @@
+﻿RefDes,Sheet,Value,MPN,Manufacturer,Population,RequestedFootprint,Rating,Note
+U100,B1,TPS26600PWPR,TPS26600PWPR,Texas Instruments,FIT,Project:TPS26600_PWP16 (커스텀 풋프린트 필요),4.2~60V; current limit 설정 약1.49A; PWP 패드17은 프로젝트 번호,"RTN≠GND: 내부 역극성 보호 기준. SHDN 내부2~3.4V bias로 default-on, 입력NC는 의도적."
+C102,B1,47u,확인 필요: 35V low-ESR,Panasonic 후보,FIT,Capacitor_SMD:CP_Elec_6.3x7.7 (확인 필요),35V ≥47µF ±20%; ripple/ESR 확인,
+L200,B2,2.2uH,XFL4020-222MEC,Coilcraft,FIT,Project:XFL4020 (커스텀 풋프린트 필요),±20%; current/Isat·DCR 공식선정표 대조,TI Table9-2 계열 추천. 실제 MEC 권장 land pattern 적용
+L300,B3,2.2uH,XFL4020-222MEC,Coilcraft,FIT,Project:XFL4020 (커스텀 풋프린트 필요),±20%; current/Isat·DCR 공식선정표 대조,TI Table9-2 계열 추천. 실제 MEC 권장 land pattern 적용
+R507,B5_DIG,5R,TBD-5R-2512-0.1PCT-1W,TBD,FIT,Project:R_2512_KELVIN4 (커스텀 풋프린트 필요),"5 ohm; target 0.1%, <=25ppm/C, >=1W; procurement and derating UNVERIFIED",R013: 5 ohm SRC feedback. Exact MPN pending; old 20 ohm MPN invalid. Existing 2512 two-terminal Kelvin split-pad footprint provisional. Regulated 1.248V short: 0.312W; 3.3V fault: 2.178W; hardware protection not qualified.
+R527,B5_VDDI,20R,RT2512BKD7W20RL,YAGEO,FIT,Project:R_2512_KELVIN4 (커스텀 풋프린트 필요),"20Ω 0.1%,25ppm/°C;1W@70°C,derate to0W@125°C;local ambient≤85°C;MPN 발주 확인 필요","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: power upgrade closes conditional static-short resistor-rating gap; hardware current limiting NOT added. Fault measurement invalid; MCU disable supplements thermal margin. Simultaneous shorts/external backpower require test."
+R547,B5_VCI,100R,RT1206BRD07100RL,YAGEO,FIT,Project:R_1206_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+R737,B7_AVDDH1,3.01R,RT1206BRD073R01L,YAGEO,FIT,Project:R_1206_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: 3.01ohm; actual shunt and firmware generated from same contract. VGH peak/inrush remains qualification item."
+R747,B7_AVDDH2,3.01R,RT1206BRD073R01L,YAGEO,FIT,Project:R_1206_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+R757,B7_VGH,3.01R,RT1206BRD073R01L,YAGEO,FIT,Project:R_1206_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: 3.01ohm; actual shunt and firmware generated from same contract. VGH1 peak/inrush remains qualification item."
+U800,B8,RFM-0505S,RFM-0505S,RECOM,FIT,Project:RFM_SIP4 (커스텀 풋프린트 필요),"5V±10% 입력,5V/200mA 비안정화,기능절연",
+U810,B8,TPS7A1633DGNR,TPS7A1633DGNR,Texas Instruments,FIT,Project:TPS7A16_DGN8 (커스텀 풋프린트 필요),데이터시트 운용범위 적용,고정3.3V형 pin2 DNC 연결/동박 금지; EP 프로젝트9번
+R807,B8,20R,RT1206BRD0720RL,YAGEO,FIT,Project:R_1206_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+U1201,B12,TPD2EUSB30DRTR,TPD2EUSB30DRTR,Texas Instruments,FIT,Project:TPD2EUSB30_DRT3 (커스텀 land pattern 확인 필요),"DRT3, Cio typ0.7pF; VBR/VRWM 원문 확인","커넥터 바로 뒤, R1202/1203 앞. 전류 경로는 USB_GND."
+U1202,B12,TPD1E10B06DPYR,TPD1E10B06DPYR,Texas Instruments,FIT,Project:TPD1E10B06_DPY2 (확인 필요),6V standoff; 양방향; DPY2,두 단자 교환 가능. ESD 보호이며 지속 과전압/오접속 PD 전압 차단기가 아님.
+U1203,B12,TPD1E10B06DPYR,TPD1E10B06DPYR,Texas Instruments,FIT,Project:TPD1E10B06_DPY2 (확인 필요),6V standoff; 양방향; DPY2,두 단자 교환 가능. ESD 보호이며 지속 과전압/오접속 PD 전압 차단기가 아님.
+U1204,B12,TPD1E10B06DPYR,TPD1E10B06DPYR,Texas Instruments,FIT,Project:TPD1E10B06_DPY2 (확인 필요),6V standoff; 양방향; DPY2,두 단자 교환 가능. ESD 보호이며 지속 과전압/오접속 PD 전압 차단기가 아님.
+U1300,B13,SN74AXC2T45DCTR,SN74AXC2T45DCTR,Texas Instruments,FIT,Project:SN74AXC2T45_DCT8 (land pattern 확인 필요),DIR=VCCA -> A to B; VCC<0.1V시 high-Z; Ioff≤8uA(full temp),R014 / PD0 OE after rails valid. PB9 reset active low. J1312 to ONE master only.
+R767,B7_AVDDH2_GM,3.01R,RT1206BRD073R01L,YAGEO,FIT,Project:R_1206_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+R777,B7_VGH2,3.01R,RT1206BRD073R01L,YAGEO,FIT,Project:R_1206_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님. R1: 3.01ohm; actual shunt and firmware generated from same contract. VGH2 peak/inrush remains qualification item."
+R787,B7_VDDI_LPDP,20R,RT2512BKD7W20RL,YAGEO,FIT,Project:R_2512_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 1W candidate; 2512 manufacturer pad drawing/peak current UNVERIFIED","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+R797,B7_VDDI_OSC,20R,RT2512BKD7W20RL,YAGEO,FIT,Project:R_2512_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 1W candidate; 2512 manufacturer pad drawing/peak current UNVERIFIED","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+R847,B8_VGL2,20R,RT1206BRD0720RL,YAGEO,FIT,Project:R_1206_KELVIN4 (커스텀 풋프린트 필요),"0.1%, ≤25ppm/°C, 0.25W 요구; 발주 원문 확인","물리2단자/논리4핀; footprint net-tie groups 1,3 및2,4. 저항 1↔2는 단락 아님."
+U850,B8_PWR2,RFM-0505S,RFM-0505S,RECOM,FIT,Project:RFM_SIP4 (커스텀 풋프린트 필요),"5V±10% 입력,5V/200mA 비안정화,기능절연",
+U860,B8_PWR2,TPS7A1633DGNR,TPS7A1633DGNR,Texas Instruments,FIT,Project:TPS7A16_DGN8 (커스텀 풋프린트 필요),데이터시트 운용범위 적용,고정3.3V형 pin2 DNC 연결/동박 금지; EP 프로젝트9번

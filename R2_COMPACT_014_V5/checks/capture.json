@@ -1,0 +1,267 @@
+{
+  "X_P01_INPUT_AUX": {
+    "old_mil": [
+      46800,
+      33200
+    ],
+    "new_mil": [
+      30000,
+      21260
+    ],
+    "geometry": {
+      "segments": 157,
+      "labels": 45,
+      "pins": 93
+    }
+  },
+  "X_P02_VBAT_CTRL": {
+    "old_mil": [
+      46800,
+      33100
+    ],
+    "new_mil": [
+      30000,
+      21140
+    ],
+    "geometry": {
+      "segments": 148,
+      "labels": 50,
+      "pins": 97
+    }
+  },
+  "X_P03_DIG": {
+    "old_mil": [
+      33100,
+      23400
+    ],
+    "new_mil": [
+      21232,
+      15004
+    ],
+    "geometry": {
+      "segments": 99,
+      "labels": 36,
+      "pins": 80
+    }
+  },
+  "X_P04_VDDI_GROUP": {
+    "old_mil": [
+      46800,
+      33100
+    ],
+    "new_mil": [
+      29908,
+      21184
+    ],
+    "geometry": {
+      "segments": 203,
+      "labels": 77,
+      "pins": 136
+    }
+  },
+  "X_P05_VCI": {
+    "old_mil": [
+      33100,
+      23400
+    ],
+    "new_mil": [
+      21240,
+      15024
+    ],
+    "geometry": {
+      "segments": 92,
+      "labels": 34,
+      "pins": 77
+    }
+  },
+  "X_P06_IO_SYS": {
+    "old_mil": [
+      44000,
+      21800
+    ],
+    "new_mil": [
+      28124,
+      13980
+    ],
+    "geometry": {
+      "segments": 122,
+      "labels": 50,
+      "pins": 115
+    }
+  },
+  "X_P07_ANALOG": {
+    "old_mil": [
+      45300,
+      26500
+    ],
+    "new_mil": [
+      29044,
+      16936
+    ],
+    "geometry": {
+      "segments": 138,
+      "labels": 63,
+      "pins": 106
+    }
+  },
+  "X_P08_VGH": {
+    "old_mil": [
+      23400,
+      33200
+    ],
+    "new_mil": [
+      14968,
+      21292
+    ],
+    "geometry": {
+      "segments": 112,
+      "labels": 42,
+      "pins": 58
+    }
+  },
+  "X_P09_VGL": {
+    "old_mil": [
+      42300,
+      22800
+    ],
+    "new_mil": [
+      27052,
+      14604
+    ],
+    "geometry": {
+      "segments": 111,
+      "labels": 53,
+      "pins": 101
+    }
+  },
+  "X_P10_MCU": {
+    "old_mil": [
+      44000,
+      31000
+    ],
+    "new_mil": [
+      28144,
+      19820
+    ],
+    "geometry": {
+      "segments": 215,
+      "labels": 101,
+      "pins": 133
+    }
+  },
+  "X_P11_USB": {
+    "old_mil": [
+      46800,
+      33100
+    ],
+    "new_mil": [
+      29928,
+      21196
+    ],
+    "geometry": {
+      "segments": 126,
+      "labels": 37,
+      "pins": 85
+    }
+  },
+  "X_P12_DUT_TEST": {
+    "old_mil": [
+      46900,
+      33100
+    ],
+    "new_mil": [
+      30048,
+      21516
+    ],
+    "geometry": {
+      "segments": 152,
+      "labels": 103,
+      "pins": 124
+    }
+  },
+  "X_P13_MOSCATO_I2C": {
+    "old_mil": [
+      42000,
+      21800
+    ],
+    "new_mil": [
+      26860,
+      13932
+    ],
+    "geometry": {
+      "segments": 50,
+      "labels": 24,
+      "pins": 44
+    }
+  },
+  "X_P14_SELECT": {
+    "old_mil": [
+      43800,
+      22000
+    ],
+    "new_mil": [
+      28008,
+      14036
+    ],
+    "geometry": {
+      "segments": 90,
+      "labels": 45,
+      "pins": 45
+    }
+  },
+  "X_P15_EXT_DUT": {
+    "old_mil": [
+      42100,
+      30200
+    ],
+    "new_mil": [
+      26932,
+      19304
+    ],
+    "geometry": {
+      "segments": 95,
+      "labels": 50,
+      "pins": 76
+    }
+  },
+  "X_P16_VGL1": {
+    "old_mil": [
+      31000,
+      19500
+    ],
+    "new_mil": [
+      19840,
+      12512
+    ],
+    "geometry": {
+      "segments": 86,
+      "labels": 33,
+      "pins": 72
+    }
+  },
+  "X_P17_VGL2": {
+    "old_mil": [
+      31000,
+      19500
+    ],
+    "new_mil": [
+      19840,
+      12512
+    ],
+    "geometry": {
+      "segments": 86,
+      "labels": 33,
+      "pins": 71
+    }
+  },
+  "R2_CONSOLIDATED": {
+    "old_mil": [
+      93544,
+      94000
+    ],
+    "new_mil": [
+      59856,
+      60148
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "KiCad": "10.0.7",
+  "erc": 0,
+  "parts": 457,
+  "pins": 1276,
+  "changed_existing_pins": 4,
+  "new_pins": 20,
+  "channels": 12,
+  "NC": 34,
+  "grid_mil": 100,
+  "pages_including_root": 18,
+  "contract": "PASS",
+  "capture_static": "PASS",
+  "edif_sha256": "d2071f03bd2db8a59ca7cf0d3a6a5d9fbc555d63123746a1a53d3f79853f18eb",
+  "CIS_import": "pending",
+  "hardware": "HOLD"
+}

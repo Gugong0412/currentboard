@@ -1,0 +1,172 @@
+[
+  {
+    "Page": "P01_INPUT_AUX",
+    "Geometry": {
+      "segments": 157,
+      "labels": 45,
+      "pins": 93
+    },
+    "Parts": 25,
+    "Pins": 81
+  },
+  {
+    "Page": "P02_VBAT_CTRL",
+    "Geometry": {
+      "segments": 148,
+      "labels": 50,
+      "pins": 97
+    },
+    "Parts": 26,
+    "Pins": 76
+  },
+  {
+    "Page": "P03_DIG",
+    "Geometry": {
+      "segments": 99,
+      "labels": 36,
+      "pins": 80
+    },
+    "Parts": 24,
+    "Pins": 67
+  },
+  {
+    "Page": "P04_VDDI_GROUP",
+    "Geometry": {
+      "segments": 203,
+      "labels": 77,
+      "pins": 136
+    },
+    "Parts": 39,
+    "Pins": 117
+  },
+  {
+    "Page": "P05_VCI",
+    "Geometry": {
+      "segments": 92,
+      "labels": 34,
+      "pins": 77
+    },
+    "Parts": 23,
+    "Pins": 65
+  },
+  {
+    "Page": "P06_IO_SYS",
+    "Geometry": {
+      "segments": 122,
+      "labels": 50,
+      "pins": 115
+    },
+    "Parts": 32,
+    "Pins": 89
+  },
+  {
+    "Page": "P07_ANALOG",
+    "Geometry": {
+      "segments": 138,
+      "labels": 63,
+      "pins": 106
+    },
+    "Parts": 25,
+    "Pins": 94
+  },
+  {
+    "Page": "P08_VGH",
+    "Geometry": {
+      "segments": 112,
+      "labels": 42,
+      "pins": 58
+    },
+    "Parts": 16,
+    "Pins": 52
+  },
+  {
+    "Page": "P09_VGL",
+    "Geometry": {
+      "segments": 111,
+      "labels": 53,
+      "pins": 101
+    },
+    "Parts": 27,
+    "Pins": 93
+  },
+  {
+    "Page": "P10_MCU",
+    "Geometry": {
+      "segments": 215,
+      "labels": 101,
+      "pins": 133
+    },
+    "Parts": 33,
+    "Pins": 115
+  },
+  {
+    "Page": "P11_USB",
+    "Geometry": {
+      "segments": 126,
+      "labels": 37,
+      "pins": 85
+    },
+    "Parts": 20,
+    "Pins": 70
+  },
+  {
+    "Page": "P12_DUT_TEST",
+    "Geometry": {
+      "segments": 152,
+      "labels": 103,
+      "pins": 124
+    },
+    "Parts": 75,
+    "Pins": 104
+  },
+  {
+    "Page": "P13_MOSCATO_I2C",
+    "Geometry": {
+      "segments": 50,
+      "labels": 24,
+      "pins": 44
+    },
+    "Parts": 15,
+    "Pins": 37
+  },
+  {
+    "Page": "P14_SELECT",
+    "Geometry": {
+      "segments": 90,
+      "labels": 45,
+      "pins": 45
+    },
+    "Parts": 15,
+    "Pins": 45
+  },
+  {
+    "Page": "P15_EXT_DUT",
+    "Geometry": {
+      "segments": 95,
+      "labels": 50,
+      "pins": 76
+    },
+    "Parts": 19,
+    "Pins": 57
+  },
+  {
+    "Page": "P16_VGL1",
+    "Geometry": {
+      "segments": 86,
+      "labels": 33,
+      "pins": 72
+    },
+    "Parts": 19,
+    "Pins": 57
+  },
+  {
+    "Page": "P17_VGL2",
+    "Geometry": {
+      "segments": 86,
+      "labels": 33,
+      "pins": 71
+    },
+    "Parts": 19,
+    "Pins": 57
+  }
+]

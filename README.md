@@ -1,3 +1,13 @@
+# DDI R2 회로도 V5 · KiCad R014 / Capture 017
+
+**[V5 전체 ZIP 다운로드](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_COMPACT_014_V5.zip)** · [V5 폴더](R2_COMPACT_014_V5/) · [변경 내역과 외부 VGL 사용법](R2_COMPACT_014_V5/CHANGES_KO.md)
+
+압축을 풀고 V5 폴더의 `START.html`을 여세요. [KiCad](R2_COMPACT_014_V5/KiCad/) · [Capture 17.2 통합 EDIF](R2_COMPACT_014_V5/Capture/R2_COMPACT_017_V5.edf) · [검증 결과](R2_COMPACT_014_V5/checks/summary.json)
+
+V5는 검토용입니다. 실제 Capture 가져오기와 하드웨어 검증은 남아 있습니다. 저장소 최상위의 KiCad, Capture, START.html과 아래 설계 보고서는 V4 기준입니다.
+
+---
+
 # DDI R2 회로도 V4 · KiCad R014 / Capture 017
 
 ## Capture P01~P17 설계 검토 보고서
