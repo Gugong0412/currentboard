@@ -4,6 +4,6 @@
 
 | 검토일 | 대상 | 검토 보고서 | 설계 답변 |
 |---|---|---|---|
-| 2026-12-20 | KiCad R014 / Capture 017 V4 | [R014 · Capture 017 검토 보고서](2026-12-20/R014_Capture017_검토_보고서.md) | 미작성 |
+| 2026-12-20 | KiCad R014 / Capture 017 V4 | [R014 · Capture 017 검토 보고서](2026-12-20/R014_Capture017_검토_보고서.md) | [설계 답변 · 변경안 협의 중](2026-12-20/R014_Capture017_설계_답변.md) |
 
 이전 검토(R2_REPAIRED_006~008)는 `codex/r2-schematic-verified` 브랜치의 `feedback/`에 있습니다.
