@@ -1,0 +1,281 @@
+﻿페이지,참조,값,실장,핀·넷,역할과 실장 판단
+P01,C100,100n,FIT,1 1_1 → VIN_12V_RAW / 2 2_2 → GND,입력 또는 보호 출력 저장·바이패스. 전압 바이어스와 전원 투입 시 에너지를 확인한다.
+P01,C101,100n,FIT,1 1_1 → /B1/PWR_DVDT / 2 2_2 → PWR_RTN,출력 기울기를 제한한다. RTN에 귀환하며 보호 출력 용량과 돌입전류를 함께 본다.
+P01,C102,47u,FIT,1 +_1 → VIN_12V_PROT / 2 -_2 → GND,입력 또는 보호 출력 저장·바이패스. 전압 바이어스와 전원 투입 시 에너지를 확인한다.
+P01,C103,100n,FIT,1 1_1 → VIN_12V_PROT / 2 2_2 → GND,입력 또는 보호 출력 저장·바이패스. 전압 바이어스와 전원 투입 시 에너지를 확인한다.
+P01,C104,4.7u,FIT,1 1_1 → VIN_12V_RAW / 2 2_2 → GND,입력 또는 보호 출력 저장·바이패스. 전압 바이어스와 전원 투입 시 에너지를 확인한다.
+P01,C200,10u,FIT,1 1_1 → VIN_12V_PROT / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P01,C201,10u,FIT,1 1_1 → VIN_12V_PROT / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P01,C202,100n,FIT,1 1_1 → VIN_12V_PROT / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P01,C203,22u,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P01,C204,22u,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P01,C205,3.3n,FIT,1 1_1 → /B2/AUX_5V_SS / 2 2_2 → GND,기동 기울기 제어. LDO에서는 NR 잡음 저감도 담당한다.
+P01,R100,110k,FIT,1 1_1 → VIN_12V_RAW / 2 2_2 → /B1/PWR_UVLO,UVLO·OVP 공용 분압. 두 문턱과 저항 공차를 함께 평가한다.
+P01,R101,4.99k,FIT,1 1_1 → /B1/PWR_UVLO / 2 2_2 → /B1/PWR_OVP,UVLO·OVP 공용 분압. 두 문턱과 저항 공차를 함께 평가한다.
+P01,R102,10k,FIT,1 1_1 → /B1/PWR_OVP / 2 2_2 → PWR_RTN,UVLO·OVP 공용 분압. 두 문턱과 저항 공차를 함께 평가한다.
+P01,R103,8.06k,FIT,1 1_1 → /B1/PWR_ILIM / 2 2_2 → PWR_RTN,ILIM 설정. 12 / 8.06 ≈ 1.489 A이며 DUT 전류와 입력 전류를 구분한다.
+P01,R104,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PWR_FLT_N,오픈드레인 FLT를 CTRL_3V3로 올려 MCU 입력 전압을 제한한다.
+P01,R200,523k,FIT,1 1_1 → AUX_5V / 2 2_2 → /B2/AUX_5V_FB_MID,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P01,R201,2k,FIT,1 1_1 → /B2/AUX_5V_FB_MID / 2 2_2 → /B2/AUX_5V_FB,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P01,R202,100k,FIT,1 1_1 → /B2/AUX_5V_FB / 2 2_2 → GND,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P01,R203,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PG_AUX_5V,PG 풀업. 내부 조정기만 감시하며 EXT 전압 판정에 사용하지 않는다.
+P02,C300,10u,FIT,1 1_1 → VIN_12V_PROT / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P02,C301,10u,FIT,1 1_1 → VIN_12V_PROT / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P02,C302,100n,FIT,1 1_1 → VIN_12V_PROT / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P02,C303,22u,FIT,1 1_1 → VBAT_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P02,C304,22u,FIT,1 1_1 → VBAT_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P02,C305,3.3n,FIT,1 1_1 → /B3/VBAT_SS / 2 2_2 → GND,기동 기울기 제어. LDO에서는 NR 잡음 저감도 담당한다.
+P02,C400,22u,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P02,C401,22u,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P02,C402,100n,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P02,C403,22u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P02,C404,22u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P02,C405,100n,FIT,1 1_1 → /B4/CTRL_3V3_NR_SS / 2 2_2 → GND,기동 기울기 제어. LDO에서는 NR 잡음 저감도 담당한다.
+P02,C406,100p,DNP,1 1_1 → CTRL_3V3 / 2 2_2 → /B4/CTRL_3V3_FB,피드포워드 후보. 실장 전 위상 여유와 기동 파형을 검토한다.
+P02,R300,374k,FIT,1 1_1 → VBAT_INT / 2 2_2 → /B3/VBAT_FB_MID,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P02,R301,1k,FIT,1 1_1 → /B3/VBAT_FB_MID / 2 2_2 → /B3/VBAT_FB,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P02,R302,100k,FIT,1 1_1 → /B3/VBAT_FB / 2 2_2 → GND,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P02,R303,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VBAT,PG 풀업. 내부 조정기만 감시하며 EXT 전압 판정에 사용하지 않는다.
+P02,R304,100k,FIT,1 1_1 → EN_VBAT / 2 2_2 → GND,VBAT EN을 초기 Low로 유지한다.
+P02,R305,1k,FIT,1 1_1 → VBAT_INT / 2 2_2 → GND,VBAT_INT 잔류 전하를 방전한다. 외부 선택 시 EXT 방전 경로가 없다.
+P02,R400,30.9k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → /B4/CTRL_3V3_FB_MID,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P02,R401,350R,FIT,1 1_1 → /B4/CTRL_3V3_FB_MID / 2 2_2 → /B4/CTRL_3V3_FB,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P02,R402,10k,FIT,1 1_1 → /B4/CTRL_3V3_FB / 2 2_2 → GND,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P02,R404,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PG_CTRL_3V3,PG 풀업. 내부 조정기만 감시하며 EXT 전압 판정에 사용하지 않는다.
+P03,C500,10u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P03,C502,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P03,C503,22u,FIT,1 1_1 → VDDI_DIG_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P03,C504,22u,FIT,1 1_1 → VDDI_DIG_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P03,C505,100n,FIT,1 1_1 → VDDI_DIG_NR_SS / 2 2_2 → GND,기동 기울기 제어. LDO에서는 NR 잡음 저감도 담당한다.
+P03,C506,100p,DNP,1 1_1 → VDDI_DIG_FB_SEL / 2 2_2 → VDDI_DIG_FB,피드포워드 후보. 실장 전 위상 여유와 기동 파형을 검토한다.
+P03,C700,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P03,C701,1n,DNP,1 1_1 → /B7_VDDI_DIG/VDDI_DIG_INA_P / 2 2_2 → /B7_VDDI_DIG/VDDI_DIG_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P03,C702,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P03,R500,5.60k,FIT,1 1_1 → VDDI_DIG_FB_SEL / 2 2_2 → VDDI_DIG_FB,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P03,R502,10k,FIT,1 1_1 → VDDI_DIG_FB / 2 2_2 → GND,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P03,R503,100k,FIT,1 1_1 → EN_VDDI_DIG / 2 2_2 → GND,EN 풀다운. MCU 초기화 전 무의도 기동을 억제한다.
+P03,R504,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VDDI_DIG,PG 풀업. 내부 조정기만 감시하며 EXT 전압 판정에 사용하지 않는다.
+P03,R505,0R,DNP,1 1_1 → VDDI_DIG_DUT / 2 2_2 → VDDI_DIG_FB_SEL,FB 선택용 링크. INT 쪽만 실장하고 DUT 링크와 동시 실장을 금지한다.
+P03,R506,0R,FIT,1 1_1 → VDDI_DIG_INT / 2 2_2 → VDDI_DIG_FB_SEL,FB 선택용 링크. INT 쪽만 실장하고 DUT 링크와 동시 실장을 금지한다.
+P03,R507,5R,FIT,1 FORCE_SRC_1 → VDDI_DIG_SRC / 2 FORCE_DUT_2 → VDDI_DIG_DUT / 3 SENSE_SRC_3 → VDDI_DIG_SNS_SRC / 4 SENSE_DUT_4 → VDDI_DIG_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P03,R508,220R,DNP,1 1_1 → VDDI_DIG_INT / 2 2_2 → GND,INT 최소 부하 후보. 기본 DNP이며 션트와 외부 경로에서 제외한다.
+P03,R700,0R,FIT,1 1_1 → VDDI_DIG_SNS_SRC / 2 2_2 → /B7_VDDI_DIG/VDDI_DIG_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P03,R701,0R,FIT,1 1_1 → VDDI_DIG_SNS_DUT / 2 2_2 → /B7_VDDI_DIG/VDDI_DIG_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P03,R702,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VDDI_DIG_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P03,R708,2.2k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → I2C1_SDA,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P03,R709,2.2k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → I2C1_SCL,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P04,C520,10u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P04,C522,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P04,C523,22u,FIT,1 1_1 → VDDI_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P04,C524,22u,FIT,1 1_1 → VDDI_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P04,C525,100n,FIT,1 1_1 → VDDI_NR_SS / 2 2_2 → GND,기동 기울기 제어. LDO에서는 NR 잡음 저감도 담당한다.
+P04,C526,100p,DNP,1 1_1 → VDDI_FB_SEL / 2 2_2 → VDDI_FB,피드포워드 후보. 실장 전 위상 여유와 기동 파형을 검토한다.
+P04,C710,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P04,C711,1n,DNP,1 1_1 → /B7_VDDI/VDDI_INA_P / 2 2_2 → /B7_VDDI/VDDI_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P04,C712,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P04,C780,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P04,C781,1n,DNP,1 1_1 → /B7_VDDI_LPDP/VDDI_LPDP_INA_P / 2 2_2 → /B7_VDDI_LPDP/VDDI_LPDP_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P04,C782,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P04,C790,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P04,C791,1n,DNP,1 1_1 → /B7_VDDI_OSC/VDDI_OSC_INA_P / 2 2_2 → /B7_VDDI_OSC/VDDI_OSC_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P04,C792,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P04,R520,12.4k,FIT,1 1_1 → VDDI_FB_SEL / 2 2_2 → VDDI_FB_MID,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P04,R521,226R,FIT,1 1_1 → VDDI_FB_MID / 2 2_2 → VDDI_FB,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P04,R522,10k,FIT,1 1_1 → VDDI_FB / 2 2_2 → GND,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P04,R523,100k,FIT,1 1_1 → EN_VDDI / 2 2_2 → GND,EN 풀다운. MCU 초기화 전 무의도 기동을 억제한다.
+P04,R524,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VDDI,PG 풀업. 내부 조정기만 감시하며 EXT 전압 판정에 사용하지 않는다.
+P04,R525,0R,DNP,1 1_1 → VDDI_DUT / 2 2_2 → VDDI_FB_SEL,FB 선택용 링크. INT 쪽만 실장하고 DUT 링크와 동시 실장을 금지한다.
+P04,R526,0R,FIT,1 1_1 → VDDI_INT / 2 2_2 → VDDI_FB_SEL,FB 선택용 링크. INT 쪽만 실장하고 DUT 링크와 동시 실장을 금지한다.
+P04,R527,20R,FIT,1 FORCE_SRC_1 → VDDI_SRC / 2 FORCE_DUT_2 → VDDI_DUT / 3 SENSE_SRC_3 → VDDI_SNS_SRC / 4 SENSE_DUT_4 → VDDI_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P04,R528,330R,DNP,1 1_1 → VDDI_INT / 2 2_2 → GND,INT 최소 부하 후보. 기본 DNP이며 션트와 외부 경로에서 제외한다.
+P04,R710,0R,FIT,1 1_1 → VDDI_SNS_SRC / 2 2_2 → /B7_VDDI/VDDI_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P04,R711,0R,FIT,1 1_1 → VDDI_SNS_DUT / 2 2_2 → /B7_VDDI/VDDI_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P04,R712,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VDDI_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P04,R780,0R,FIT,1 1_1 → VDDI_LPDP_SNS_SRC / 2 2_2 → /B7_VDDI_LPDP/VDDI_LPDP_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P04,R781,0R,FIT,1 1_1 → VDDI_LPDP_SNS_DUT / 2 2_2 → /B7_VDDI_LPDP/VDDI_LPDP_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P04,R782,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VDDI_LPDP_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P04,R787,20R,FIT,1 FORCE_SRC_1 → VDDI_SRC / 2 FORCE_DUT_2 → VDDI_LPDP_DUT / 3 SENSE_SRC_3 → VDDI_LPDP_SNS_SRC / 4 SENSE_DUT_4 → VDDI_LPDP_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P04,R790,0R,FIT,1 1_1 → VDDI_OSC_SNS_SRC / 2 2_2 → /B7_VDDI_OSC/VDDI_OSC_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P04,R791,0R,FIT,1 1_1 → VDDI_OSC_SNS_DUT / 2 2_2 → /B7_VDDI_OSC/VDDI_OSC_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P04,R792,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VDDI_OSC_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P04,R797,20R,FIT,1 FORCE_SRC_1 → VDDI_SRC / 2 FORCE_DUT_2 → VDDI_OSC_DUT / 3 SENSE_SRC_3 → VDDI_OSC_SNS_SRC / 4 SENSE_DUT_4 → VDDI_OSC_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P05,C540,10u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P05,C542,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P05,C543,22u,FIT,1 1_1 → VCI_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P05,C544,22u,FIT,1 1_1 → VCI_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P05,C545,100n,FIT,1 1_1 → VCI_NR_SS / 2 2_2 → GND,기동 기울기 제어. LDO에서는 NR 잡음 저감도 담당한다.
+P05,C546,100p,DNP,1 1_1 → VCI_FB_SEL / 2 2_2 → VCI_FB,피드포워드 후보. 실장 전 위상 여유와 기동 파형을 검토한다.
+P05,C720,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P05,C721,1n,DNP,1 1_1 → /B7_VCI/VCI_INA_P / 2 2_2 → /B7_VCI/VCI_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P05,C722,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P05,R540,27.4k,FIT,1 1_1 → VCI_FB_SEL / 2 2_2 → VCI_FB_MID,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P05,R541,287R,FIT,1 1_1 → VCI_FB_MID / 2 2_2 → VCI_FB,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P05,R542,10k,FIT,1 1_1 → VCI_FB / 2 2_2 → GND,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P05,R543,100k,FIT,1 1_1 → EN_VCI / 2 2_2 → GND,EN 풀다운. MCU 초기화 전 무의도 기동을 억제한다.
+P05,R544,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VCI,PG 풀업. 내부 조정기만 감시하며 EXT 전압 판정에 사용하지 않는다.
+P05,R545,0R,DNP,1 1_1 → VCI_DUT / 2 2_2 → VCI_FB_SEL,FB 선택용 링크. INT 쪽만 실장하고 DUT 링크와 동시 실장을 금지한다.
+P05,R546,0R,FIT,1 1_1 → VCI_INT / 2 2_2 → VCI_FB_SEL,FB 선택용 링크. INT 쪽만 실장하고 DUT 링크와 동시 실장을 금지한다.
+P05,R547,100R,FIT,1 FORCE_SRC_1 → VCI_SRC / 2 FORCE_DUT_2 → VCI_DUT / 3 SENSE_SRC_3 → VCI_SNS_SRC / 4 SENSE_DUT_4 → VCI_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P05,R548,560R,DNP,1 1_1 → VCI_INT / 2 2_2 → GND,INT 최소 부하 후보. 기본 DNP이며 션트와 외부 경로에서 제외한다.
+P05,R720,0R,FIT,1 1_1 → VCI_SNS_SRC / 2 2_2 → /B7_VCI/VCI_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P05,R721,0R,FIT,1 1_1 → VCI_SNS_DUT / 2 2_2 → /B7_VCI/VCI_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P05,R722,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VCI_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P06,C600,10u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P06,C602,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P06,C603,22u,FIT,1 1_1 → PP1V2_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P06,C604,22u,FIT,1 1_1 → PP1V2_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P06,C605,100n,FIT,1 1_1 → /B6_IO/VDDIO1V2_NR_SS / 2 2_2 → GND,기동 기울기 제어. LDO에서는 NR 잡음 저감도 담당한다.
+P06,C606,100p,DNP,1 1_1 → PP1V2_INT / 2 2_2 → /B6_IO/VDDIO1V2_FB,피드포워드 후보. 실장 전 위상 여유와 기동 파형을 검토한다.
+P06,C620,10u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P06,C622,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,입력 저장·고주파 바이패스. 가까운 전원 패드와 로컬 귀환으로 연결한다.
+P06,C623,22u,FIT,1 1_1 → PP1V8_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P06,C624,22u,FIT,1 1_1 → PP1V8_INT / 2 2_2 → GND,출력 안정화·부하 과도 대응. 정격 전압에서의 실효 용량과 ESR을 확인한다.
+P06,C625,100n,FIT,1 1_1 → /B6_SYS/SYS_1V8_NR_SS / 2 2_2 → GND,기동 기울기 제어. LDO에서는 NR 잡음 저감도 담당한다.
+P06,C626,100p,DNP,1 1_1 → PP1V8_INT / 2 2_2 → /B6_SYS/SYS_1V8_FB,피드포워드 후보. 실장 전 위상 여유와 기동 파형을 검토한다.
+P06,C1300,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P06,C1301,100n,FIT,1 1_1 → VDDIO1V2 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P06,R600,5k,FIT,1 1_1 → PP1V2_INT / 2 2_2 → /B6_IO/VDDIO1V2_FB,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P06,R602,10k,FIT,1 1_1 → /B6_IO/VDDIO1V2_FB / 2 2_2 → GND,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P06,R603,100k,FIT,1 1_1 → EN_VDDIO1V2 / 2 2_2 → GND,EN 풀다운. MCU 초기화 전 무의도 기동을 억제한다.
+P06,R604,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PG_VDDIO1V2,PG 풀업. 내부 조정기만 감시하며 EXT 전압 판정에 사용하지 않는다.
+P06,R620,12.4k,FIT,1 1_1 → PP1V8_INT / 2 2_2 → /B6_SYS/SYS_1V8_FB_MID,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P06,R621,100R,FIT,1 1_1 → /B6_SYS/SYS_1V8_FB_MID / 2 2_2 → /B6_SYS/SYS_1V8_FB,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P06,R622,10k,FIT,1 1_1 → /B6_SYS/SYS_1V8_FB / 2 2_2 → GND,출력 분압. 하단 저항과 직렬 상단 합계로 계산한다. FB_MID는 중간 노드다.
+P06,R623,100k,FIT,1 1_1 → EN_SYS_1V8 / 2 2_2 → GND,EN 풀다운. MCU 초기화 전 무의도 기동을 억제한다.
+P06,R624,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → PG_SYS_1V8,PG 풀업. 내부 조정기만 감시하며 EXT 전압 판정에 사용하지 않는다.
+P06,R1300,10k,FIT,1 1_1 → MOS_RESET_N_3V3 / 2 2_2 → GND,MCU RESET 명령의 초기 Low 확보.
+P06,R1302,47R,FIT,1 1_1 → MOS_RESET_B / 2 2_2 → MCU_RESET_N_1V2,변환기 출력 직렬 댐핑. 공통 풀다운과 자동 High 전압을 함께 계산한다.
+P06,R1304,10k,FIT,1 1_1 → MOSCATO_RESET_N_1V2 / 2 2_2 → GND,J1300.2 공통 풀다운. 개방 RESET 전압을 낮춘다.
+P06,R1306,1k,FIT,1 1_1 → VDDIO1V2 / 2 2_2 → MAN_RESET_N,수동 RESET 해제 풀업. 10 kΩ 공통 풀다운에 대해 High를 확보한다.
+P07,C730,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P07,C731,1n,DNP,1 1_1 → /B7_AVDDH1/AVDDH1_INA_P / 2 2_2 → /B7_AVDDH1/AVDDH1_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P07,C732,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P07,C740,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P07,C741,1n,DNP,1 1_1 → /B7_AVDDH2/AVDDH2_S_O_INA_P / 2 2_2 → /B7_AVDDH2/AVDDH2_S_O_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P07,C742,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P07,C760,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P07,C761,1n,DNP,1 1_1 → /B7_AVDDH2_GM/AVDDH2_GM_INA_P / 2 2_2 → /B7_AVDDH2_GM/AVDDH2_GM_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P07,C762,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P07,R730,0R,FIT,1 1_1 → AVDDH1_SNS_SRC / 2 2_2 → /B7_AVDDH1/AVDDH1_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P07,R731,0R,FIT,1 1_1 → AVDDH1_SNS_DUT / 2 2_2 → /B7_AVDDH1/AVDDH1_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P07,R732,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_AVDDH1_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P07,R737,3.01R,FIT,1 FORCE_SRC_1 → AVDDH1_SRC / 2 FORCE_DUT_2 → AVDDH1_DUT / 3 SENSE_SRC_3 → AVDDH1_SNS_SRC / 4 SENSE_DUT_4 → AVDDH1_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P07,R740,0R,FIT,1 1_1 → AVDDH2_S_O_SNS_SRC / 2 2_2 → /B7_AVDDH2/AVDDH2_S_O_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P07,R741,0R,FIT,1 1_1 → AVDDH2_S_O_SNS_DUT / 2 2_2 → /B7_AVDDH2/AVDDH2_S_O_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P07,R742,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_AVDDH2_S_O_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P07,R747,3.01R,FIT,1 FORCE_SRC_1 → AVDDH2_SRC / 2 FORCE_DUT_2 → AVDDH2_S_O_DUT / 3 SENSE_SRC_3 → AVDDH2_S_O_SNS_SRC / 4 SENSE_DUT_4 → AVDDH2_S_O_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P07,R760,0R,FIT,1 1_1 → AVDDH2_GM_SNS_SRC / 2 2_2 → /B7_AVDDH2_GM/AVDDH2_GM_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P07,R761,0R,FIT,1 1_1 → AVDDH2_GM_SNS_DUT / 2 2_2 → /B7_AVDDH2_GM/AVDDH2_GM_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P07,R762,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_AVDDH2_GM_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P07,R767,3.01R,FIT,1 FORCE_SRC_1 → AVDDH2_SRC / 2 FORCE_DUT_2 → AVDDH2_GM_DUT / 3 SENSE_SRC_3 → AVDDH2_GM_SNS_SRC / 4 SENSE_DUT_4 → AVDDH2_GM_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P08,C750,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P08,C751,1n,DNP,1 1_1 → /B7_VGH/VGH1_INA_P / 2 2_2 → /B7_VGH/VGH1_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P08,C752,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P08,C770,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P08,C771,1n,DNP,1 1_1 → /B7_VGH2/VGH2_INA_P / 2 2_2 → /B7_VGH2/VGH2_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P08,C772,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P08,R750,0R,FIT,1 1_1 → VGH1_SNS_SRC / 2 2_2 → /B7_VGH/VGH1_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P08,R751,0R,FIT,1 1_1 → VGH1_SNS_DUT / 2 2_2 → /B7_VGH/VGH1_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P08,R752,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VGH1_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P08,R757,3.01R,FIT,1 FORCE_SRC_1 → VGH1_SRC / 2 FORCE_DUT_2 → VGH1_DUT / 3 SENSE_SRC_3 → VGH1_SNS_SRC / 4 SENSE_DUT_4 → VGH1_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P08,R770,0R,FIT,1 1_1 → VGH2_SNS_SRC / 2 2_2 → /B7_VGH2/VGH2_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P08,R771,0R,FIT,1 1_1 → VGH2_SNS_DUT / 2 2_2 → /B7_VGH2/VGH2_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P08,R772,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → ALERT_VGH2_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P08,R777,3.01R,FIT,1 FORCE_SRC_1 → VGH2_SRC / 2 FORCE_DUT_2 → VGH2_DUT / 3 SENSE_SRC_3 → VGH2_SNS_SRC / 4 SENSE_DUT_4 → VGH2_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P09,C830,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,C831,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,C832,100n,FIT,1 1_1 → F1_3V3 / 2 2_2 → GND_F1,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,C833,1u,FIT,1 1_1 → F1_3V3 / 2 2_2 → GND_F1,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,C880,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,C881,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,C882,100n,FIT,1 1_1 → F2_3V3 / 2 2_2 → GND_F2,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,C883,1u,FIT,1 1_1 → F2_3V3 / 2 2_2 → GND_F2,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,C890,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P09,R830,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MUX0_SDA,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R831,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MUX0_SCL,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R832,2.2k,FIT,1 1_1 → F1_3V3 / 2 2_2 → I2C3_SDA_F1,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R833,2.2k,FIT,1 1_1 → F1_3V3 / 2 2_2 → I2C3_SCL_F1,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R880,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MUX1_SDA,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R881,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MUX1_SCL,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R882,2.2k,FIT,1 1_1 → F2_3V3 / 2 2_2 → I2C3_SDA_F2,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R883,2.2k,FIT,1 1_1 → F2_3V3 / 2 2_2 → I2C3_SCL_F2,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R890,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MUX_RST_N,MUX RESET 풀업. PD1은 오픈드레인으로 해제한다.
+P09,R891,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MUX_INT0_N,MUX 인터럽트 유휴 High 유지. INA ALERT와 별도다.
+P09,R892,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MUX_INT1_N,MUX 인터럽트 유휴 High 유지. INA ALERT와 별도다.
+P09,R893,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MUX_INT_N,MUX 인터럽트 유휴 High 유지. INA ALERT와 별도다.
+P09,R894,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → I2C3_SDA,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P09,R895,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → I2C3_SCL,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P10,C1100,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P10,C1101,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P10,C1102,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P10,C1103,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P10,C1104,4.7u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P10,C1105,1u,FIT,1 1_1 → MCU_VREF / 2 2_2 → GND,VREF+ 전원 링크 및 로컬 필터. MCU 입력 바로 옆에 배치한다.
+P10,C1106,100n,FIT,1 1_1 → MCU_VREF / 2 2_2 → GND,VREF+ 전원 링크 및 로컬 필터. MCU 입력 바로 옆에 배치한다.
+P10,C1107,12p,FIT,1 1_1 → HSE_IN / 2 2_2 → GND,HSE 부하. 두 커패시터 직렬 등가에 기생 용량을 더한다.
+P10,C1108,12p,FIT,1 1_1 → /B11_CLOCK/HSE_XTAL_OUT / 2 2_2 → GND,HSE 부하. 두 커패시터 직렬 등가에 기생 용량을 더한다.
+P10,C1109,100n,FIT,1 1_1 → MCU_NRST / 2 2_2 → GND,MCU NRST 초기 상태 및 RC 필터. 내부 풀업과 실제 임계값은 별도다.
+P10,C1110,4.7u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P10,R1100,10k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MCU_NRST,MCU NRST 초기 상태 및 RC 필터. 내부 풀업과 실제 임계값은 별도다.
+P10,R1102,0R,FIT,1 1_1 → HSE_OUT / 2 2_2 → /B11_CLOCK/HSE_XTAL_OUT,발진기 구동 조정용 직렬 링크. 크리스털 최대 구동과 기동 여유를 확인한다.
+P10,R1103,0R,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MCU_VREF,VREF+ 전원 링크 및 로컬 필터. MCU 입력 바로 옆에 배치한다.
+P10,R1104,33R,FIT,1 1_1 → SWDIO / 2 2_2 → SWDIO_MCU,디버그 선로 에지 감쇠. 케이블과 드라이버 임피던스로 최종 확인한다.
+P10,R1105,33R,FIT,1 1_1 → SWCLK / 2 2_2 → SWCLK_MCU,디버그 선로 에지 감쇠. 케이블과 드라이버 임피던스로 최종 확인한다.
+P10,R1500,3.3k,FIT,1 1_1 → AUX_5V / 2 2_2 → D1500_A,표시 LED 전류 제한. 실제 Vf와 광도 및 GPIO 구동 조건을 대조한다.
+P10,R1501,1.5k,FIT,1 1_1 → LED_STATUS / 2 2_2 → D1501_A,표시 LED 전류 제한. 실제 Vf와 광도 및 GPIO 구동 조건을 대조한다.
+P10,R1502,1.5k,FIT,1 1_1 → LED_FAULT / 2 2_2 → D1502_A,표시 LED 전류 제한. 실제 Vf와 광도 및 GPIO 구동 조건을 대조한다.
+P11,C1200,100n,FIT,1 1_1 → USB_VBUS / 2 2_2 → USB_GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P11,C1201,100n,FIT,1 1_1 → /B12_ISOLATOR/USB_3V3_LOCAL / 2 2_2 → USB_GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P11,C1202,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P11,C1203,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P11,C1204,1u,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P11,C1205,1u,FIT,1 1_1 → USB_VBUS / 2 2_2 → USB_GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P11,R1200,5.1k,FIT,1 1_1 → /B12_CONNECTOR/USB_CC1 / 2 2_2 → USB_GND,USB-C CC별 독립 Rd. 두 선을 서로 묶지 않는다.
+P11,R1201,5.1k,FIT,1 1_1 → /B12_CONNECTOR/USB_CC2 / 2 2_2 → USB_GND,USB-C CC별 독립 Rd. 두 선을 서로 묶지 않는다.
+P11,R1202,24R,FIT,1 1_1 → USB_DP_CONN / 2 2_2 → /B12_ISOLATOR/USB_DP_UP,USB D± 직렬 종단. 양쪽 드라이버별로 분리하고 차동 배선과 함께 확인한다.
+P11,R1203,24R,FIT,1 1_1 → USB_DM_CONN / 2 2_2 → /B12_ISOLATOR/USB_DM_UP,USB D± 직렬 종단. 양쪽 드라이버별로 분리하고 차동 배선과 함께 확인한다.
+P11,R1204,24R,FIT,1 1_1 → /B12_ISOLATOR/USB_DP_ISO / 2 2_2 → USB_DP_MCU,USB D± 직렬 종단. 양쪽 드라이버별로 분리하고 차동 배선과 함께 확인한다.
+P11,R1205,24R,FIT,1 1_1 → /B12_ISOLATOR/USB_DM_ISO / 2 2_2 → USB_DM_MCU,USB D± 직렬 종단. 양쪽 드라이버별로 분리하고 차동 배선과 함께 확인한다.
+P11,R1206,0R,FIT,1 1_1 → /B12_CONNECTOR/USB_SHIELD / 2 2_2 → USB_GND,셸과 USB_GND 연결 링크. 보드 GND로 귀환하지 않는다.
+P11,R1207,100k,FIT,1 1_1 → USB_ATTACH_3V3 / 2 2_2 → GND,절연기 PIN 입력 풀다운. MCU 부팅 전 USB 연결 상태를 제어한다.
+P13,C1310,100n,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P13,C1311,100n,FIT,1 1_1 → SYS_1V8 / 2 2_2 → GND,전원 저장·고주파 바이패스. 표시된 두 넷 사이에 두고 전원 핀과의 루프 면적을 줄인다.
+P13,R1310,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MOS_I2C2_SDA_3V3,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P13,R1311,4.7k,FIT,1 1_1 → CTRL_3V3 / 2 2_2 → MOS_I2C2_SCL_3V3,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P13,R1312,2.2k,DNP,1 1_1 → SYS_1V8 / 2 2_2 → MOSCATO_SDA_1V8,MOSCATO 측 예비 풀업. 실물 1 kΩ과의 병렬 부하를 피하도록 미실장한다.
+P13,R1313,2.2k,DNP,1 1_1 → SYS_1V8 / 2 2_2 → MOSCATO_SCL_1V8,MOSCATO 측 예비 풀업. 실물 1 kΩ과의 병렬 부하를 피하도록 미실장한다.
+P13,R1314,10k,FIT,1 1_1 → SYS_1V8 / 2 2_2 → MOS_MCU_SDA_1V8,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P13,R1315,10k,FIT,1 1_1 → SYS_1V8 / 2 2_2 → MOS_MCU_SCL_1V8,"버스 풀업. 선택 시 병렬 합성 저항, ACK sink 전류와 0.8473RC를 확인한다."
+P13,R1320,4.7k,FIT,1 1_1 → MOS_OE_REQ / 2 2_2 → GND,U1310 EN 기본 Low 유지. MCU 준비 전 경로를 차단한다.
+P15,R1600,2k,FIT,1 1_1 → EXT_VGL1 / 2 2_2 → GND,외부 VGL 보호 노드의 누설 귀환. 보드 GND를 쓰고 션트 앞에 둔다.
+P15,R1601,2k,FIT,1 1_1 → EXT_VGL2 / 2 2_2 → GND,외부 VGL 보호 노드의 누설 귀환. 보드 GND를 쓰고 션트 앞에 둔다.
+P16,C800,10u,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,절연 DC/DC 입력 바이패스. AUX_5V와 보드 GND 쪽이다.
+P16,C801,100n,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,절연 DC/DC 입력 바이패스. AUX_5V와 보드 GND 쪽이다.
+P16,C810,22u,FIT,1 1_1 → RAW_5V_F1 / 2 2_2 → GND_F1,부유 LDO 입출력 안정화. 각 로컬 기준에서 실효 용량을 확인한다.
+P16,C811,100n,FIT,1 1_1 → RAW_5V_F1 / 2 2_2 → GND_F1,부유 LDO 입출력 안정화. 각 로컬 기준에서 실효 용량을 확인한다.
+P16,C812,22u,FIT,1 1_1 → F1_3V3 / 2 2_2 → GND_F1,부유 LDO 입출력 안정화. 각 로컬 기준에서 실효 용량을 확인한다.
+P16,C813,100n,FIT,1 1_1 → F1_3V3 / 2 2_2 → GND_F1,부유 LDO 입출력 안정화. 각 로컬 기준에서 실효 용량을 확인한다.
+P16,C820,100n,FIT,1 1_1 → F1_3V3 / 2 2_2 → GND_F1,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P16,C821,1n,DNP,1 1_1 → VGL1_INA_P / 2 2_2 → VGL1_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P16,C822,1u,FIT,1 1_1 → F1_3V3 / 2 2_2 → GND_F1,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P16,R800,220R,FIT,1 1_1 → RAW_5V_F1 / 2 2_2 → GND_F1,비조정 절연 출력의 예비 부하. 최대 RAW 전압에서 발열과 최소 부하를 확인한다.
+P16,R807,20R,FIT,1 FORCE_SRC_1 → VGL1_SRC / 2 FORCE_DUT_2 → VGL1_DUT / 3 SENSE_SRC_3 → VGL1_SNS_SRC / 4 SENSE_DUT_4 → VGL1_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P16,R810,10k,FIT,1 1_1 → F1_3V3 / 2 2_2 → PG_F1_3V3,각 부유 LDO PG 풀업. F1과 F2를 서로 연결하지 않는다.
+P16,R820,0R,FIT,1 1_1 → VGL1_SNS_DUT / 2 2_2 → VGL1_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P16,R821,0R,FIT,1 1_1 → VGL1_SNS_SRC / 2 2_2 → VGL1_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P16,R822,10k,FIT,1 1_1 → F1_3V3 / 2 2_2 → ALERT_VGL1_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P17,C840,100n,FIT,1 1_1 → F2_3V3 / 2 2_2 → GND_F2,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P17,C841,1n,DNP,1 1_1 → VGL2_INA_P / 2 2_2 → VGL2_INA_N,차동 입력 필터 후보. 현재 DNP로 실효 외부 저역통과 필터가 없다.
+P17,C842,1u,FIT,1 1_1 → F2_3V3 / 2 2_2 → GND_F2,INA VS 바이패스. 해당 채널 GND 기준으로 귀환한다.
+P17,C850,10u,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,절연 DC/DC 입력 바이패스. AUX_5V와 보드 GND 쪽이다.
+P17,C851,100n,FIT,1 1_1 → AUX_5V / 2 2_2 → GND,절연 DC/DC 입력 바이패스. AUX_5V와 보드 GND 쪽이다.
+P17,C860,22u,FIT,1 1_1 → RAW_5V_F2 / 2 2_2 → GND_F2,부유 LDO 입출력 안정화. 각 로컬 기준에서 실효 용량을 확인한다.
+P17,C861,100n,FIT,1 1_1 → RAW_5V_F2 / 2 2_2 → GND_F2,부유 LDO 입출력 안정화. 각 로컬 기준에서 실효 용량을 확인한다.
+P17,C862,22u,FIT,1 1_1 → F2_3V3 / 2 2_2 → GND_F2,부유 LDO 입출력 안정화. 각 로컬 기준에서 실효 용량을 확인한다.
+P17,C863,100n,FIT,1 1_1 → F2_3V3 / 2 2_2 → GND_F2,부유 LDO 입출력 안정화. 각 로컬 기준에서 실효 용량을 확인한다.
+P17,R840,0R,FIT,1 1_1 → VGL2_SNS_DUT / 2 2_2 → VGL2_INA_P,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P17,R841,0R,FIT,1 1_1 → VGL2_SNS_SRC / 2 2_2 → VGL2_INA_N,INA 입력 직렬 링크. 기본 0 Ω이므로 입력 RC 감쇠를 가정하지 않는다.
+P17,R842,10k,FIT,1 1_1 → F2_3V3 / 2 2_2 → ALERT_VGL2_N,ALERT 오픈드레인 풀업. 핀 연결과 레지스터 문턱을 구분한다.
+P17,R847,20R,FIT,1 FORCE_SRC_1 → VGL2_SRC / 2 FORCE_DUT_2 → VGL2_DUT / 3 SENSE_SRC_3 → VGL2_SNS_SRC / 4 SENSE_DUT_4 → VGL2_SNS_DUT,측정 션트. I×R 강하와 I²R 손실 및 오프셋 환산을 비교한다. 4핀 Kelvin 분기 필수.
+P17,R850,220R,FIT,1 1_1 → RAW_5V_F2 / 2 2_2 → GND_F2,비조정 절연 출력의 예비 부하. 최대 RAW 전압에서 발열과 최소 부하를 확인한다.
+P17,R860,10k,FIT,1 1_1 → F2_3V3 / 2 2_2 → PG_F2_3V3,각 부유 LDO PG 풀업. F1과 F2를 서로 연결하지 않는다.

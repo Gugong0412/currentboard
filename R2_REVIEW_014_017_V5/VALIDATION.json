@@ -1,0 +1,52 @@
+{
+  "baseline": "R014 / Capture 017 V5",
+  "components": 457,
+  "pin_nets": 1276,
+  "RC": 280,
+  "pages": {
+    "P01": 25,
+    "P02": 26,
+    "P03": 24,
+    "P04": 39,
+    "P05": 23,
+    "P06": 32,
+    "P07": 25,
+    "P08": 16,
+    "P09": 27,
+    "P10": 38,
+    "P11": 20,
+    "P12": 75,
+    "P13": 15,
+    "P14": 15,
+    "P15": 19,
+    "P16": 19,
+    "P17": 19
+  },
+  "hierarchy": 18,
+  "selectors": 15,
+  "channel_address_and_shunt_checks": 12,
+  "divider_checks": 8,
+  "calculations": 147,
+  "erc": 0,
+  "ignored_checks": [
+    {
+      "description": "Global label only appears once in the schematic",
+      "key": "single_global_label"
+    },
+    {
+      "description": "Four connection points are joined together",
+      "key": "four_way_junction"
+    },
+    {
+      "description": "SPICE model issue",
+      "key": "simulation_model_issue"
+    },
+    {
+      "description": "Assigned footprint doesn't match footprint filters",
+      "key": "footprint_filter"
+    }
+  ],
+  "hardware": "HOLD",
+  "CIS_import": "pending",
+  "physical_test": "pending"
+}

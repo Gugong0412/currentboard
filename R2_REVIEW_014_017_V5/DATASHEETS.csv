@@ -1,0 +1,21 @@
+﻿문서,근거 위치,PDF 쪽수,파일 또는 원문
+TPS2660 / SLVSDG2G,"§6, §7.5, §9.3, application/layout",55,sources/tps2660.pdf
+TPS6213x / SLVSAG7F,"§9.2.2, Table 9-2, layout",43,sources/tps62130a.pdf
+TPS7A90 / SBVS324B,"§5.3/5.5, §6.3.6, §7.1.1–7.1.3",35,sources/tps7a90.pdf
+INA228 / SLYS021A,"p.2–5, §7.3, §7.6, §8.1.4, §10",48,sources/ina228.pdf
+ISO164x / SLLSFC2D,"Table 5-1, §6, §8–10",58,sources/iso1641.pdf
+TPS7A16 / SBVS171F,"pin functions, §7, §8–10",37,sources/tps7a16.pdf
+RECOM RFM / Rev.0/2018,p.1–4,4,sources/rfm.pdf
+SN74AXC2T45 / Rev.D,"pin functions, Ioff / VCC isolation, direction table",39,sources/sn74axc2t45.pdf
+TPD2EUSB30 / SLVSAC2G,p.3 pin table; application/layout,27,sources/tpd2eusb30.pdf
+TPD1E10B06,pin table; electrical/application,33,sources/tpd1e10b06.pdf
+Same Sky PJ-102AH,mechanical/pin drawing,3,sources/pj102.pdf
+TI I²C Bus Pullup Resistor Calculation,p.3 식 5 및 상승시간 표,6,sources/slva689a.pdf
+STM32G0B1 / DS13560 Rev 6,LQFP48 pinout / alternate functions; Fig.15; electrical characteristics,165,sources/stm32g0b1.pdf
+ADuM4160 / Rev E,Pin functions; applications / power supply configurations,온라인,https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf
+TCA9517A,"§4–5, §8.2.2, DGK",31,sources/tca9517a.pdf
+TCA9543A,"Pin functions, control register, switching",34,sources/tca9543a.pdf
+ST BAT54FILMY / BAT54-Y,"p.1–2 · SOT-23 single, Tables 2–4",11,sources/bat54-y.pdf
+GCT USB4105 · GF-A,p.1–2 · connector & recommended PCB layout,2,sources/usb4105.pdf
+Abracon ABM3B · Rev U,"p.1–2 · ESR, drive level, load options",6,sources/abm3b.pdf
+ADuM4160 Rev D · 이전판,오프라인 참고용. 최종 판단은 제조사 Rev E 링크 사용,16,sources/adumD.pdf

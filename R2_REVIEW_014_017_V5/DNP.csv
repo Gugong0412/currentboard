@@ -1,0 +1,27 @@
+﻿쪽,부품,값,실장,MPN,사양,지정 풋프린트,핀과 넷
+P02,C406,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → CTRL_3V3 / 2 2_2 → /B4/CTRL_3V3_FB
+P03,C506,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VDDI_DIG_FB_SEL / 2 2_2 → VDDI_DIG_FB
+P03,C701,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VDDI_DIG/VDDI_DIG_INA_P / 2 2_2 → /B7_VDDI_DIG/VDDI_DIG_INA_N
+P03,R505,0R,DNP,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DIG_DUT / 2 2_2 → VDDI_DIG_FB_SEL
+P03,R508,220R,DNP,TBD 0603 220R,"1%, 0.1W, 50V",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DIG_INT / 2 2_2 → GND
+P04,C526,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VDDI_FB_SEL / 2 2_2 → VDDI_FB
+P04,C711,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VDDI/VDDI_INA_P / 2 2_2 → /B7_VDDI/VDDI_INA_N
+P04,C781,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VDDI_LPDP/VDDI_LPDP_INA_P / 2 2_2 → /B7_VDDI_LPDP/VDDI_LPDP_INA_N
+P04,C791,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VDDI_OSC/VDDI_OSC_INA_P / 2 2_2 → /B7_VDDI_OSC/VDDI_OSC_INA_N
+P04,R525,0R,DNP,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_DUT / 2 2_2 → VDDI_FB_SEL
+P04,R528,330R,DNP,TBD 0603 330R,"1%, 0.1W, 50V",DDI_Verified:R_0603_1608Metric,1 1_1 → VDDI_INT / 2 2_2 → GND
+P05,C546,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VCI_FB_SEL / 2 2_2 → VCI_FB
+P05,C721,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VCI/VCI_INA_P / 2 2_2 → /B7_VCI/VCI_INA_N
+P05,R545,0R,DNP,확인 필요: 지정값·정격 구매품,"jumper; ≤50mΩ 목표, ≥0.1W",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_DUT / 2 2_2 → VCI_FB_SEL
+P05,R548,560R,DNP,TBD 0603 560R,"1%, 0.1W, 50V",DDI_Verified:R_0603_1608Metric,1 1_1 → VCI_INT / 2 2_2 → GND
+P06,C606,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → PP1V2_INT / 2 2_2 → /B6_IO/VDDIO1V2_FB
+P06,C626,100p,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → PP1V8_INT / 2 2_2 → /B6_SYS/SYS_1V8_FB
+P07,C731,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_AVDDH1/AVDDH1_INA_P / 2 2_2 → /B7_AVDDH1/AVDDH1_INA_N
+P07,C741,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_AVDDH2/AVDDH2_S_O_INA_P / 2 2_2 → /B7_AVDDH2/AVDDH2_S_O_INA_N
+P07,C761,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_AVDDH2_GM/AVDDH2_GM_INA_P / 2 2_2 → /B7_AVDDH2_GM/AVDDH2_GM_INA_N
+P08,C751,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VGH/VGH1_INA_P / 2 2_2 → /B7_VGH/VGH1_INA_N
+P08,C771,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → /B7_VGH2/VGH2_INA_P / 2 2_2 → /B7_VGH2/VGH2_INA_N
+P13,R1312,2.2k,DNP,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → SYS_1V8 / 2 2_2 → MOSCATO_SDA_1V8
+P13,R1313,2.2k,DNP,확인 필요: 지정값·정격 구매품,"1%, ≥0.1W, ≥50V",DDI_Verified:R_0603_1608Metric,1 1_1 → SYS_1V8 / 2 2_2 → MOSCATO_SCL_1V8
+P16,C821,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VGL1_INA_P / 2 2_2 → VGL1_INA_N
+P17,C841,1n,DNP,확인 필요: 유효용량·누설 검증 후 선정,25V C0G ±5%,DDI_Verified:C_0603_1608Metric,1 1_1 → VGL2_INA_P / 2 2_2 → VGL2_INA_N

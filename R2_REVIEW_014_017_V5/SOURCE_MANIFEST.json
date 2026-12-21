@@ -1,0 +1,155 @@
+{
+  "tps2660": {
+    "title": "TPS2660 / SLVSDG2G",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2660.pdf",
+    "section": "§6, §7.5, §9.3, application/layout",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+    "local": "sources/tps2660.pdf"
+  },
+  "tps62130a": {
+    "title": "TPS6213x / SLVSAG7F",
+    "url": "https://www.ti.com/lit/ds/symlink/tps62130a.pdf",
+    "section": "§9.2.2, Table 9-2, layout",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "f9b1af285622c0cf1a5991f9641a6e64c5e6d899e52cc0b1632808742019579f",
+    "local": "sources/tps62130a.pdf"
+  },
+  "tps7a90": {
+    "title": "TPS7A90 / SBVS324B",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a90.pdf",
+    "section": "§5.3/5.5, §6.3.6, §7.1.1–7.1.3",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "80fb3962747ce1fd3ea2ec089e669abe6ad62212053ed8b383d8aad9c3fa712f",
+    "local": "sources/tps7a90.pdf"
+  },
+  "ina228": {
+    "title": "INA228 / SLYS021A",
+    "url": "https://www.ti.com/lit/ds/symlink/ina228.pdf",
+    "section": "p.2–5, §7.3, §7.6, §8.1.4, §10",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "a138d39eeee04f8388426fed204c2f4012e75d36e95b60b0751ef003cd277447",
+    "local": "sources/ina228.pdf"
+  },
+  "iso1641": {
+    "title": "ISO164x / SLLSFC2D",
+    "url": "https://www.ti.com/lit/ds/symlink/iso1641.pdf",
+    "section": "Table 5-1, §6, §8–10",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "5dc75560d1771a015ffc85d0bebbcf492f963a23a19eb6d2c7631ad2b01885a1",
+    "local": "sources/iso1641.pdf"
+  },
+  "tps7a16": {
+    "title": "TPS7A16 / SBVS171F",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a16.pdf",
+    "section": "pin functions, §7, §8–10",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "4e05cfdef8f64684f9f24b7d1f86e83badb7784c09c96f2ddbcbdbc0a3b48f80",
+    "local": "sources/tps7a16.pdf"
+  },
+  "rfm": {
+    "title": "RECOM RFM / Rev.0/2018",
+    "url": "https://recom-power.com/pdf/Econoline/RFM.pdf",
+    "section": "p.1–4",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "3d0cc896c0022d40f8915303131a42eba21d35dd55aeae2ffbb3264f4fe31ac6",
+    "local": "sources/rfm.pdf"
+  },
+  "sn74axc2t45": {
+    "title": "SN74AXC2T45 / Rev.D",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf",
+    "section": "pin functions, Ioff / VCC isolation, direction table",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "2fbbad36930a9d370e15affdf9378246188b43efc53ba338f79f36ea29564990",
+    "local": "sources/sn74axc2t45.pdf"
+  },
+  "tpd2eusb30": {
+    "title": "TPD2EUSB30 / SLVSAC2G",
+    "url": "https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf",
+    "section": "p.3 pin table; application/layout",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "0598c5db22020f75981a25648f963d7065f76d9a3635c2bacb98cbfc49884d33",
+    "local": "sources/tpd2eusb30.pdf"
+  },
+  "tpd1e10b06": {
+    "title": "TPD1E10B06",
+    "url": "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf",
+    "section": "pin table; electrical/application",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "77fb9c454aee5b14a220d256b7ee9fa9751572840478f80437393aeed2582f8d",
+    "local": "sources/tpd1e10b06.pdf"
+  },
+  "pj102": {
+    "title": "Same Sky PJ-102AH",
+    "url": "https://www.sameskydevices.com/product/resource/pj-102ah.pdf",
+    "section": "mechanical/pin drawing",
+    "status": "기존 보관 PDF 대조 / PDF 보관",
+    "sha256": "8c3a897effa3dd6b156c3ca21154d7cf56ed4a04a5d533f825a840cabf60cdc6",
+    "local": "sources/pj102.pdf"
+  },
+  "slva689a": {
+    "title": "TI I²C Bus Pullup Resistor Calculation",
+    "url": "https://www.ti.com/lit/an/slva689a/slva689a.pdf",
+    "section": "p.3 식 5 및 상승시간 표",
+    "local": "sources/slva689a.pdf",
+    "status": "공식 PDF 대조",
+    "sha256": "84da7d3745364e881a72914ca609e93132c356dcc0a0461de483fa27a8669e7b"
+  },
+  "stm32g0b1": {
+    "title": "STM32G0B1 / DS13560 Rev 6",
+    "url": "https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf",
+    "section": "LQFP48 pinout / alternate functions; Fig.15; electrical characteristics",
+    "local": "sources/stm32g0b1.pdf",
+    "status": "공식 PDF 대조",
+    "sha256": "8433e47bc5da5cac459a1d3d5a6add183655061f5655d3c653248de65ca535c9"
+  },
+  "adum4160": {
+    "title": "ADuM4160 / Rev E",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf",
+    "section": "Pin functions; applications / power supply configurations",
+    "local": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4160.pdf",
+    "status": "공식 PDF 대조"
+  },
+  "tca9517a": {
+    "title": "TCA9517A",
+    "section": "§4–5, §8.2.2, DGK",
+    "url": "https://www.ti.com/lit/ds/symlink/tca9517a.pdf",
+    "local": "sources/tca9517a.pdf",
+    "sha256": "1bf833786b711e0b67e48bafd4e064d236d559fff1f61e6b3467f0ff8c8538fe"
+  },
+  "tca9543a": {
+    "title": "TCA9543A",
+    "section": "Pin functions, control register, switching",
+    "url": "https://www.ti.com/lit/ds/symlink/tca9543a.pdf",
+    "local": "sources/tca9543a.pdf",
+    "sha256": "0b900f066b204b82ef6c6ded71ed149ccc6a9c32030e314f18f16e7b2ab0cd4d"
+  },
+  "bat54": {
+    "title": "ST BAT54FILMY / BAT54-Y",
+    "section": "p.1–2 · SOT-23 single, Tables 2–4",
+    "url": "https://www.st.com/resource/en/datasheet/bat54-y.pdf",
+    "local": "sources/bat54-y.pdf",
+    "sha256": "e2f21edc30e85ada34b6a639a4f55170771c769f2070adc1dbef5374e75b1a23"
+  },
+  "usb4105": {
+    "title": "GCT USB4105 · GF-A",
+    "url": "https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A_GCT.pdf",
+    "local": "sources/usb4105.pdf",
+    "section": "p.1–2 · connector & recommended PCB layout",
+    "sha256": "1077a88a61449995ed13bf7dba2585fcadf629aa071a4052691e2fd12759219b"
+  },
+  "abm3b": {
+    "title": "Abracon ABM3B · Rev U",
+    "url": "https://abracon.com/Resonators/ABM3B.pdf",
+    "local": "sources/abm3b.pdf",
+    "section": "p.1–2 · ESR, drive level, load options",
+    "sha256": "17b7417ea2fa9bdde04c2dd11db78dea61bf362fbbf2009aa94b340d74ecc210"
+  },
+  "adumD": {
+    "title": "ADuM4160 Rev D · 이전판",
+    "url": "https://s3.amazonaws.com/snapeda/datasheet/ADUM4160BRWZ_Analog_Devices.pdf",
+    "local": "sources/adumD.pdf",
+    "section": "오프라인 참고용. 최종 판단은 제조사 Rev E 링크 사용",
+    "sha256": "0768e235be0f2643a4869087b324b3eab1adf292a16ad51e13d313e35f965c73"
+  }
+}

@@ -1,6 +1,12 @@
 # DDI R2 회로도 V5 · KiCad R014 / Capture 017
 
-**[V5 전체 ZIP 다운로드](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_COMPACT_014_V5.zip)** · [V5 폴더](R2_COMPACT_014_V5/) · [변경 내역과 외부 VGL 사용법](R2_COMPACT_014_V5/CHANGES_KO.md)
+**[V5 통합 ZIP 다운로드 · 회로도 + 설계 검토보고서 + PCB Drawing Guide + PDF 19개](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_KiCad014_Capture017_Review_V5.zip)**
+
+압축 해제 후 최상위 `START_HERE.html`을 여세요. [검토보고서](R2_REVIEW_014_017_V5/REVIEW_KO.md) · [R/C 역할 280건](R2_REVIEW_014_017_V5/RC_PURPOSE.csv) · [제작 전 확인표](R2_REVIEW_014_017_V5/PCB_CHECKLIST.csv) · [자료 폴더](R2_REVIEW_014_017_V5/)
+
+P01~17의 계산 및 설계 근거 147건을 담았습니다. PCB 배치 지침과 상세도는 통합 ZIP의 PCB_DRAWING_GUIDE_KO.html에서 확인하세요. ADuM4160은 Rev D를 동봉하고 Rev E는 원문 링크로 제공합니다.
+
+**[V5 회로도 단독 ZIP 다운로드](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_COMPACT_014_V5.zip)** · [V5 폴더](R2_COMPACT_014_V5/) · [변경 내역과 외부 VGL 사용법](R2_COMPACT_014_V5/CHANGES_KO.md)
 
 압축을 풀고 V5 폴더의 `START.html`을 여세요. [KiCad](R2_COMPACT_014_V5/KiCad/) · [Capture 17.2 통합 EDIF](R2_COMPACT_014_V5/Capture/R2_COMPACT_017_V5.edf) · [검증 결과](R2_COMPACT_014_V5/checks/summary.json)
 
