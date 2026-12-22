@@ -1,5 +1,9 @@
 # DDI R2 V6 · KiCad R014 / Capture 017
 
+**[V6 페이지별 회로 해설서 ZIP 다운로드](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_V6_PAGE_GUIDE_KO.zip)**
+
+압축을 풀고 `R2_V6_PAGE_GUIDE_KO.html`을 열면 오프라인에서 P01~P17 회로도와 해설을 함께 보고 부품 번호와 넷 이름을 검색할 수 있습니다.
+
 **[V6 통합 ZIP 다운로드 · 회로도 + 검토보고서 + PCB Drawing Guide + PDF 19개](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_KiCad014_Capture017_Review_V6.zip)**
 
 전체 압축을 풀고 최상위 `START_HERE.html`을 여세요. Capture 17개 기능 페이지, 계산 147건, R/C 역할 279건과 변경된 헤더 핀맵을 포함했습니다. V5 케이블은 호환되지 않습니다. CIS 17.2 실제 가져오기와 하드웨어 검증은 남아 있습니다.
