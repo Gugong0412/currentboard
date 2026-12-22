@@ -1,3 +1,11 @@
+# DDI R2 V7 · KiCad R014 / Capture 017
+
+**[V7 통합 ZIP 다운로드 · 회로도 + 검토 보고서 + 페이지 해설서 + PCB Drawing Guide + PDF 20개](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_KiCad014_Capture017_Review_V7.zip)**
+
+압축 해제 후 `START_HERE.html`을 여세요. V7은 Frame SYNC 입력 추가, D1600·D1601 일반형 BAT54FILM 적용, R1304 미실장, 헤더 표기 정정을 반영한 검토본입니다. J1110은 신호와 GND 입력이므로 쇼트하지 마세요. J1111은 전원을 끄고 DUT GPIO 전압과 일치하는 한 쪽만 선택하세요. 제작 전에 SYNC VCCA 최저 1.1 V 조건과 MOSCATO RESET 사양을 확인하세요.
+
+---
+
 # DDI R2 V6 · KiCad R014 / Capture 017
 
 **[V6 페이지별 회로 해설서 ZIP 다운로드](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_V6_PAGE_GUIDE_KO.zip)**
