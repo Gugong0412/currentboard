@@ -2,6 +2,12 @@
 
 **[V10 통합 ZIP 다운로드](https://github.com/Gugong0412/currentboard/raw/refs/heads/codex/r2-compact-v2/R2_KiCad014_Capture017_Review_V10.zip)**
 
+**V10 업데이트**　견적용 BOM과 PCB 배치도 5장을 통합했습니다.
+
+- `BOM/RFQ.csv` 품번별 견적표 90종, `BOM/BOM_VENDOR.csv` 실장 348곳, `BOM/DNP.csv` 미실장 23곳
+- `PCB_GUIDE/START_HERE.html` 부품 검색과 도면 탭, `PCB_GUIDE/PCB_GUIDE_V10.pdf` A3 인쇄본, `PCB_GUIDE/KiCad/` 독립 도면 5장
+- 원회로의 PCB_GUIDE 시트는 이전 헤더 참고도입니다. 최신 배치 협의에는 위 5장을 사용하세요. 실장 22곳의 패턴, C102 임시 랜드와 U900 실제 회로는 확정 전입니다.
+
 압축을 모두 풀고 최상위 START_HERE.html을 여세요. 회로도, P01~P17 해설서, 설계 검토 보고서, PCB 배치 지침, 계산표, 부품표와 데이터시트 PDF 20개가 들어 있습니다. 신규 부품 6종은 DATASHEETS.csv에서 제조사 원문으로 연결됩니다.
 
 V10은 SW100, VBAT EN 보호, MCU 핀 재배치, LDO 보호 다이오드와 부유 전원 변경을 반영한 검토본입니다. V9 펌웨어와 혼용하지 마세요. KiCad ERC 오류 0건, J1311 경고 2건입니다. 실제 Capture 가져오기, PCB 검증과 실측은 남아 있습니다.
