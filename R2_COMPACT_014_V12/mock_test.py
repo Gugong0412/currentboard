@@ -45,3 +45,16 @@ assert t.eval('::r2v12::run check')=='0'
 t.eval('foreach key [array names ty] {set ty($key) 3};set ty(V12_R_01,1) 12;set ty(V12_U700,3) 15;::r2v12::run seeded')
 assert t.eval('::r2v12::run verify')=='0'
 assert t.eval('unset pins(V12_U700); catch {::r2v12::run apply}')=='1'
+
+# Simulate Capture view names. Unknown names must never pass preflight.
+for name,expected in [
+ ('"$cmd.normal"',323), ('"$cmd.NORMAL : C:/EDA/design.dsn"',323),
+ ('[string map {V12_R_05 V12_R_O5} "$cmd.NORMAL"]',321),
+ ('"$cmd.NORMAL.bak"',0)]:
+ t.eval('set ::ii {}; set ::pins(V12_U700) V12_U700,3')
+ t.eval('proc unknown {cmd args} {'+t.eval('info body unknown').replace('GetName {set ::tmp $cmd}', 'GetName {set ::tmp '+name+'}')+'}')
+ t.eval('set before [array get ty]; set ::r2v12::diagnostic 1; unset -nocomplain ::r2v12::counts; catch {::r2v12::run check} result')
+ assert t.eval('expr {$before eq [array get ty]}')=='1'
+ print(name,t.eval('set result'))
+ assert (t.eval('set result')=='0' if expected==323 else f'Matched {expected}/323' in t.eval('set result'))
+ t.eval('proc unknown {cmd args} {'+t.eval('info body unknown').replace('GetName {set ::tmp '+name+'}', 'GetName {set ::tmp $cmd}')+'}')

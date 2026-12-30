@@ -11,7 +11,7 @@ proc ::r2v12::diagnose {} {
  set diagnostic 1
  set failed [catch {::r2v12::run check} msg]
  set diagnostic 0
- set lines [list "V12.1 read-only check / Tcl [info patchlevel]" "No changes applied."]
+ set lines [list "V12.2 read-only check / Tcl [info patchlevel]" "No changes applied."]
  foreach k [lsort [array names counts]] {lappend lines "$k count = $counts($k)"}
  foreach line $examples {
   if {![regexp {^(Instance|MatchedPin|SkippedInstance|NullPart) = } $line]} {lappend lines $line}

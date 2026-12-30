@@ -1,4 +1,6 @@
-﻿V12 업데이트 1 | Matched 0/323 진단
+﻿V12 업데이트 2 | Matched 0/323 진단
+
+진단 첫 줄에서 V12.2를 확인한다. Capture가 반환한 이름 끝의 .NORMAL을 제거한 뒤 셀 이름을 비교한다. 영문 O와 숫자 0은 구분한다. NormalView는 접미사 처리 횟수이고 MatchedCell은 대상 심볼 수(92), MatchedPin은 대상 핀 수(323)이다. UnmappedV12에는 보정이 필요 없는 부품도 포함될 수 있다.
 
 기존 V12 DSN을 그대로 열어도 된다. EDIF와 KiCad 회로는 동일하다. 새 ZIP을 별도 폴더에 풀고 Capture 폴더의 diagnose.tcl, normalize.tcl, types.txt를 함께 둔다. 이전 버전과 섞지 않는다.
 

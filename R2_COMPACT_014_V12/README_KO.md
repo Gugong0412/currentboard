@@ -2,7 +2,9 @@
 
 V11 회로와 12채널 구성을 그대로 사용한다. V12는 Capture 변환 버전이다. 사용자 정의 EDIF 라이브러리를 유지하며 별도 OLB는 필요 없다. KiCad, 보드 로고와 헤더 핀맵의 V11 표기는 회로 기준 버전이다. V11_BASE_KO.md는 과거 이력이다.
 
-## V12 업데이트 1 | Matched 0/323 진단
+## V12 업데이트 2 | Matched 0/323 진단
+
+진단 첫 줄에서 V12.2를 확인한다. Capture가 반환한 이름 끝의 .NORMAL을 제거한 뒤 셀 이름을 비교한다. 영문 O와 숫자 0은 구분한다. NormalView는 접미사 처리 횟수이고 MatchedCell은 대상 심볼 수(92), MatchedPin은 대상 핀 수(323)이다. UnmappedV12에는 보정이 필요 없는 부품도 포함될 수 있다.
 
 기존 V12 DSN을 그대로 열어도 된다. EDIF와 KiCad 회로는 동일하다. 새 ZIP을 별도 폴더에 풀고 Capture 폴더의 diagnose.tcl, normalize.tcl, types.txt를 함께 둔다. 이전 버전과 섞지 않는다.
 
@@ -23,7 +25,7 @@ V11 회로와 12채널 구성을 그대로 사용한다. V12는 Capture 변환 �
 | No unambiguous enum | 아래 기준 핀 절차 참고 |
 | Matched 323 / 323 | 대상 확인 완료. Pending은 변경이 필요한 캐시 핀 수 |
 
-Design Cache 화면의 경로 표기만으로 원인을 확정할 수 없다. 이번 버전은 V12 셀 이름에 절대경로가 붙은 경우를 처리하며, 원래 이름이 일치하지 않으면 GetPartName도 조회한다. 323개 전부 매칭되지 않으면 변경하지 않는다.
+Design Cache 화면의 경로 표기만으로 원인을 확정할 수 없다. 이번 버전은 GetName에서 절대경로와 .NORMAL을 분리한다. 323개 전부 매칭되지 않으면 변경하지 않는다.
 
 ## 323개가 모두 매칭된 뒤 적용
 

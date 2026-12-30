@@ -56,18 +56,21 @@ proc ::r2v12::scan {} {
     if {[catch {set placed [DboPartInstToDboPlacedInst $i]}] || $placed eq "NULL"} {sample SkippedInstance ""; continue}
     set part [$placed GetPart $st]
     if {$part eq "NULL"} {sample NullPart ""; continue}
-    set cell ""
-    foreach method {GetName GetPartName} {
-     set raw [field $part [list $method]]
-     sample $method $raw
-     set candidate [string trim $raw]
-     if {[regexp {^(V12_[A-Z0-9_]+)\s*:\s*(?:[A-Z]:[\\/]|\\\\|/).+$} $candidate -> base]} {
-      set candidate $base
-      sample PathSuffix $candidate
-     }
-     if {[info exists need($candidate)]} {set cell $candidate; break}
+    set raw [field $part {GetName}]
+    sample GetName $raw
+    set cell [string trim $raw]
+    if {[regexp {^(V12_[A-Z0-9_]+(?:\.NORMAL)?)\s*:\s*(?:[A-Z]:[\\/]|\\\\|/).+$} $cell -> base]} {
+     set cell $base
+     sample PathSuffix $cell
     }
-    if {![info exists need($cell)]} continue
+    if {[regexp {^(V12_[A-Z0-9_]+)\.NORMAL$} $cell -> base]} {
+     set cell $base
+     sample NormalView $cell
+    }
+    if {![info exists need($cell)]} {
+     if {[string match V12_* $cell]} {sample UnmappedV12 $cell}
+     continue
+    }
     if {[info exists seen($cell)]} {
      if {$seen($cell) ne $part} {error "Duplicate cache entry $cell"}
      continue
