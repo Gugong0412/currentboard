@@ -1,0 +1,1234 @@
+﻿Ref,Cell,Pin,Name,KiCad,EDIF,Capture
+C100,V12_C_01,1,1,passive,INOUT,Passive
+C100,V12_C_01,2,2,passive,INOUT,Passive
+C101,V12_C_03,1,1,passive,INOUT,Passive
+C101,V12_C_03,2,2,passive,INOUT,Passive
+C102,V12_C102,1,+,passive,INOUT,Passive
+C102,V12_C102,2,-,passive,INOUT,Passive
+C103,V12_C_01,1,1,passive,INOUT,Passive
+C103,V12_C_01,2,2,passive,INOUT,Passive
+C104,V12_C_01,1,1,passive,INOUT,Passive
+C104,V12_C_01,2,2,passive,INOUT,Passive
+C1100,V12_C_03,1,1,passive,INOUT,Passive
+C1100,V12_C_03,2,2,passive,INOUT,Passive
+C1101,V12_C_03,1,1,passive,INOUT,Passive
+C1101,V12_C_03,2,2,passive,INOUT,Passive
+C1102,V12_C_03,1,1,passive,INOUT,Passive
+C1102,V12_C_03,2,2,passive,INOUT,Passive
+C1103,V12_C_03,1,1,passive,INOUT,Passive
+C1103,V12_C_03,2,2,passive,INOUT,Passive
+C1104,V12_C_03,1,1,passive,INOUT,Passive
+C1104,V12_C_03,2,2,passive,INOUT,Passive
+C1105,V12_C_01,1,1,passive,INOUT,Passive
+C1105,V12_C_01,2,2,passive,INOUT,Passive
+C1106,V12_C_01,1,1,passive,INOUT,Passive
+C1106,V12_C_01,2,2,passive,INOUT,Passive
+C1107,V12_C_01,1,1,passive,INOUT,Passive
+C1107,V12_C_01,2,2,passive,INOUT,Passive
+C1108,V12_C_01,1,1,passive,INOUT,Passive
+C1108,V12_C_01,2,2,passive,INOUT,Passive
+C1109,V12_C_01,1,1,passive,INOUT,Passive
+C1109,V12_C_01,2,2,passive,INOUT,Passive
+C1110,V12_C_03,1,1,passive,INOUT,Passive
+C1110,V12_C_03,2,2,passive,INOUT,Passive
+C1111,V12_C_01,1,1,passive,INOUT,Passive
+C1111,V12_C_01,2,2,passive,INOUT,Passive
+C1112,V12_C_01,1,1,passive,INOUT,Passive
+C1112,V12_C_01,2,2,passive,INOUT,Passive
+C1200,V12_C_04,1,1,passive,INOUT,Passive
+C1200,V12_C_04,2,2,passive,INOUT,Passive
+C1201,V12_C_04,1,1,passive,INOUT,Passive
+C1201,V12_C_04,2,2,passive,INOUT,Passive
+C1202,V12_C_05,1,1,passive,INOUT,Passive
+C1202,V12_C_05,2,2,passive,INOUT,Passive
+C1203,V12_C_05,1,1,passive,INOUT,Passive
+C1203,V12_C_05,2,2,passive,INOUT,Passive
+C1204,V12_C_05,1,1,passive,INOUT,Passive
+C1204,V12_C_05,2,2,passive,INOUT,Passive
+C1205,V12_C_04,1,1,passive,INOUT,Passive
+C1205,V12_C_04,2,2,passive,INOUT,Passive
+C1300,V12_C_01,1,1,passive,INOUT,Passive
+C1300,V12_C_01,2,2,passive,INOUT,Passive
+C1301,V12_C_01,1,1,passive,INOUT,Passive
+C1301,V12_C_01,2,2,passive,INOUT,Passive
+C1310,V12_C_03,1,1,passive,INOUT,Passive
+C1310,V12_C_03,2,2,passive,INOUT,Passive
+C1311,V12_C_03,1,1,passive,INOUT,Passive
+C1311,V12_C_03,2,2,passive,INOUT,Passive
+C200,V12_C_01,1,1,passive,INOUT,Passive
+C200,V12_C_01,2,2,passive,INOUT,Passive
+C201,V12_C_01,1,1,passive,INOUT,Passive
+C201,V12_C_01,2,2,passive,INOUT,Passive
+C202,V12_C_01,1,1,passive,INOUT,Passive
+C202,V12_C_01,2,2,passive,INOUT,Passive
+C203,V12_C_01,1,1,passive,INOUT,Passive
+C203,V12_C_01,2,2,passive,INOUT,Passive
+C204,V12_C_01,1,1,passive,INOUT,Passive
+C204,V12_C_01,2,2,passive,INOUT,Passive
+C205,V12_C_01,1,1,passive,INOUT,Passive
+C205,V12_C_01,2,2,passive,INOUT,Passive
+C300,V12_C_01,1,1,passive,INOUT,Passive
+C300,V12_C_01,2,2,passive,INOUT,Passive
+C301,V12_C_01,1,1,passive,INOUT,Passive
+C301,V12_C_01,2,2,passive,INOUT,Passive
+C302,V12_C_01,1,1,passive,INOUT,Passive
+C302,V12_C_01,2,2,passive,INOUT,Passive
+C303,V12_C_01,1,1,passive,INOUT,Passive
+C303,V12_C_01,2,2,passive,INOUT,Passive
+C304,V12_C_01,1,1,passive,INOUT,Passive
+C304,V12_C_01,2,2,passive,INOUT,Passive
+C305,V12_C_01,1,1,passive,INOUT,Passive
+C305,V12_C_01,2,2,passive,INOUT,Passive
+C400,V12_C_01,1,1,passive,INOUT,Passive
+C400,V12_C_01,2,2,passive,INOUT,Passive
+C401,V12_C_01,1,1,passive,INOUT,Passive
+C401,V12_C_01,2,2,passive,INOUT,Passive
+C402,V12_C_01,1,1,passive,INOUT,Passive
+C402,V12_C_01,2,2,passive,INOUT,Passive
+C403,V12_C_01,1,1,passive,INOUT,Passive
+C403,V12_C_01,2,2,passive,INOUT,Passive
+C404,V12_C_01,1,1,passive,INOUT,Passive
+C404,V12_C_01,2,2,passive,INOUT,Passive
+C405,V12_C_01,1,1,passive,INOUT,Passive
+C405,V12_C_01,2,2,passive,INOUT,Passive
+C406,V12_C_01,1,1,passive,INOUT,Passive
+C406,V12_C_01,2,2,passive,INOUT,Passive
+C500,V12_C_07,1,1,passive,INOUT,Passive
+C500,V12_C_07,2,2,passive,INOUT,Passive
+C502,V12_C_07,1,1,passive,INOUT,Passive
+C502,V12_C_07,2,2,passive,INOUT,Passive
+C503,V12_C_08,1,1,passive,INOUT,Passive
+C503,V12_C_08,2,2,passive,INOUT,Passive
+C504,V12_C_08,1,1,passive,INOUT,Passive
+C504,V12_C_08,2,2,passive,INOUT,Passive
+C505,V12_C_06,1,1,passive,INOUT,Passive
+C505,V12_C_06,2,2,passive,INOUT,Passive
+C506,V12_C_06,1,1,passive,INOUT,Passive
+C506,V12_C_06,2,2,passive,INOUT,Passive
+C520,V12_C_07,1,1,passive,INOUT,Passive
+C520,V12_C_07,2,2,passive,INOUT,Passive
+C522,V12_C_07,1,1,passive,INOUT,Passive
+C522,V12_C_07,2,2,passive,INOUT,Passive
+C523,V12_C_08,1,1,passive,INOUT,Passive
+C523,V12_C_08,2,2,passive,INOUT,Passive
+C524,V12_C_08,1,1,passive,INOUT,Passive
+C524,V12_C_08,2,2,passive,INOUT,Passive
+C525,V12_C_06,1,1,passive,INOUT,Passive
+C525,V12_C_06,2,2,passive,INOUT,Passive
+C526,V12_C_06,1,1,passive,INOUT,Passive
+C526,V12_C_06,2,2,passive,INOUT,Passive
+C540,V12_C_07,1,1,passive,INOUT,Passive
+C540,V12_C_07,2,2,passive,INOUT,Passive
+C542,V12_C_07,1,1,passive,INOUT,Passive
+C542,V12_C_07,2,2,passive,INOUT,Passive
+C543,V12_C_08,1,1,passive,INOUT,Passive
+C543,V12_C_08,2,2,passive,INOUT,Passive
+C544,V12_C_08,1,1,passive,INOUT,Passive
+C544,V12_C_08,2,2,passive,INOUT,Passive
+C545,V12_C_06,1,1,passive,INOUT,Passive
+C545,V12_C_06,2,2,passive,INOUT,Passive
+C546,V12_C_06,1,1,passive,INOUT,Passive
+C546,V12_C_06,2,2,passive,INOUT,Passive
+C600,V12_C_01,1,1,passive,INOUT,Passive
+C600,V12_C_01,2,2,passive,INOUT,Passive
+C602,V12_C_01,1,1,passive,INOUT,Passive
+C602,V12_C_01,2,2,passive,INOUT,Passive
+C603,V12_C_01,1,1,passive,INOUT,Passive
+C603,V12_C_01,2,2,passive,INOUT,Passive
+C604,V12_C_01,1,1,passive,INOUT,Passive
+C604,V12_C_01,2,2,passive,INOUT,Passive
+C605,V12_C_06,1,1,passive,INOUT,Passive
+C605,V12_C_06,2,2,passive,INOUT,Passive
+C606,V12_C_03,1,1,passive,INOUT,Passive
+C606,V12_C_03,2,2,passive,INOUT,Passive
+C620,V12_C_01,1,1,passive,INOUT,Passive
+C620,V12_C_01,2,2,passive,INOUT,Passive
+C622,V12_C_01,1,1,passive,INOUT,Passive
+C622,V12_C_01,2,2,passive,INOUT,Passive
+C623,V12_C_01,1,1,passive,INOUT,Passive
+C623,V12_C_01,2,2,passive,INOUT,Passive
+C624,V12_C_01,1,1,passive,INOUT,Passive
+C624,V12_C_01,2,2,passive,INOUT,Passive
+C625,V12_C_06,1,1,passive,INOUT,Passive
+C625,V12_C_06,2,2,passive,INOUT,Passive
+C626,V12_C_03,1,1,passive,INOUT,Passive
+C626,V12_C_03,2,2,passive,INOUT,Passive
+C700,V12_C_01,1,1,passive,INOUT,Passive
+C700,V12_C_01,2,2,passive,INOUT,Passive
+C701,V12_C_03,1,1,passive,INOUT,Passive
+C701,V12_C_03,2,2,passive,INOUT,Passive
+C702,V12_C_01,1,1,passive,INOUT,Passive
+C702,V12_C_01,2,2,passive,INOUT,Passive
+C710,V12_C_03,1,1,passive,INOUT,Passive
+C710,V12_C_03,2,2,passive,INOUT,Passive
+C711,V12_C_01,1,1,passive,INOUT,Passive
+C711,V12_C_01,2,2,passive,INOUT,Passive
+C712,V12_C_03,1,1,passive,INOUT,Passive
+C712,V12_C_03,2,2,passive,INOUT,Passive
+C720,V12_C_01,1,1,passive,INOUT,Passive
+C720,V12_C_01,2,2,passive,INOUT,Passive
+C721,V12_C_03,1,1,passive,INOUT,Passive
+C721,V12_C_03,2,2,passive,INOUT,Passive
+C722,V12_C_01,1,1,passive,INOUT,Passive
+C722,V12_C_01,2,2,passive,INOUT,Passive
+C730,V12_C_03,1,1,passive,INOUT,Passive
+C730,V12_C_03,2,2,passive,INOUT,Passive
+C731,V12_C_01,1,1,passive,INOUT,Passive
+C731,V12_C_01,2,2,passive,INOUT,Passive
+C732,V12_C_03,1,1,passive,INOUT,Passive
+C732,V12_C_03,2,2,passive,INOUT,Passive
+C740,V12_C_01,1,1,passive,INOUT,Passive
+C740,V12_C_01,2,2,passive,INOUT,Passive
+C741,V12_C_01,1,1,passive,INOUT,Passive
+C741,V12_C_01,2,2,passive,INOUT,Passive
+C742,V12_C_01,1,1,passive,INOUT,Passive
+C742,V12_C_01,2,2,passive,INOUT,Passive
+C750,V12_C_01,1,1,passive,INOUT,Passive
+C750,V12_C_01,2,2,passive,INOUT,Passive
+C751,V12_C_03,1,1,passive,INOUT,Passive
+C751,V12_C_03,2,2,passive,INOUT,Passive
+C752,V12_C_01,1,1,passive,INOUT,Passive
+C752,V12_C_01,2,2,passive,INOUT,Passive
+C760,V12_C_01,1,1,passive,INOUT,Passive
+C760,V12_C_01,2,2,passive,INOUT,Passive
+C761,V12_C_01,1,1,passive,INOUT,Passive
+C761,V12_C_01,2,2,passive,INOUT,Passive
+C762,V12_C_01,1,1,passive,INOUT,Passive
+C762,V12_C_01,2,2,passive,INOUT,Passive
+C770,V12_C_03,1,1,passive,INOUT,Passive
+C770,V12_C_03,2,2,passive,INOUT,Passive
+C771,V12_C_01,1,1,passive,INOUT,Passive
+C771,V12_C_01,2,2,passive,INOUT,Passive
+C772,V12_C_03,1,1,passive,INOUT,Passive
+C772,V12_C_03,2,2,passive,INOUT,Passive
+C780,V12_C_01,1,1,passive,INOUT,Passive
+C780,V12_C_01,2,2,passive,INOUT,Passive
+C781,V12_C_01,1,1,passive,INOUT,Passive
+C781,V12_C_01,2,2,passive,INOUT,Passive
+C782,V12_C_01,1,1,passive,INOUT,Passive
+C782,V12_C_01,2,2,passive,INOUT,Passive
+C790,V12_C_01,1,1,passive,INOUT,Passive
+C790,V12_C_01,2,2,passive,INOUT,Passive
+C791,V12_C_01,1,1,passive,INOUT,Passive
+C791,V12_C_01,2,2,passive,INOUT,Passive
+C792,V12_C_01,1,1,passive,INOUT,Passive
+C792,V12_C_01,2,2,passive,INOUT,Passive
+C800,V12_C_01,1,1,passive,INOUT,Passive
+C800,V12_C_01,2,2,passive,INOUT,Passive
+C801,V12_C_01,1,1,passive,INOUT,Passive
+C801,V12_C_01,2,2,passive,INOUT,Passive
+C810,V12_C_01,1,1,passive,INOUT,Passive
+C810,V12_C_01,2,2,passive,INOUT,Passive
+C811,V12_C_01,1,1,passive,INOUT,Passive
+C811,V12_C_01,2,2,passive,INOUT,Passive
+C812,V12_C_01,1,1,passive,INOUT,Passive
+C812,V12_C_01,2,2,passive,INOUT,Passive
+C813,V12_C_01,1,1,passive,INOUT,Passive
+C813,V12_C_01,2,2,passive,INOUT,Passive
+C820,V12_C_01,1,1,passive,INOUT,Passive
+C820,V12_C_01,2,2,passive,INOUT,Passive
+C821,V12_C_01,1,1,passive,INOUT,Passive
+C821,V12_C_01,2,2,passive,INOUT,Passive
+C822,V12_C_01,1,1,passive,INOUT,Passive
+C822,V12_C_01,2,2,passive,INOUT,Passive
+C830,V12_C_01,1,1,passive,INOUT,Passive
+C830,V12_C_01,2,2,passive,INOUT,Passive
+C831,V12_C_01,1,1,passive,INOUT,Passive
+C831,V12_C_01,2,2,passive,INOUT,Passive
+C832,V12_C_01,1,1,passive,INOUT,Passive
+C832,V12_C_01,2,2,passive,INOUT,Passive
+C833,V12_C_01,1,1,passive,INOUT,Passive
+C833,V12_C_01,2,2,passive,INOUT,Passive
+C840,V12_C_01,1,1,passive,INOUT,Passive
+C840,V12_C_01,2,2,passive,INOUT,Passive
+C841,V12_C_01,1,1,passive,INOUT,Passive
+C841,V12_C_01,2,2,passive,INOUT,Passive
+C842,V12_C_01,1,1,passive,INOUT,Passive
+C842,V12_C_01,2,2,passive,INOUT,Passive
+C850,V12_C_01,1,1,passive,INOUT,Passive
+C850,V12_C_01,2,2,passive,INOUT,Passive
+C851,V12_C_01,1,1,passive,INOUT,Passive
+C851,V12_C_01,2,2,passive,INOUT,Passive
+C860,V12_C_01,1,1,passive,INOUT,Passive
+C860,V12_C_01,2,2,passive,INOUT,Passive
+C861,V12_C_01,1,1,passive,INOUT,Passive
+C861,V12_C_01,2,2,passive,INOUT,Passive
+C862,V12_C_01,1,1,passive,INOUT,Passive
+C862,V12_C_01,2,2,passive,INOUT,Passive
+C863,V12_C_01,1,1,passive,INOUT,Passive
+C863,V12_C_01,2,2,passive,INOUT,Passive
+C880,V12_C_01,1,1,passive,INOUT,Passive
+C880,V12_C_01,2,2,passive,INOUT,Passive
+C881,V12_C_01,1,1,passive,INOUT,Passive
+C881,V12_C_01,2,2,passive,INOUT,Passive
+C882,V12_C_01,1,1,passive,INOUT,Passive
+C882,V12_C_01,2,2,passive,INOUT,Passive
+C883,V12_C_01,1,1,passive,INOUT,Passive
+C883,V12_C_01,2,2,passive,INOUT,Passive
+C890,V12_C_01,1,1,passive,INOUT,Passive
+C890,V12_C_01,2,2,passive,INOUT,Passive
+D100,V12_D100,1,A1,passive,INOUT,Passive
+D100,V12_D100,2,A2,passive,INOUT,Passive
+D1500,V12_D1500,1,K,passive,INOUT,Passive
+D1500,V12_D1500,2,A,passive,INOUT,Passive
+D1501,V12_D1501,1,K,passive,INOUT,Passive
+D1501,V12_D1501,2,A,passive,INOUT,Passive
+D1502,V12_D1502,1,K,passive,INOUT,Passive
+D1502,V12_D1502,2,A,passive,INOUT,Passive
+D1600,V12_D1600,1,A,passive,INOUT,Passive
+D1600,V12_D1600,2,NC,passive,INOUT,Passive
+D1600,V12_D1600,3,K,passive,INOUT,Passive
+D1601,V12_D1601,1,A,passive,INOUT,Passive
+D1601,V12_D1601,2,NC,passive,INOUT,Passive
+D1601,V12_D1601,3,K,passive,INOUT,Passive
+D400,V12_D400,1,K,passive,INOUT,Passive
+D400,V12_D400,2,A,passive,INOUT,Passive
+D500,V12_D_08,1,K,passive,INOUT,Passive
+D500,V12_D_08,2,A,passive,INOUT,Passive
+D520,V12_D_08,1,K,passive,INOUT,Passive
+D520,V12_D_08,2,A,passive,INOUT,Passive
+D540,V12_D540,1,K,passive,INOUT,Passive
+D540,V12_D540,2,A,passive,INOUT,Passive
+D600,V12_D_08,1,K,passive,INOUT,Passive
+D600,V12_D_08,2,A,passive,INOUT,Passive
+D620,V12_D_08,1,K,passive,INOUT,Passive
+D620,V12_D_08,2,A,passive,INOUT,Passive
+J100,V12_J100,1,CENTER,passive,INOUT,Passive
+J100,V12_J100,2,SLEEVE,passive,INOUT,Passive
+J100,V12_J100,3,SWITCH,passive,INOUT,Passive
+J1100,V12_J1100,1,VTREF,passive,INOUT,Passive
+J1100,V12_J1100,2,SWDIO,passive,INOUT,Passive
+J1100,V12_J1100,3,GND,passive,INOUT,Passive
+J1100,V12_J1100,4,SWCLK,passive,INOUT,Passive
+J1100,V12_J1100,5,GND,passive,INOUT,Passive
+J1100,V12_J1100,6,SWO_NA,passive,INOUT,Passive
+J1100,V12_J1100,8,NC,passive,INOUT,Passive
+J1100,V12_J1100,9,GND_DETECT,passive,INOUT,Passive
+J1100,V12_J1100,10,NRST,passive,INOUT,Passive
+J1110,V12_J1110,1,SYNC,passive,INOUT,Passive
+J1110,V12_J1110,2,GND,passive,INOUT,Passive
+J1111,V12_J1111,1,1V2,passive,INOUT,Passive
+J1111,V12_J1111,2,REF,passive,INOUT,Passive
+J1111,V12_J1111,3,1V8,passive,INOUT,Passive
+J1120,V12_J1120,1,SDA1,passive,INOUT,Passive
+J1120,V12_J1120,2,SCL1,passive,INOUT,Passive
+J1120,V12_J1120,3,SDA3,passive,INOUT,Passive
+J1120,V12_J1120,4,SCL3,passive,INOUT,Passive
+J1120,V12_J1120,5,SDA2,passive,INOUT,Passive
+J1120,V12_J1120,6,SCL2,passive,INOUT,Passive
+J1120,V12_J1120,7,SYNC,passive,INOUT,Passive
+J1120,V12_J1120,8,RESET,passive,INOUT,Passive
+J1120,V12_J1120,9,GND,passive,INOUT,Passive
+J1120,V12_J1120,10,GND,passive,INOUT,Passive
+J1200,V12_J1200,A1,GND,passive,INOUT,Passive
+J1200,V12_J1200,A4,VBUS,passive,INOUT,Passive
+J1200,V12_J1200,A5,CC1,passive,INOUT,Passive
+J1200,V12_J1200,A6,D+,passive,INOUT,Passive
+J1200,V12_J1200,A7,D-,passive,INOUT,Passive
+J1200,V12_J1200,A8,SBU,passive,INOUT,Passive
+J1200,V12_J1200,A9,VBUS,passive,INOUT,Passive
+J1200,V12_J1200,A12,GND,passive,INOUT,Passive
+J1200,V12_J1200,B1,GND,passive,INOUT,Passive
+J1200,V12_J1200,B4,VBUS,passive,INOUT,Passive
+J1200,V12_J1200,B5,CC2,passive,INOUT,Passive
+J1200,V12_J1200,B6,D+,passive,INOUT,Passive
+J1200,V12_J1200,B7,D-,passive,INOUT,Passive
+J1200,V12_J1200,B8,SBU,passive,INOUT,Passive
+J1200,V12_J1200,B9,VBUS,passive,INOUT,Passive
+J1200,V12_J1200,B12,GND,passive,INOUT,Passive
+J1200,V12_J1200,S1,SHIELD_ALL_TABS,passive,INOUT,Passive
+J1300,V12_J1300,1,MCU,passive,INOUT,Passive
+J1300,V12_J1300,2,MOS_RST,passive,INOUT,Passive
+J1310,V12_J1310,1,SDA,passive,INOUT,Passive
+J1310,V12_J1310,2,GND,passive,INOUT,Passive
+J1310,V12_J1310,3,SCL,passive,INOUT,Passive
+J1311,V12_J1311,1,SDA,passive,INOUT,Passive
+J1311,V12_J1311,2,GND,passive,INOUT,Passive
+J1311,V12_J1311,3,SCL,passive,INOUT,Passive
+J1312,V12_J1312,1,SDA,passive,INOUT,Passive
+J1312,V12_J1312,2,GND,passive,INOUT,Passive
+J1312,V12_J1312,3,SCL,passive,INOUT,Passive
+J1400,V12_J1400,1,VDDI_DIG_DUT,passive,INOUT,Passive
+J1400,V12_J1400,2,GND,passive,INOUT,Passive
+J1400,V12_J1400,3,VDDIO1V2,passive,INOUT,Passive
+J1400,V12_J1400,4,GND,passive,INOUT,Passive
+J1400,V12_J1400,5,VDDI_DUT,passive,INOUT,Passive
+J1400,V12_J1400,6,GND,passive,INOUT,Passive
+J1400,V12_J1400,7,VDDI_LPDP_DUT,passive,INOUT,Passive
+J1400,V12_J1400,8,GND,passive,INOUT,Passive
+J1400,V12_J1400,9,VDDI_OSC_DUT,passive,INOUT,Passive
+J1400,V12_J1400,10,GND,passive,INOUT,Passive
+J1400,V12_J1400,11,SYS_1V8,passive,INOUT,Passive
+J1400,V12_J1400,12,GND,passive,INOUT,Passive
+J1401,V12_J1401,1,VCI_DUT,passive,INOUT,Passive
+J1401,V12_J1401,2,GND,passive,INOUT,Passive
+J1401,V12_J1401,3,AVDDH1_DUT,passive,INOUT,Passive
+J1401,V12_J1401,4,GND,passive,INOUT,Passive
+J1401,V12_J1401,5,AVDDH2_S_O_DUT,passive,INOUT,Passive
+J1401,V12_J1401,6,GND,passive,INOUT,Passive
+J1401,V12_J1401,7,AVDDH2_GM_DUT,passive,INOUT,Passive
+J1401,V12_J1401,8,GND,passive,INOUT,Passive
+J1401,V12_J1401,9,VGH1_DUT,passive,INOUT,Passive
+J1401,V12_J1401,10,GND,passive,INOUT,Passive
+J1401,V12_J1401,11,VGH2_DUT,passive,INOUT,Passive
+J1401,V12_J1401,12,GND,passive,INOUT,Passive
+J1401,V12_J1401,13,MOS_VDDEL,passive,INOUT,Passive
+J1401,V12_J1401,14,GND,passive,INOUT,Passive
+J1402,V12_J1402,1,VGL1_DUT,passive,INOUT,Passive
+J1402,V12_J1402,2,GND,passive,INOUT,Passive
+J1402,V12_J1402,3,VGL2_DUT,passive,INOUT,Passive
+J1402,V12_J1402,4,GND,passive,INOUT,Passive
+J1402,V12_J1402,5,MOS_VGL3,passive,INOUT,Passive
+J1402,V12_J1402,6,GND,passive,INOUT,Passive
+J1402,V12_J1402,7,MOS_VSSEL,passive,INOUT,Passive
+J1402,V12_J1402,8,GND,passive,INOUT,Passive
+J1600,V12_J1600,1,INT,passive,INOUT,Passive
+J1600,V12_J1600,2,OUT,passive,INOUT,Passive
+J1600,V12_J1600,3,EXT,passive,INOUT,Passive
+J1601,V12_J1601,1,INT,passive,INOUT,Passive
+J1601,V12_J1601,2,OUT,passive,INOUT,Passive
+J1601,V12_J1601,3,EXT,passive,INOUT,Passive
+J1602,V12_J1602,1,INT,passive,INOUT,Passive
+J1602,V12_J1602,2,OUT,passive,INOUT,Passive
+J1602,V12_J1602,3,EXT,passive,INOUT,Passive
+J1603,V12_J1603,1,INT,passive,INOUT,Passive
+J1603,V12_J1603,2,OUT,passive,INOUT,Passive
+J1603,V12_J1603,3,EXT,passive,INOUT,Passive
+J1604,V12_J1604,1,INT,passive,INOUT,Passive
+J1604,V12_J1604,2,OUT,passive,INOUT,Passive
+J1604,V12_J1604,3,EXT,passive,INOUT,Passive
+J1605,V12_J1605,1,INT,passive,INOUT,Passive
+J1605,V12_J1605,2,OUT,passive,INOUT,Passive
+J1605,V12_J1605,3,EXT,passive,INOUT,Passive
+J1606,V12_J1606,1,INT,passive,INOUT,Passive
+J1606,V12_J1606,2,OUT,passive,INOUT,Passive
+J1606,V12_J1606,3,EXT,passive,INOUT,Passive
+J1607,V12_J1607,1,INT,passive,INOUT,Passive
+J1607,V12_J1607,2,OUT,passive,INOUT,Passive
+J1607,V12_J1607,3,EXT,passive,INOUT,Passive
+J1608,V12_J1608,1,INT,passive,INOUT,Passive
+J1608,V12_J1608,2,OUT,passive,INOUT,Passive
+J1608,V12_J1608,3,EXT,passive,INOUT,Passive
+J1612,V12_J1612,1,INT,passive,INOUT,Passive
+J1612,V12_J1612,2,OUT,passive,INOUT,Passive
+J1612,V12_J1612,3,EXT,passive,INOUT,Passive
+J1613,V12_J1613,1,INT,passive,INOUT,Passive
+J1613,V12_J1613,2,OUT,passive,INOUT,Passive
+J1613,V12_J1613,3,EXT,passive,INOUT,Passive
+J1614,V12_J1614,1,INT,passive,INOUT,Passive
+J1614,V12_J1614,2,OUT,passive,INOUT,Passive
+J1614,V12_J1614,3,EXT,passive,INOUT,Passive
+J1620,V12_J1620,1,EXT_VDDI_DIG,passive,INOUT,Passive
+J1620,V12_J1620,2,GND,passive,INOUT,Passive
+J1620,V12_J1620,3,EXT_PP1V2,passive,INOUT,Passive
+J1620,V12_J1620,4,GND,passive,INOUT,Passive
+J1620,V12_J1620,5,EXT_VDDI,passive,INOUT,Passive
+J1620,V12_J1620,6,GND,passive,INOUT,Passive
+J1620,V12_J1620,7,EXT_PP1V8,passive,INOUT,Passive
+J1620,V12_J1620,8,GND,passive,INOUT,Passive
+J1620,V12_J1620,9,EXT_VBAT,passive,INOUT,Passive
+J1620,V12_J1620,10,GND,passive,INOUT,Passive
+J1621,V12_J1621,1,EXT_VCI,passive,INOUT,Passive
+J1621,V12_J1621,2,GND,passive,INOUT,Passive
+J1621,V12_J1621,3,EXT_AVDDH1,passive,INOUT,Passive
+J1621,V12_J1621,4,GND,passive,INOUT,Passive
+J1621,V12_J1621,5,EXT_AVDDH2,passive,INOUT,Passive
+J1621,V12_J1621,6,GND,passive,INOUT,Passive
+J1621,V12_J1621,7,EXT_VGH1,passive,INOUT,Passive
+J1621,V12_J1621,8,GND,passive,INOUT,Passive
+J1621,V12_J1621,9,EXT_VGH2,passive,INOUT,Passive
+J1621,V12_J1621,10,GND,passive,INOUT,Passive
+J1622,V12_J1622,1,EXT_VGL1_RAW,passive,INOUT,Passive
+J1622,V12_J1622,2,GND,passive,INOUT,Passive
+J1622,V12_J1622,3,EXT_VGL2_RAW,passive,INOUT,Passive
+J1622,V12_J1622,4,GND,passive,INOUT,Passive
+L200,V12_L_01,1,1,passive,INOUT,Passive
+L200,V12_L_01,2,2,passive,INOUT,Passive
+L300,V12_L_01,1,1,passive,INOUT,Passive
+L300,V12_L_01,2,2,passive,INOUT,Passive
+NT500,V12_NT_01,1,1,passive,INOUT,Passive
+NT500,V12_NT_01,2,2,passive,INOUT,Passive
+NT501,V12_NT_01,1,1,passive,INOUT,Passive
+NT501,V12_NT_01,2,2,passive,INOUT,Passive
+NT800,V12_NT_01,1,1,passive,INOUT,Passive
+NT800,V12_NT_01,2,2,passive,INOUT,Passive
+NT850,V12_NT_01,1,1,passive,INOUT,Passive
+NT850,V12_NT_01,2,2,passive,INOUT,Passive
+Q300,V12_Q300,1,E1,passive,INOUT,Passive
+Q300,V12_Q300,2,I1,passive,INOUT,Passive
+Q300,V12_Q300,3,O2,passive,INOUT,Passive
+Q300,V12_Q300,4,E2,passive,INOUT,Passive
+Q300,V12_Q300,5,I2,passive,INOUT,Passive
+Q300,V12_Q300,6,O1,passive,INOUT,Passive
+R100,V12_R_01,1,1,passive,INOUT,Passive
+R100,V12_R_01,2,2,passive,INOUT,Passive
+R101,V12_R_01,1,1,passive,INOUT,Passive
+R101,V12_R_01,2,2,passive,INOUT,Passive
+R102,V12_R_02,1,1,passive,INOUT,Passive
+R102,V12_R_02,2,2,passive,INOUT,Passive
+R103,V12_R_01,1,1,passive,INOUT,Passive
+R103,V12_R_01,2,2,passive,INOUT,Passive
+R104,V12_R_01,1,1,passive,INOUT,Passive
+R104,V12_R_01,2,2,passive,INOUT,Passive
+R1100,V12_R_01,1,1,passive,INOUT,Passive
+R1100,V12_R_01,2,2,passive,INOUT,Passive
+R1102,V12_R1102,1,1,passive,INOUT,Passive
+R1102,V12_R1102,2,2,passive,INOUT,Passive
+R1103,V12_R_03,1,1,passive,INOUT,Passive
+R1103,V12_R_03,2,2,passive,INOUT,Passive
+R1104,V12_R_03,1,1,passive,INOUT,Passive
+R1104,V12_R_03,2,2,passive,INOUT,Passive
+R1105,V12_R_03,1,1,passive,INOUT,Passive
+R1105,V12_R_03,2,2,passive,INOUT,Passive
+R1106,V12_R_03,1,1,passive,INOUT,Passive
+R1106,V12_R_03,2,2,passive,INOUT,Passive
+R1108,V12_R_03,1,1,passive,INOUT,Passive
+R1108,V12_R_03,2,2,passive,INOUT,Passive
+R1110,V12_R_03,1,1,passive,INOUT,Passive
+R1110,V12_R_03,2,2,passive,INOUT,Passive
+R1200,V12_R_06,1,1,passive,INOUT,Passive
+R1200,V12_R_06,2,2,passive,INOUT,Passive
+R1201,V12_R_06,1,1,passive,INOUT,Passive
+R1201,V12_R_06,2,2,passive,INOUT,Passive
+R1202,V12_R_05,1,1,passive,INOUT,Passive
+R1202,V12_R_05,2,2,passive,INOUT,Passive
+R1203,V12_R_05,1,1,passive,INOUT,Passive
+R1203,V12_R_05,2,2,passive,INOUT,Passive
+R1204,V12_R_08,1,1,passive,INOUT,Passive
+R1204,V12_R_08,2,2,passive,INOUT,Passive
+R1205,V12_R_08,1,1,passive,INOUT,Passive
+R1205,V12_R_08,2,2,passive,INOUT,Passive
+R1206,V12_R1206,1,1,passive,INOUT,Passive
+R1206,V12_R1206,2,2,passive,INOUT,Passive
+R1207,V12_R1207,1,1,passive,INOUT,Passive
+R1207,V12_R1207,2,2,passive,INOUT,Passive
+R1300,V12_R_01,1,1,passive,INOUT,Passive
+R1300,V12_R_01,2,2,passive,INOUT,Passive
+R1302,V12_R1302,1,1,passive,INOUT,Passive
+R1302,V12_R1302,2,2,passive,INOUT,Passive
+R1310,V12_R_02,1,1,passive,INOUT,Passive
+R1310,V12_R_02,2,2,passive,INOUT,Passive
+R1311,V12_R_01,1,1,passive,INOUT,Passive
+R1311,V12_R_01,2,2,passive,INOUT,Passive
+R1312,V12_R_01,1,1,passive,INOUT,Passive
+R1312,V12_R_01,2,2,passive,INOUT,Passive
+R1313,V12_R_01,1,1,passive,INOUT,Passive
+R1313,V12_R_01,2,2,passive,INOUT,Passive
+R1314,V12_R_01,1,1,passive,INOUT,Passive
+R1314,V12_R_01,2,2,passive,INOUT,Passive
+R1315,V12_R_01,1,1,passive,INOUT,Passive
+R1315,V12_R_01,2,2,passive,INOUT,Passive
+R1320,V12_R_01,1,1,passive,INOUT,Passive
+R1320,V12_R_01,2,2,passive,INOUT,Passive
+R1500,V12_R_01,1,1,passive,INOUT,Passive
+R1500,V12_R_01,2,2,passive,INOUT,Passive
+R1501,V12_R_01,1,1,passive,INOUT,Passive
+R1501,V12_R_01,2,2,passive,INOUT,Passive
+R1502,V12_R_01,1,1,passive,INOUT,Passive
+R1502,V12_R_01,2,2,passive,INOUT,Passive
+R1600,V12_R_01,1,1,passive,INOUT,Passive
+R1600,V12_R_01,2,2,passive,INOUT,Passive
+R1601,V12_R_01,1,1,passive,INOUT,Passive
+R1601,V12_R_01,2,2,passive,INOUT,Passive
+R200,V12_R_01,1,1,passive,INOUT,Passive
+R200,V12_R_01,2,2,passive,INOUT,Passive
+R201,V12_R_02,1,1,passive,INOUT,Passive
+R201,V12_R_02,2,2,passive,INOUT,Passive
+R202,V12_R_01,1,1,passive,INOUT,Passive
+R202,V12_R_01,2,2,passive,INOUT,Passive
+R203,V12_R_01,1,1,passive,INOUT,Passive
+R203,V12_R_01,2,2,passive,INOUT,Passive
+R300,V12_R_01,1,1,passive,INOUT,Passive
+R300,V12_R_01,2,2,passive,INOUT,Passive
+R301,V12_R_02,1,1,passive,INOUT,Passive
+R301,V12_R_02,2,2,passive,INOUT,Passive
+R302,V12_R_01,1,1,passive,INOUT,Passive
+R302,V12_R_01,2,2,passive,INOUT,Passive
+R303,V12_R_10,1,1,passive,INOUT,Passive
+R303,V12_R_10,2,2,passive,INOUT,Passive
+R304,V12_R_01,1,1,passive,INOUT,Passive
+R304,V12_R_01,2,2,passive,INOUT,Passive
+R305,V12_R_01,1,1,passive,INOUT,Passive
+R305,V12_R_01,2,2,passive,INOUT,Passive
+R306,V12_R_03,1,1,passive,INOUT,Passive
+R306,V12_R_03,2,2,passive,INOUT,Passive
+R307,V12_R_01,1,1,passive,INOUT,Passive
+R307,V12_R_01,2,2,passive,INOUT,Passive
+R400,V12_R_01,1,1,passive,INOUT,Passive
+R400,V12_R_01,2,2,passive,INOUT,Passive
+R401,V12_R_01,1,1,passive,INOUT,Passive
+R401,V12_R_01,2,2,passive,INOUT,Passive
+R402,V12_R_01,1,1,passive,INOUT,Passive
+R402,V12_R_01,2,2,passive,INOUT,Passive
+R404,V12_R_01,1,1,passive,INOUT,Passive
+R404,V12_R_01,2,2,passive,INOUT,Passive
+R500,V12_R_02,1,1,passive,INOUT,Passive
+R500,V12_R_02,2,2,passive,INOUT,Passive
+R502,V12_R_01,1,1,passive,INOUT,Passive
+R502,V12_R_01,2,2,passive,INOUT,Passive
+R503,V12_R_13,1,1,passive,INOUT,Passive
+R503,V12_R_13,2,2,passive,INOUT,Passive
+R504,V12_R_02,1,1,passive,INOUT,Passive
+R504,V12_R_02,2,2,passive,INOUT,Passive
+R505,V12_R_14,1,1,passive,INOUT,Passive
+R505,V12_R_14,2,2,passive,INOUT,Passive
+R506,V12_R_14,1,1,passive,INOUT,Passive
+R506,V12_R_14,2,2,passive,INOUT,Passive
+R507,V12_R_03,1,1,passive,INOUT,Passive
+R507,V12_R_03,2,2,passive,INOUT,Passive
+R508,V12_R_11,1,1,passive,INOUT,Passive
+R508,V12_R_11,2,2,passive,INOUT,Passive
+R509,V12_R_03,1,1,passive,INOUT,Passive
+R509,V12_R_03,2,2,passive,INOUT,Passive
+R520,V12_R_02,1,1,passive,INOUT,Passive
+R520,V12_R_02,2,2,passive,INOUT,Passive
+R521,V12_R_03,1,1,passive,INOUT,Passive
+R521,V12_R_03,2,2,passive,INOUT,Passive
+R522,V12_R_10,1,1,passive,INOUT,Passive
+R522,V12_R_10,2,2,passive,INOUT,Passive
+R523,V12_R_13,1,1,passive,INOUT,Passive
+R523,V12_R_13,2,2,passive,INOUT,Passive
+R524,V12_R_02,1,1,passive,INOUT,Passive
+R524,V12_R_02,2,2,passive,INOUT,Passive
+R525,V12_R_14,1,1,passive,INOUT,Passive
+R525,V12_R_14,2,2,passive,INOUT,Passive
+R526,V12_R_14,1,1,passive,INOUT,Passive
+R526,V12_R_14,2,2,passive,INOUT,Passive
+R527,V12_R_15,1,FORCE_SRC,passive,INOUT,Passive
+R527,V12_R_15,2,FORCE_DUT,passive,INOUT,Passive
+R527,V12_R_15,3,SENSE_SRC,passive,INOUT,Passive
+R527,V12_R_15,4,SENSE_DUT,passive,INOUT,Passive
+R528,V12_R_11,1,1,passive,INOUT,Passive
+R528,V12_R_11,2,2,passive,INOUT,Passive
+R540,V12_R_02,1,1,passive,INOUT,Passive
+R540,V12_R_02,2,2,passive,INOUT,Passive
+R541,V12_R_03,1,1,passive,INOUT,Passive
+R541,V12_R_03,2,2,passive,INOUT,Passive
+R542,V12_R_10,1,1,passive,INOUT,Passive
+R542,V12_R_10,2,2,passive,INOUT,Passive
+R543,V12_R_13,1,1,passive,INOUT,Passive
+R543,V12_R_13,2,2,passive,INOUT,Passive
+R544,V12_R_02,1,1,passive,INOUT,Passive
+R544,V12_R_02,2,2,passive,INOUT,Passive
+R545,V12_R_14,1,1,passive,INOUT,Passive
+R545,V12_R_14,2,2,passive,INOUT,Passive
+R546,V12_R_14,1,1,passive,INOUT,Passive
+R546,V12_R_14,2,2,passive,INOUT,Passive
+R547,V12_R_15,1,FORCE_SRC,passive,INOUT,Passive
+R547,V12_R_15,2,FORCE_DUT,passive,INOUT,Passive
+R547,V12_R_15,3,SENSE_SRC,passive,INOUT,Passive
+R547,V12_R_15,4,SENSE_DUT,passive,INOUT,Passive
+R548,V12_R_11,1,1,passive,INOUT,Passive
+R548,V12_R_11,2,2,passive,INOUT,Passive
+R600,V12_R_01,1,1,passive,INOUT,Passive
+R600,V12_R_01,2,2,passive,INOUT,Passive
+R602,V12_R_02,1,1,passive,INOUT,Passive
+R602,V12_R_02,2,2,passive,INOUT,Passive
+R603,V12_R_01,1,1,passive,INOUT,Passive
+R603,V12_R_01,2,2,passive,INOUT,Passive
+R604,V12_R_02,1,1,passive,INOUT,Passive
+R604,V12_R_02,2,2,passive,INOUT,Passive
+R608,V12_R_11,1,1,passive,INOUT,Passive
+R608,V12_R_11,2,2,passive,INOUT,Passive
+R620,V12_R_01,1,1,passive,INOUT,Passive
+R620,V12_R_01,2,2,passive,INOUT,Passive
+R621,V12_R_10,1,1,passive,INOUT,Passive
+R621,V12_R_10,2,2,passive,INOUT,Passive
+R622,V12_R_02,1,1,passive,INOUT,Passive
+R622,V12_R_02,2,2,passive,INOUT,Passive
+R623,V12_R_01,1,1,passive,INOUT,Passive
+R623,V12_R_01,2,2,passive,INOUT,Passive
+R624,V12_R_02,1,1,passive,INOUT,Passive
+R624,V12_R_02,2,2,passive,INOUT,Passive
+R628,V12_R_11,1,1,passive,INOUT,Passive
+R628,V12_R_11,2,2,passive,INOUT,Passive
+R700,V12_R_03,1,1,passive,INOUT,Passive
+R700,V12_R_03,2,2,passive,INOUT,Passive
+R701,V12_R_03,1,1,passive,INOUT,Passive
+R701,V12_R_03,2,2,passive,INOUT,Passive
+R702,V12_R_02,1,1,passive,INOUT,Passive
+R702,V12_R_02,2,2,passive,INOUT,Passive
+R708,V12_R_01,1,1,passive,INOUT,Passive
+R708,V12_R_01,2,2,passive,INOUT,Passive
+R709,V12_R_01,1,1,passive,INOUT,Passive
+R709,V12_R_01,2,2,passive,INOUT,Passive
+R710,V12_R_03,1,1,passive,INOUT,Passive
+R710,V12_R_03,2,2,passive,INOUT,Passive
+R711,V12_R_03,1,1,passive,INOUT,Passive
+R711,V12_R_03,2,2,passive,INOUT,Passive
+R712,V12_R_01,1,1,passive,INOUT,Passive
+R712,V12_R_01,2,2,passive,INOUT,Passive
+R720,V12_R_03,1,1,passive,INOUT,Passive
+R720,V12_R_03,2,2,passive,INOUT,Passive
+R721,V12_R_03,1,1,passive,INOUT,Passive
+R721,V12_R_03,2,2,passive,INOUT,Passive
+R722,V12_R_01,1,1,passive,INOUT,Passive
+R722,V12_R_01,2,2,passive,INOUT,Passive
+R730,V12_R_03,1,1,passive,INOUT,Passive
+R730,V12_R_03,2,2,passive,INOUT,Passive
+R731,V12_R_03,1,1,passive,INOUT,Passive
+R731,V12_R_03,2,2,passive,INOUT,Passive
+R732,V12_R_01,1,1,passive,INOUT,Passive
+R732,V12_R_01,2,2,passive,INOUT,Passive
+R737,V12_R_15,1,FORCE_SRC,passive,INOUT,Passive
+R737,V12_R_15,2,FORCE_DUT,passive,INOUT,Passive
+R737,V12_R_15,3,SENSE_SRC,passive,INOUT,Passive
+R737,V12_R_15,4,SENSE_DUT,passive,INOUT,Passive
+R740,V12_R_03,1,1,passive,INOUT,Passive
+R740,V12_R_03,2,2,passive,INOUT,Passive
+R741,V12_R_03,1,1,passive,INOUT,Passive
+R741,V12_R_03,2,2,passive,INOUT,Passive
+R742,V12_R_01,1,1,passive,INOUT,Passive
+R742,V12_R_01,2,2,passive,INOUT,Passive
+R747,V12_R_15,1,FORCE_SRC,passive,INOUT,Passive
+R747,V12_R_15,2,FORCE_DUT,passive,INOUT,Passive
+R747,V12_R_15,3,SENSE_SRC,passive,INOUT,Passive
+R747,V12_R_15,4,SENSE_DUT,passive,INOUT,Passive
+R750,V12_R_03,1,1,passive,INOUT,Passive
+R750,V12_R_03,2,2,passive,INOUT,Passive
+R751,V12_R_03,1,1,passive,INOUT,Passive
+R751,V12_R_03,2,2,passive,INOUT,Passive
+R752,V12_R_01,1,1,passive,INOUT,Passive
+R752,V12_R_01,2,2,passive,INOUT,Passive
+R757,V12_R_15,1,FORCE_SRC,passive,INOUT,Passive
+R757,V12_R_15,2,FORCE_DUT,passive,INOUT,Passive
+R757,V12_R_15,3,SENSE_SRC,passive,INOUT,Passive
+R757,V12_R_15,4,SENSE_DUT,passive,INOUT,Passive
+R760,V12_R_03,1,1,passive,INOUT,Passive
+R760,V12_R_03,2,2,passive,INOUT,Passive
+R761,V12_R_03,1,1,passive,INOUT,Passive
+R761,V12_R_03,2,2,passive,INOUT,Passive
+R762,V12_R_01,1,1,passive,INOUT,Passive
+R762,V12_R_01,2,2,passive,INOUT,Passive
+R767,V12_R_16,1,FORCE_SRC,passive,INOUT,Passive
+R767,V12_R_16,2,FORCE_DUT,passive,INOUT,Passive
+R767,V12_R_16,3,SENSE_SRC,passive,INOUT,Passive
+R767,V12_R_16,4,SENSE_DUT,passive,INOUT,Passive
+R770,V12_R_03,1,1,passive,INOUT,Passive
+R770,V12_R_03,2,2,passive,INOUT,Passive
+R771,V12_R_03,1,1,passive,INOUT,Passive
+R771,V12_R_03,2,2,passive,INOUT,Passive
+R772,V12_R_01,1,1,passive,INOUT,Passive
+R772,V12_R_01,2,2,passive,INOUT,Passive
+R777,V12_R_15,1,FORCE_SRC,passive,INOUT,Passive
+R777,V12_R_15,2,FORCE_DUT,passive,INOUT,Passive
+R777,V12_R_15,3,SENSE_SRC,passive,INOUT,Passive
+R777,V12_R_15,4,SENSE_DUT,passive,INOUT,Passive
+R780,V12_R_03,1,1,passive,INOUT,Passive
+R780,V12_R_03,2,2,passive,INOUT,Passive
+R781,V12_R_03,1,1,passive,INOUT,Passive
+R781,V12_R_03,2,2,passive,INOUT,Passive
+R782,V12_R_01,1,1,passive,INOUT,Passive
+R782,V12_R_01,2,2,passive,INOUT,Passive
+R787,V12_R_15,1,FORCE_SRC,passive,INOUT,Passive
+R787,V12_R_15,2,FORCE_DUT,passive,INOUT,Passive
+R787,V12_R_15,3,SENSE_SRC,passive,INOUT,Passive
+R787,V12_R_15,4,SENSE_DUT,passive,INOUT,Passive
+R790,V12_R_03,1,1,passive,INOUT,Passive
+R790,V12_R_03,2,2,passive,INOUT,Passive
+R791,V12_R_03,1,1,passive,INOUT,Passive
+R791,V12_R_03,2,2,passive,INOUT,Passive
+R792,V12_R_01,1,1,passive,INOUT,Passive
+R792,V12_R_01,2,2,passive,INOUT,Passive
+R797,V12_R_16,1,FORCE_SRC,passive,INOUT,Passive
+R797,V12_R_16,2,FORCE_DUT,passive,INOUT,Passive
+R797,V12_R_16,3,SENSE_SRC,passive,INOUT,Passive
+R797,V12_R_16,4,SENSE_DUT,passive,INOUT,Passive
+R800,V12_R_01,1,1,passive,INOUT,Passive
+R800,V12_R_01,2,2,passive,INOUT,Passive
+R807,V12_R_17,1,FORCE_SRC,passive,INOUT,Passive
+R807,V12_R_17,2,FORCE_DUT,passive,INOUT,Passive
+R807,V12_R_17,3,SENSE_SRC,passive,INOUT,Passive
+R807,V12_R_17,4,SENSE_DUT,passive,INOUT,Passive
+R820,V12_R_03,1,1,passive,INOUT,Passive
+R820,V12_R_03,2,2,passive,INOUT,Passive
+R821,V12_R_03,1,1,passive,INOUT,Passive
+R821,V12_R_03,2,2,passive,INOUT,Passive
+R830,V12_R_01,1,1,passive,INOUT,Passive
+R830,V12_R_01,2,2,passive,INOUT,Passive
+R831,V12_R_01,1,1,passive,INOUT,Passive
+R831,V12_R_01,2,2,passive,INOUT,Passive
+R832,V12_R_01,1,1,passive,INOUT,Passive
+R832,V12_R_01,2,2,passive,INOUT,Passive
+R833,V12_R_01,1,1,passive,INOUT,Passive
+R833,V12_R_01,2,2,passive,INOUT,Passive
+R840,V12_R_03,1,1,passive,INOUT,Passive
+R840,V12_R_03,2,2,passive,INOUT,Passive
+R841,V12_R_03,1,1,passive,INOUT,Passive
+R841,V12_R_03,2,2,passive,INOUT,Passive
+R847,V12_R_17,1,FORCE_SRC,passive,INOUT,Passive
+R847,V12_R_17,2,FORCE_DUT,passive,INOUT,Passive
+R847,V12_R_17,3,SENSE_SRC,passive,INOUT,Passive
+R847,V12_R_17,4,SENSE_DUT,passive,INOUT,Passive
+R850,V12_R_01,1,1,passive,INOUT,Passive
+R850,V12_R_01,2,2,passive,INOUT,Passive
+R880,V12_R_01,1,1,passive,INOUT,Passive
+R880,V12_R_01,2,2,passive,INOUT,Passive
+R881,V12_R_01,1,1,passive,INOUT,Passive
+R881,V12_R_01,2,2,passive,INOUT,Passive
+R882,V12_R_01,1,1,passive,INOUT,Passive
+R882,V12_R_01,2,2,passive,INOUT,Passive
+R883,V12_R_01,1,1,passive,INOUT,Passive
+R883,V12_R_01,2,2,passive,INOUT,Passive
+R890,V12_R_01,1,1,passive,INOUT,Passive
+R890,V12_R_01,2,2,passive,INOUT,Passive
+R891,V12_R_11,1,1,passive,INOUT,Passive
+R891,V12_R_11,2,2,passive,INOUT,Passive
+R892,V12_R_10,1,1,passive,INOUT,Passive
+R892,V12_R_10,2,2,passive,INOUT,Passive
+R893,V12_R_01,1,1,passive,INOUT,Passive
+R893,V12_R_01,2,2,passive,INOUT,Passive
+R894,V12_R_01,1,1,passive,INOUT,Passive
+R894,V12_R_01,2,2,passive,INOUT,Passive
+R895,V12_R_02,1,1,passive,INOUT,Passive
+R895,V12_R_02,2,2,passive,INOUT,Passive
+SW100,V12_SW100,1,OFF,passive,INOUT,Passive
+SW100,V12_SW100,2,COM,passive,INOUT,Passive
+SW100,V12_SW100,3,ON,passive,INOUT,Passive
+SW1100,V12_SW1100,1,1,passive,INOUT,Passive
+SW1100,V12_SW1100,2,2,passive,INOUT,Passive
+TP1000,V12_TP_01,1,1,passive,INOUT,Passive
+TP1001,V12_TP_01,1,1,passive,INOUT,Passive
+TP1002,V12_TP_01,1,1,passive,INOUT,Passive
+TP1003,V12_TP_01,1,1,passive,INOUT,Passive
+TP1004,V12_TP_01,1,1,passive,INOUT,Passive
+TP1005,V12_TP_01,1,1,passive,INOUT,Passive
+TP1006,V12_TP_01,1,1,passive,INOUT,Passive
+TP1037,V12_TP_01,1,1,passive,INOUT,Passive
+TP1038,V12_TP_01,1,1,passive,INOUT,Passive
+TP1039,V12_TP_01,1,1,passive,INOUT,Passive
+TP1040,V12_TP_01,1,1,passive,INOUT,Passive
+TP1041,V12_TP_01,1,1,passive,INOUT,Passive
+TP1042,V12_TP_01,1,1,passive,INOUT,Passive
+TP1043,V12_TP_01,1,1,passive,INOUT,Passive
+TP1056,V12_TP_01,1,1,passive,INOUT,Passive
+TP1061,V12_TP_01,1,1,passive,INOUT,Passive
+TP1062,V12_TP_01,1,1,passive,INOUT,Passive
+TP1063,V12_TP_01,1,1,passive,INOUT,Passive
+TP1072,V12_TP_01,1,1,passive,INOUT,Passive
+TP1073,V12_TP_01,1,1,passive,INOUT,Passive
+TP1074,V12_TP_01,1,1,passive,INOUT,Passive
+TP1076,V12_TP_01,1,1,passive,INOUT,Passive
+TP1077,V12_TP_01,1,1,passive,INOUT,Passive
+TP1081,V12_TP_01,1,1,passive,INOUT,Passive
+TP1082,V12_TP_01,1,1,passive,INOUT,Passive
+TP1083,V12_TP_01,1,1,passive,INOUT,Passive
+TP1110,V12_TP_01,1,1,passive,INOUT,Passive
+TP1310,V12_TP_01,1,1,passive,INOUT,Passive
+TP1311,V12_TP_01,1,1,passive,INOUT,Passive
+U100,V12_U100,1,IN,power_in,INPUT,Keep INPUT
+U100,V12_U100,2,IN,passive,INOUT,Passive
+U100,V12_U100,3,UVLO,input,INPUT,Keep INPUT
+U100,V12_U100,4,NC,no_connect,INOUT,Keep INOUT
+U100,V12_U100,5,OVP,input,INPUT,Keep INPUT
+U100,V12_U100,6,MODE,input,INPUT,Keep INPUT
+U100,V12_U100,7,SHDN,input,INPUT,Keep INPUT
+U100,V12_U100,8,RTN,power_in,INPUT,Keep INPUT
+U100,V12_U100,9,GND,power_in,INPUT,Keep INPUT
+U100,V12_U100,10,IMON,output,OUTPUT,Keep OUTPUT
+U100,V12_U100,11,ILIM,passive,INOUT,Passive
+U100,V12_U100,12,DVDT,passive,INOUT,Passive
+U100,V12_U100,13,NC,no_connect,INOUT,Keep INOUT
+U100,V12_U100,14,FLT,open_collector,OUTPUT,Open Collector
+U100,V12_U100,15,OUT,power_out,OUTPUT,Keep OUTPUT
+U100,V12_U100,16,OUT,passive,INOUT,Passive
+U100,V12_U100,17,EP_RTN,passive,INOUT,Passive
+U1100,V12_U1100,1,PC13,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,2,PC14,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,3,PC15,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,4,VBAT,power_in,INPUT,Keep INPUT
+U1100,V12_U1100,5,VREF+,power_in,INPUT,Keep INPUT
+U1100,V12_U1100,6,VDD_VDDA,power_in,INPUT,Keep INPUT
+U1100,V12_U1100,7,VSS_VSSA,power_in,INPUT,Keep INPUT
+U1100,V12_U1100,8,PF0_OSC_IN,input,INPUT,Keep INPUT
+U1100,V12_U1100,9,PF1_OSC_OUT,output,OUTPUT,Keep OUTPUT
+U1100,V12_U1100,10,PF2_NRST,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,11,PA0,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,12,PA1,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,13,PA2,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,14,PA3,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,15,PA4,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,16,PA5,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,17,PA6,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,18,PA7,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,19,PB0,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,20,PB1,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,21,PB2,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,22,PB10,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,23,PB11,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,24,PB12,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,25,PB13,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,26,PB14,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,27,PB15,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,28,PA8,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,29,PA9,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,30,VSS,power_in,INPUT,Keep INPUT
+U1100,V12_U1100,31,VDDIO2,power_in,INPUT,Keep INPUT
+U1100,V12_U1100,32,PA10,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,33,PA11,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,34,PA12,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,35,PA13,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,36,PA14_BOOT0,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,37,PA15,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,38,PD0,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,39,PD1,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,40,PD2,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,41,PD3,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,42,PB3,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,43,PB4,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,44,PB5,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,45,PB6,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,46,PB7,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,47,PB8,bidirectional,INOUT,Keep INOUT
+U1100,V12_U1100,48,PB9,bidirectional,INOUT,Keep INOUT
+U1110,V12_U1110,1,VCCA,passive,INOUT,Passive
+U1110,V12_U1110,2,GND,passive,INOUT,Passive
+U1110,V12_U1110,3,A,passive,INOUT,Passive
+U1110,V12_U1110,4,BY,passive,INOUT,Passive
+U1110,V12_U1110,5,OE,passive,INOUT,Passive
+U1110,V12_U1110,6,VCCB,passive,INOUT,Passive
+U1200,V12_U1200,1,VBUS1,power_in,INPUT,Keep INPUT
+U1200,V12_U1200,2,GND1,power_in,INPUT,Keep INPUT
+U1200,V12_U1200,3,VDD1,power_out,OUTPUT,Keep OUTPUT
+U1200,V12_U1200,4,PDEN,input,INPUT,Keep INPUT
+U1200,V12_U1200,5,SPU,input,INPUT,Keep INPUT
+U1200,V12_U1200,6,UD_MINUS,bidirectional,INOUT,Keep INOUT
+U1200,V12_U1200,7,UD_PLUS,bidirectional,INOUT,Keep INOUT
+U1200,V12_U1200,8,GND1,passive,INOUT,Passive
+U1200,V12_U1200,9,GND2,power_in,INPUT,Keep INPUT
+U1200,V12_U1200,10,DD_PLUS,bidirectional,INOUT,Keep INOUT
+U1200,V12_U1200,11,DD_MINUS,bidirectional,INOUT,Keep INOUT
+U1200,V12_U1200,12,PIN,input,INPUT,Keep INPUT
+U1200,V12_U1200,13,SPD,input,INPUT,Keep INPUT
+U1200,V12_U1200,14,VDD2,power_in,INPUT,Keep INPUT
+U1200,V12_U1200,15,GND2,passive,INOUT,Passive
+U1200,V12_U1200,16,VBUS2,power_in,INPUT,Keep INPUT
+U1201,V12_U1201,1,D1_PLUS,passive,INOUT,Passive
+U1201,V12_U1201,2,D1_MINUS,passive,INOUT,Passive
+U1201,V12_U1201,3,GND,passive,INOUT,Passive
+U1202,V12_U_08,1,A1,passive,INOUT,Passive
+U1202,V12_U_08,2,A2,passive,INOUT,Passive
+U1203,V12_U_08,1,A1,passive,INOUT,Passive
+U1203,V12_U_08,2,A2,passive,INOUT,Passive
+U1204,V12_U_08,1,A1,passive,INOUT,Passive
+U1204,V12_U_08,2,A2,passive,INOUT,Passive
+U1300,V12_U1300,1,VCCA,power_in,INPUT,Keep INPUT
+U1300,V12_U1300,2,A1,input,INPUT,Keep INPUT
+U1300,V12_U1300,3,A2,input,INPUT,Keep INPUT
+U1300,V12_U1300,4,GND,power_in,INPUT,Keep INPUT
+U1300,V12_U1300,5,DIR,input,INPUT,Keep INPUT
+U1300,V12_U1300,6,B2,output,OUTPUT,Keep OUTPUT
+U1300,V12_U1300,7,B1,output,OUTPUT,Keep OUTPUT
+U1300,V12_U1300,8,VCCB,power_in,INPUT,Keep INPUT
+U1310,V12_U1310,6,SDAB,bidirectional,INOUT,Keep INOUT
+U1310,V12_U1310,4,GND,power_in,INPUT,Keep INPUT
+U1310,V12_U1310,1,VCCA,power_in,INPUT,Keep INPUT
+U1310,V12_U1310,3,SDAA,bidirectional,INOUT,Keep INOUT
+U1310,V12_U1310,2,SCLA,bidirectional,INOUT,Keep INOUT
+U1310,V12_U1310,5,EN,input,INPUT,Keep INPUT
+U1310,V12_U1310,8,VCCB,power_in,INPUT,Keep INPUT
+U1310,V12_U1310,7,SCLB,bidirectional,INOUT,Keep INOUT
+U200,V12_U200,1,SW,output,OUTPUT,Keep OUTPUT
+U200,V12_U200,2,SW,passive,INOUT,Passive
+U200,V12_U200,3,SW,passive,INOUT,Passive
+U200,V12_U200,4,PG,open_collector,OUTPUT,Open Collector
+U200,V12_U200,5,FB,input,INPUT,Keep INPUT
+U200,V12_U200,6,AGND,power_in,INPUT,Keep INPUT
+U200,V12_U200,7,FSW,input,INPUT,Keep INPUT
+U200,V12_U200,8,DEF,input,INPUT,Keep INPUT
+U200,V12_U200,9,SS_TR,input,INPUT,Keep INPUT
+U200,V12_U200,10,AVIN,power_in,INPUT,Keep INPUT
+U200,V12_U200,11,PVIN,passive,INOUT,Passive
+U200,V12_U200,12,PVIN,passive,INOUT,Passive
+U200,V12_U200,13,EN,input,INPUT,Keep INPUT
+U200,V12_U200,14,VOS,input,INPUT,Keep INPUT
+U200,V12_U200,15,PGND,passive,INOUT,Passive
+U200,V12_U200,16,PGND,passive,INOUT,Passive
+U200,V12_U200,17,EP_GND,passive,INOUT,Passive
+U300,V12_U300,1,SW,output,OUTPUT,Keep OUTPUT
+U300,V12_U300,2,SW,passive,INOUT,Passive
+U300,V12_U300,3,SW,passive,INOUT,Passive
+U300,V12_U300,4,PG,open_collector,OUTPUT,Open Collector
+U300,V12_U300,5,FB,input,INPUT,Keep INPUT
+U300,V12_U300,6,AGND,power_in,INPUT,Keep INPUT
+U300,V12_U300,7,FSW,input,INPUT,Keep INPUT
+U300,V12_U300,8,DEF,input,INPUT,Keep INPUT
+U300,V12_U300,9,SS_TR,input,INPUT,Keep INPUT
+U300,V12_U300,10,AVIN,power_in,INPUT,Keep INPUT
+U300,V12_U300,11,PVIN,passive,INOUT,Passive
+U300,V12_U300,12,PVIN,passive,INOUT,Passive
+U300,V12_U300,13,EN,input,INPUT,Keep INPUT
+U300,V12_U300,14,VOS,input,INPUT,Keep INPUT
+U300,V12_U300,15,PGND,passive,INOUT,Passive
+U300,V12_U300,16,PGND,passive,INOUT,Passive
+U300,V12_U300,17,EP_GND,passive,INOUT,Passive
+U400,V12_U400,1,OUT,power_out,OUTPUT,Keep OUTPUT
+U400,V12_U400,2,OUT,passive,INOUT,Passive
+U400,V12_U400,3,FB,input,INPUT,Keep INPUT
+U400,V12_U400,4,GND,power_in,INPUT,Keep INPUT
+U400,V12_U400,5,PG,open_collector,OUTPUT,Open Collector
+U400,V12_U400,6,SS_CTRL,input,INPUT,Keep INPUT
+U400,V12_U400,7,EN,input,INPUT,Keep INPUT
+U400,V12_U400,8,NR_SS,passive,INOUT,Passive
+U400,V12_U400,9,IN,power_in,INPUT,Keep INPUT
+U400,V12_U400,10,IN,passive,INOUT,Passive
+U400,V12_U400,11,EP_GND,passive,INOUT,Passive
+U500,V12_U500,1,OUT,power_out,OUTPUT,Keep OUTPUT
+U500,V12_U500,2,OUT,passive,INOUT,Passive
+U500,V12_U500,3,FB,input,INPUT,Keep INPUT
+U500,V12_U500,4,GND,power_in,INPUT,Keep INPUT
+U500,V12_U500,5,PG,open_collector,OUTPUT,Open Collector
+U500,V12_U500,6,SS_CTRL,input,INPUT,Keep INPUT
+U500,V12_U500,7,EN,input,INPUT,Keep INPUT
+U500,V12_U500,8,NR_SS,passive,INOUT,Passive
+U500,V12_U500,9,IN,power_in,INPUT,Keep INPUT
+U500,V12_U500,10,IN,passive,INOUT,Passive
+U500,V12_U500,11,EP_GND,passive,INOUT,Passive
+U520,V12_U_16,1,OUT,power_out,OUTPUT,Keep OUTPUT
+U520,V12_U_16,2,OUT,passive,INOUT,Passive
+U520,V12_U_16,3,FB,input,INPUT,Keep INPUT
+U520,V12_U_16,4,GND,power_in,INPUT,Keep INPUT
+U520,V12_U_16,5,PG,open_collector,OUTPUT,Open Collector
+U520,V12_U_16,6,SS_CTRL,input,INPUT,Keep INPUT
+U520,V12_U_16,7,EN,input,INPUT,Keep INPUT
+U520,V12_U_16,8,NR_SS,passive,INOUT,Passive
+U520,V12_U_16,9,IN,power_in,INPUT,Keep INPUT
+U520,V12_U_16,10,IN,passive,INOUT,Passive
+U520,V12_U_16,11,EP_GND,passive,INOUT,Passive
+U540,V12_U_16,1,OUT,power_out,OUTPUT,Keep OUTPUT
+U540,V12_U_16,2,OUT,passive,INOUT,Passive
+U540,V12_U_16,3,FB,input,INPUT,Keep INPUT
+U540,V12_U_16,4,GND,power_in,INPUT,Keep INPUT
+U540,V12_U_16,5,PG,open_collector,OUTPUT,Open Collector
+U540,V12_U_16,6,SS_CTRL,input,INPUT,Keep INPUT
+U540,V12_U_16,7,EN,input,INPUT,Keep INPUT
+U540,V12_U_16,8,NR_SS,passive,INOUT,Passive
+U540,V12_U_16,9,IN,power_in,INPUT,Keep INPUT
+U540,V12_U_16,10,IN,passive,INOUT,Passive
+U540,V12_U_16,11,EP_GND,passive,INOUT,Passive
+U600,V12_U600,1,OUT,power_out,OUTPUT,Keep OUTPUT
+U600,V12_U600,2,OUT,passive,INOUT,Passive
+U600,V12_U600,3,FB,input,INPUT,Keep INPUT
+U600,V12_U600,4,GND,power_in,INPUT,Keep INPUT
+U600,V12_U600,5,PG,open_collector,OUTPUT,Open Collector
+U600,V12_U600,6,SS_CTRL,input,INPUT,Keep INPUT
+U600,V12_U600,7,EN,input,INPUT,Keep INPUT
+U600,V12_U600,8,NR_SS,passive,INOUT,Passive
+U600,V12_U600,9,IN,power_in,INPUT,Keep INPUT
+U600,V12_U600,10,IN,passive,INOUT,Passive
+U600,V12_U600,11,EP_GND,passive,INOUT,Passive
+U620,V12_U620,1,OUT,power_out,OUTPUT,Keep OUTPUT
+U620,V12_U620,2,OUT,passive,INOUT,Passive
+U620,V12_U620,3,FB,input,INPUT,Keep INPUT
+U620,V12_U620,4,GND,power_in,INPUT,Keep INPUT
+U620,V12_U620,5,PG,open_collector,OUTPUT,Open Collector
+U620,V12_U620,6,SS_CTRL,input,INPUT,Keep INPUT
+U620,V12_U620,7,EN,input,INPUT,Keep INPUT
+U620,V12_U620,8,NR_SS,passive,INOUT,Passive
+U620,V12_U620,9,IN,power_in,INPUT,Keep INPUT
+U620,V12_U620,10,IN,passive,INOUT,Passive
+U620,V12_U620,11,EP_GND,passive,INOUT,Passive
+U700,V12_U700,1,A1,input,INPUT,Keep INPUT
+U700,V12_U700,2,A0,input,INPUT,Keep INPUT
+U700,V12_U700,3,ALERT,open_collector,OUTPUT,Open Collector
+U700,V12_U700,4,SDA,bidirectional,INOUT,Keep INOUT
+U700,V12_U700,5,SCL,input,INPUT,Keep INPUT
+U700,V12_U700,6,VS,power_in,INPUT,Keep INPUT
+U700,V12_U700,7,GND,power_in,INPUT,Keep INPUT
+U700,V12_U700,8,VBUS,input,INPUT,Keep INPUT
+U700,V12_U700,9,IN_MINUS,input,INPUT,Keep INPUT
+U700,V12_U700,10,IN_PLUS,input,INPUT,Keep INPUT
+U710,V12_U_18,1,A1,input,INPUT,Keep INPUT
+U710,V12_U_18,2,A0,input,INPUT,Keep INPUT
+U710,V12_U_18,3,ALERT,open_collector,OUTPUT,Open Collector
+U710,V12_U_18,4,SDA,bidirectional,INOUT,Keep INOUT
+U710,V12_U_18,5,SCL,input,INPUT,Keep INPUT
+U710,V12_U_18,6,VS,power_in,INPUT,Keep INPUT
+U710,V12_U_18,7,GND,power_in,INPUT,Keep INPUT
+U710,V12_U_18,8,VBUS,input,INPUT,Keep INPUT
+U710,V12_U_18,9,IN_MINUS,input,INPUT,Keep INPUT
+U710,V12_U_18,10,IN_PLUS,input,INPUT,Keep INPUT
+U720,V12_U_21,1,A1,input,INPUT,Keep INPUT
+U720,V12_U_21,2,A0,input,INPUT,Keep INPUT
+U720,V12_U_21,3,ALERT,open_collector,OUTPUT,Open Collector
+U720,V12_U_21,4,SDA,bidirectional,INOUT,Keep INOUT
+U720,V12_U_21,5,SCL,input,INPUT,Keep INPUT
+U720,V12_U_21,6,VS,power_in,INPUT,Keep INPUT
+U720,V12_U_21,7,GND,power_in,INPUT,Keep INPUT
+U720,V12_U_21,8,VBUS,input,INPUT,Keep INPUT
+U720,V12_U_21,9,IN_MINUS,input,INPUT,Keep INPUT
+U720,V12_U_21,10,IN_PLUS,input,INPUT,Keep INPUT
+U730,V12_U_18,1,A1,input,INPUT,Keep INPUT
+U730,V12_U_18,2,A0,input,INPUT,Keep INPUT
+U730,V12_U_18,3,ALERT,open_collector,OUTPUT,Open Collector
+U730,V12_U_18,4,SDA,bidirectional,INOUT,Keep INOUT
+U730,V12_U_18,5,SCL,input,INPUT,Keep INPUT
+U730,V12_U_18,6,VS,power_in,INPUT,Keep INPUT
+U730,V12_U_18,7,GND,power_in,INPUT,Keep INPUT
+U730,V12_U_18,8,VBUS,input,INPUT,Keep INPUT
+U730,V12_U_18,9,IN_MINUS,input,INPUT,Keep INPUT
+U730,V12_U_18,10,IN_PLUS,input,INPUT,Keep INPUT
+U740,V12_U_19,1,A1,input,INPUT,Keep INPUT
+U740,V12_U_19,2,A0,input,INPUT,Keep INPUT
+U740,V12_U_19,3,ALERT,open_collector,OUTPUT,Open Collector
+U740,V12_U_19,4,SDA,bidirectional,INOUT,Keep INOUT
+U740,V12_U_19,5,SCL,input,INPUT,Keep INPUT
+U740,V12_U_19,6,VS,power_in,INPUT,Keep INPUT
+U740,V12_U_19,7,GND,power_in,INPUT,Keep INPUT
+U740,V12_U_19,8,VBUS,input,INPUT,Keep INPUT
+U740,V12_U_19,9,IN_MINUS,input,INPUT,Keep INPUT
+U740,V12_U_19,10,IN_PLUS,input,INPUT,Keep INPUT
+U750,V12_U_21,1,A1,input,INPUT,Keep INPUT
+U750,V12_U_21,2,A0,input,INPUT,Keep INPUT
+U750,V12_U_21,3,ALERT,open_collector,OUTPUT,Open Collector
+U750,V12_U_21,4,SDA,bidirectional,INOUT,Keep INOUT
+U750,V12_U_21,5,SCL,input,INPUT,Keep INPUT
+U750,V12_U_21,6,VS,power_in,INPUT,Keep INPUT
+U750,V12_U_21,7,GND,power_in,INPUT,Keep INPUT
+U750,V12_U_21,8,VBUS,input,INPUT,Keep INPUT
+U750,V12_U_21,9,IN_MINUS,input,INPUT,Keep INPUT
+U750,V12_U_21,10,IN_PLUS,input,INPUT,Keep INPUT
+U760,V12_U_20,1,A1,input,INPUT,Keep INPUT
+U760,V12_U_20,2,A0,input,INPUT,Keep INPUT
+U760,V12_U_20,3,ALERT,open_collector,OUTPUT,Open Collector
+U760,V12_U_20,4,SDA,bidirectional,INOUT,Keep INOUT
+U760,V12_U_20,5,SCL,input,INPUT,Keep INPUT
+U760,V12_U_20,6,VS,power_in,INPUT,Keep INPUT
+U760,V12_U_20,7,GND,power_in,INPUT,Keep INPUT
+U760,V12_U_20,8,VBUS,input,INPUT,Keep INPUT
+U760,V12_U_20,9,IN_MINUS,input,INPUT,Keep INPUT
+U760,V12_U_20,10,IN_PLUS,input,INPUT,Keep INPUT
+U770,V12_U_18,1,A1,input,INPUT,Keep INPUT
+U770,V12_U_18,2,A0,input,INPUT,Keep INPUT
+U770,V12_U_18,3,ALERT,open_collector,OUTPUT,Open Collector
+U770,V12_U_18,4,SDA,bidirectional,INOUT,Keep INOUT
+U770,V12_U_18,5,SCL,input,INPUT,Keep INPUT
+U770,V12_U_18,6,VS,power_in,INPUT,Keep INPUT
+U770,V12_U_18,7,GND,power_in,INPUT,Keep INPUT
+U770,V12_U_18,8,VBUS,input,INPUT,Keep INPUT
+U770,V12_U_18,9,IN_MINUS,input,INPUT,Keep INPUT
+U770,V12_U_18,10,IN_PLUS,input,INPUT,Keep INPUT
+U780,V12_U_19,1,A1,input,INPUT,Keep INPUT
+U780,V12_U_19,2,A0,input,INPUT,Keep INPUT
+U780,V12_U_19,3,ALERT,open_collector,OUTPUT,Open Collector
+U780,V12_U_19,4,SDA,bidirectional,INOUT,Keep INOUT
+U780,V12_U_19,5,SCL,input,INPUT,Keep INPUT
+U780,V12_U_19,6,VS,power_in,INPUT,Keep INPUT
+U780,V12_U_19,7,GND,power_in,INPUT,Keep INPUT
+U780,V12_U_19,8,VBUS,input,INPUT,Keep INPUT
+U780,V12_U_19,9,IN_MINUS,input,INPUT,Keep INPUT
+U780,V12_U_19,10,IN_PLUS,input,INPUT,Keep INPUT
+U790,V12_U_20,1,A1,input,INPUT,Keep INPUT
+U790,V12_U_20,2,A0,input,INPUT,Keep INPUT
+U790,V12_U_20,3,ALERT,open_collector,OUTPUT,Open Collector
+U790,V12_U_20,4,SDA,bidirectional,INOUT,Keep INOUT
+U790,V12_U_20,5,SCL,input,INPUT,Keep INPUT
+U790,V12_U_20,6,VS,power_in,INPUT,Keep INPUT
+U790,V12_U_20,7,GND,power_in,INPUT,Keep INPUT
+U790,V12_U_20,8,VBUS,input,INPUT,Keep INPUT
+U790,V12_U_20,9,IN_MINUS,input,INPUT,Keep INPUT
+U790,V12_U_20,10,IN_PLUS,input,INPUT,Keep INPUT
+U800,V12_U_22,1,VIN_MINUS,power_in,INPUT,Keep INPUT
+U800,V12_U_22,2,VIN_PLUS,power_in,INPUT,Keep INPUT
+U800,V12_U_22,3,VOUT_MINUS,passive,INOUT,Passive
+U800,V12_U_22,4,VOUT_PLUS,power_out,OUTPUT,Keep OUTPUT
+U810,V12_U_23,1,IN,passive,INOUT,Passive
+U810,V12_U_23,2,GND,passive,INOUT,Passive
+U810,V12_U_23,3,SHDN,passive,INOUT,Passive
+U810,V12_U_23,4,BYP,passive,INOUT,Passive
+U810,V12_U_23,5,OUT,power_out,OUTPUT,Keep OUTPUT
+U820,V12_U_24,1,A1,input,INPUT,Keep INPUT
+U820,V12_U_24,2,A0,input,INPUT,Keep INPUT
+U820,V12_U_24,3,ALERT,open_collector,OUTPUT,Open Collector
+U820,V12_U_24,4,SDA,bidirectional,INOUT,Keep INOUT
+U820,V12_U_24,5,SCL,input,INPUT,Keep INPUT
+U820,V12_U_24,6,VS,power_in,INPUT,Keep INPUT
+U820,V12_U_24,7,GND,power_in,INPUT,Keep INPUT
+U820,V12_U_24,8,VBUS,input,INPUT,Keep INPUT
+U820,V12_U_24,9,IN_MINUS,input,INPUT,Keep INPUT
+U820,V12_U_24,10,IN_PLUS,input,INPUT,Keep INPUT
+U830,V12_U830,1,GND1,power_in,INPUT,Keep INPUT
+U830,V12_U830,2,NC,no_connect,INOUT,Keep INOUT
+U830,V12_U830,3,VCC1,power_in,INPUT,Keep INPUT
+U830,V12_U830,4,NC,no_connect,INOUT,Keep INOUT
+U830,V12_U830,5,SDA1,bidirectional,INOUT,Keep INOUT
+U830,V12_U830,6,SCL1,input,INPUT,Keep INPUT
+U830,V12_U830,7,GND1,passive,INOUT,Passive
+U830,V12_U830,8,NC,no_connect,INOUT,Keep INOUT
+U830,V12_U830,9,GND2,power_in,INPUT,Keep INPUT
+U830,V12_U830,10,NC,no_connect,INOUT,Keep INOUT
+U830,V12_U830,11,SCL2,open_collector,OUTPUT,Open Collector
+U830,V12_U830,12,SDA2,bidirectional,INOUT,Keep INOUT
+U830,V12_U830,13,NC,no_connect,INOUT,Keep INOUT
+U830,V12_U830,14,VCC2,power_in,INPUT,Keep INPUT
+U830,V12_U830,15,NC,no_connect,INOUT,Keep INOUT
+U830,V12_U830,16,GND2,passive,INOUT,Passive
+U840,V12_U_24,1,A1,input,INPUT,Keep INPUT
+U840,V12_U_24,2,A0,input,INPUT,Keep INPUT
+U840,V12_U_24,3,ALERT,open_collector,OUTPUT,Open Collector
+U840,V12_U_24,4,SDA,bidirectional,INOUT,Keep INOUT
+U840,V12_U_24,5,SCL,input,INPUT,Keep INPUT
+U840,V12_U_24,6,VS,power_in,INPUT,Keep INPUT
+U840,V12_U_24,7,GND,power_in,INPUT,Keep INPUT
+U840,V12_U_24,8,VBUS,input,INPUT,Keep INPUT
+U840,V12_U_24,9,IN_MINUS,input,INPUT,Keep INPUT
+U840,V12_U_24,10,IN_PLUS,input,INPUT,Keep INPUT
+U850,V12_U_22,1,VIN_MINUS,power_in,INPUT,Keep INPUT
+U850,V12_U_22,2,VIN_PLUS,power_in,INPUT,Keep INPUT
+U850,V12_U_22,3,VOUT_MINUS,passive,INOUT,Passive
+U850,V12_U_22,4,VOUT_PLUS,power_out,OUTPUT,Keep OUTPUT
+U860,V12_U_23,1,IN,passive,INOUT,Passive
+U860,V12_U_23,2,GND,passive,INOUT,Passive
+U860,V12_U_23,3,SHDN,passive,INOUT,Passive
+U860,V12_U_23,4,BYP,passive,INOUT,Passive
+U860,V12_U_23,5,OUT,power_out,OUTPUT,Keep OUTPUT
+U880,V12_U880,1,GND1,power_in,INPUT,Keep INPUT
+U880,V12_U880,2,NC,no_connect,INOUT,Keep INOUT
+U880,V12_U880,3,VCC1,power_in,INPUT,Keep INPUT
+U880,V12_U880,4,NC,no_connect,INOUT,Keep INOUT
+U880,V12_U880,5,SDA1,bidirectional,INOUT,Keep INOUT
+U880,V12_U880,6,SCL1,input,INPUT,Keep INPUT
+U880,V12_U880,7,GND1,passive,INOUT,Passive
+U880,V12_U880,8,NC,no_connect,INOUT,Keep INOUT
+U880,V12_U880,9,GND2,power_in,INPUT,Keep INPUT
+U880,V12_U880,10,NC,no_connect,INOUT,Keep INOUT
+U880,V12_U880,11,SCL2,open_collector,OUTPUT,Open Collector
+U880,V12_U880,12,SDA2,bidirectional,INOUT,Keep INOUT
+U880,V12_U880,13,NC,no_connect,INOUT,Keep INOUT
+U880,V12_U880,14,VCC2,power_in,INPUT,Keep INPUT
+U880,V12_U880,15,NC,no_connect,INOUT,Keep INOUT
+U880,V12_U880,16,GND2,passive,INOUT,Passive
+U890,V12_U890,1,A0,input,INPUT,Keep INPUT
+U890,V12_U890,2,A1,input,INPUT,Keep INPUT
+U890,V12_U890,3,RESET_N,input,INPUT,Keep INPUT
+U890,V12_U890,4,INT0_N,input,INPUT,Keep INPUT
+U890,V12_U890,5,SD0,bidirectional,INOUT,Keep INOUT
+U890,V12_U890,6,SC0,bidirectional,INOUT,Keep INOUT
+U890,V12_U890,7,GND,power_in,INPUT,Keep INPUT
+U890,V12_U890,8,INT1_N,input,INPUT,Keep INPUT
+U890,V12_U890,9,SD1,bidirectional,INOUT,Keep INOUT
+U890,V12_U890,10,SC1,bidirectional,INOUT,Keep INOUT
+U890,V12_U890,11,INT_N,open_collector,OUTPUT,Open Collector
+U890,V12_U890,12,SCL,input,INPUT,Keep INPUT
+U890,V12_U890,13,SDA,bidirectional,INOUT,Keep INOUT
+U890,V12_U890,14,VCC,power_in,INPUT,Keep INPUT
+U900,V12_U900,1,VBAT,power_in,INPUT,Keep INPUT
+U900,V12_U900,2,PP1V8,power_in,INPUT,Keep INPUT
+U900,V12_U900,3,PP1V2,power_in,INPUT,Keep INPUT
+U900,V12_U900,4,RESET_N,input,INPUT,Keep INPUT
+U900,V12_U900,5,GND,power_in,INPUT,Keep INPUT
+U900,V12_U900,6,AVDDH1,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,7,AVDDH2,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,8,VGH1,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,9,VGH2,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,10,VGL1,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,11,VGL2,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,12,VGL3,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,13,VDDEL,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,14,VSSEL,power_out,OUTPUT,Keep OUTPUT
+U900,V12_U900,SDA,SDA_LOGICAL,bidirectional,INOUT,Keep INOUT
+U900,V12_U900,SCL,SCL_LOGICAL,bidirectional,INOUT,Keep INOUT
+Y1100,V12_Y1100,1,XTAL1,passive,INOUT,Passive
+Y1100,V12_Y1100,2,CASE,passive,INOUT,Passive
+Y1100,V12_Y1100,3,XTAL2,passive,INOUT,Passive
+Y1100,V12_Y1100,4,CASE,passive,INOUT,Passive

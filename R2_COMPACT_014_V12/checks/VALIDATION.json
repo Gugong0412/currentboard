@@ -1,0 +1,21 @@
+{
+  "parts": 406,
+  "cells": 98,
+  "pins": 1233,
+  "types": {
+    "passive": 895,
+    "power_in": 78,
+    "input": 124,
+    "no_connect": 14,
+    "output": 6,
+    "open_collector": 24,
+    "power_out": 21,
+    "bidirectional": 71
+  },
+  "cache_targets": 323,
+  "pin_position_changes": 0,
+  "instance_property_changes": 0,
+  "wire_changes": 0,
+  "port_changes": 0,
+  "Capture_DRC": "pending"
+}
