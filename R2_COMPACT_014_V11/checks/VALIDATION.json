@@ -1,0 +1,33 @@
+{
+  "parts": 406,
+  "pins": 1233,
+  "channels": 12,
+  "value_changes": {
+    "LOGO1500": "DDI CURRENT BOARD / R014 V11",
+    "R507": "6.8R",
+    "R509": "6.8R",
+    "R747": "3.4R",
+    "R767": "5R"
+  },
+  "erc": [
+    [
+      "/",
+      "warning",
+      "isolated_pin_label",
+      "[{'x': 281.94, 'y': 60.96}]"
+    ],
+    [
+      "/",
+      "warning",
+      "isolated_pin_label",
+      "[{'x': 337.82, 'y': 60.96}]"
+    ]
+  ],
+  "net_changes": 0,
+  "VCI_unchanged": true,
+  "edif_pages": 18,
+  "edif_flatten_matches": true,
+  "output_to_inout_hierarchy_before": 35,
+  "output_to_inout_hierarchy_after": 0,
+  "Capture_17_2_DRC": "pending"
+}
