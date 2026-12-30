@@ -1,0 +1,16 @@
+{
+  "pages": 18,
+  "instances": 710,
+  "resolved_instance_pin_refs": 1748,
+  "grounds": {
+    "GND": 240,
+    "USB_GND": 12,
+    "GND_F1": 18,
+    "GND_F2": 17
+  },
+  "semantic_diff_after_order_and_percent_normalization": 0,
+  "rating_escapes": 4,
+  "sha256": "5567c7b3999242a762f40aa7c800a98737457e83a884f61c35978aa38d92eb5f",
+  "capture_import": "pending",
+  "capture_drc": "pending"
+}

@@ -138,3 +138,7 @@ with open('checks/UPDATE_ALL.csv','w',encoding='utf-8-sig',newline='') as f:
  w=csv.writer(f);w.writerow(['Cell','Example','Change ONLY pins','To','Instance count','All references'])
  for (c,t),nums in sorted(d.items()):w.writerow([c,refs[c][0],' '.join(nums),t,len(refs[c]),' '.join(refs[c])])
 print(len(d),len(set(c for c,t in d)))
+
+# Final Capture export step, after V11 topology comparison.
+from fix_import import fix
+fix(Path('Capture/R2_COMPACT_017_V12.edf'))

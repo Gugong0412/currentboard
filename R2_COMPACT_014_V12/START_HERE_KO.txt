@@ -1,4 +1,13 @@
-﻿V12 업데이트 2 | Matched 0/323 진단
+﻿V12 업데이트 3 | EDIF Import 확인
+
+1. 기존 DSN은 보존한다. 새 폴더에 압축을 풀고 Capture/R2_COMPACT_017_V12.edf를 새 설계로 Import한다. 이전 DSN을 열면 이번 변경이 반영되지 않는다.
+2. Tcl 실행 전에 Import 로그에서 PWR_ 인스턴스 및 P 포트 참조 오류와 Rating 구문 오류를 확인한다. 이번 확인에는 Tcl이 필요 없다.
+3. 변환 후 GND, USB_GND, GND_F1, GND_F2가 분리되어 있는지 확인한다. checks/PIN_NETS.csv는 핀별 대조 기준이다. Capture 17.2 실제 Import와 넷리스트 대조는 미검증이다.
+
+기존 4484행의 참조가 4716행의 선언보다 앞섰다. 수정본은 4436행에 선언하고 4644행에서 참조한다. 전원 심볼 287개를 각 페이지의 첫 net 앞에 배치했다. GLOBAL_SYMBOL 및 portRef는 유지했다. R507, R509, R747, R767의 Rating에서 0.1%를 0.1%37%로 인코딩했다. 정격과 저항값은 같다.
+정적 검사 결과는 checks/IMPORT_CHECK.json에 있다. 아래 Tcl 안내는 별도 핀 타입 작업용이다. Tcl 파일은 업데이트 2와 동일하다.
+
+V12 업데이트 2 | Matched 0/323 진단
 
 진단 첫 줄에서 V12.2를 확인한다. Capture가 반환한 이름 끝의 .NORMAL을 제거한 뒤 셀 이름을 비교한다. 영문 O와 숫자 0은 구분한다. NormalView는 접미사 처리 횟수이고 MatchedCell은 대상 심볼 수(92), MatchedPin은 대상 핀 수(323)이다. UnmappedV12에는 보정이 필요 없는 부품도 포함될 수 있다.
 
