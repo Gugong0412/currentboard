@@ -2,34 +2,44 @@
 
 V11 회로와 12채널 구성을 그대로 사용한다. V12는 Capture 변환 버전이다. 사용자 정의 EDIF 라이브러리를 유지하며 별도 OLB는 필요 없다. KiCad, 보드 로고와 헤더 핀맵의 V11 표기는 회로 기준 버전이다. V11_BASE_KO.md는 과거 이력이다.
 
-## 회사 PC에서 적용
+## V12 업데이트 1 | Matched 0/323 진단
 
-1. 압축을 새 폴더에 풀고 Capture/R2_COMPACT_017_V12.edf를 새 설계로 가져온다. 기존 DSN과 캐시를 덮어쓰지 않는다. 가져온 직후 DSN을 백업하고 복사본을 활성화한다.
-2. R1600과 R1601의 캐시 이름이 V12_R_01인지 확인한다. R100 110k, R1600 2k, R708 1.5k처럼 공통 심볼의 개별 값 표시도 확인한다. 값이 R 또는 C로만 표시되거나 INS 번호로 보이면 가져온 속성을 점검한 후 진행한다.
-3. EDIF의 INOUT/OUTPUT만으로 Passive/Open Collector가 보장되지 않는다. Capture Command Window에서 아래 명령을 한 줄씩 실행한다. 실제 압축 해제 경로를 사용하고 types.txt는 Tcl과 같은 폴더에 둔다.
+기존 V12 DSN을 그대로 열어도 된다. EDIF와 KiCad 회로는 동일하다. 새 ZIP을 별도 폴더에 풀고 Capture 폴더의 diagnose.tcl, normalize.tcl, types.txt를 함께 둔다. 이전 버전과 섞지 않는다.
 
-~~~tcl
-source {C:/R2/V12/Capture/normalize.tcl}
-::r2v12::run check
-~~~
+1. Project Manager에서 V12 .DSN 복사본을 선택한다. View → Command Window를 연다.
+2. 아래 한 줄에서 C:/R2/V12를 실제 압축 해제 위치로 바꿔 입력하고 Enter를 누른다. 중괄호와 슬래시를 유지한다.
 
-4. Matched 323과 Pending 수가 나오면 다음을 실행한다. 일치하지 않으면 중단한다. 스크립트는 캐시 이름과 핀 번호를 모두 대조하며 DSN을 저장하지 않는다.
+    source {C:/R2/V12/Capture/diagnose.tcl}
 
-~~~tcl
-::r2v12::run apply
-::r2v12::run check
-~~~
+3. 자동으로 check를 실행한다. 회로는 변경하지 않는다. Capture/V12_DIAG.txt를 매번 새로 기록한다. 파일이 생성되지 않으면 Command Window 출력을 확인한다.
+4. STOP 또는 Matched 0/323이면 apply와 seeded를 실행하지 않는다. 진단 파일에 회사 경로나 민감 정보가 없는지 확인 후 결과를 전달한다. Capture API error가 나오면 Command Window의 오류 문구도 확인한다.
 
-5. Pending 0 확인 후 새 이름으로 저장한다. 다시 열고 check를 반복한다. 보정 전후 동일한 DRC Matrix로 검사한다. 실제 Capture 17.2의 API, 저장 후 유지, 그래픽 표시 및 DRC는 이 패키지에서 검증하지 못했다.
+| 결과 | 확인할 내용 |
+|---|---|
+| Instance 항목 없음 | 활성 DSN과 페이지 순회 확인 |
+| GetName이 비어 있거나 MatchedCell 없음 | 캐시 이름 조회 또는 매칭 확인 |
+| MatchedCell 있음, GetNumber가 비어 있음 | 핀 번호 조회 확인 |
+| PathSuffix 있음 | API에서 이름 뒤 절대경로가 반환되어 분리 처리함 |
+| No unambiguous enum | 아래 기준 핀 절차 참고 |
+| Matched 323 / 323 | 대상 확인 완료. Pending은 변경이 필요한 캐시 핀 수 |
+
+Design Cache 화면의 경로 표기만으로 원인을 확정할 수 없다. 이번 버전은 V12 셀 이름에 절대경로가 붙은 경우를 처리하며, 원래 이름이 일치하지 않으면 GetPartName도 조회한다. 323개 전부 매칭되지 않으면 변경하지 않는다.
+
+## 323개가 모두 매칭된 뒤 적용
+
+백업을 확보한 DSN 복사본에서만 진행한다. R100 110k, R1600 2k, R708 1.5k처럼 개별 값이 표시되는지 확인한다. Pending이 0이면 apply를 생략한다. 아래는 한 줄씩 실행한다.
+
+    ::r2v12::run apply
+    ::r2v12::run check
+
+Pending 0 확인 후 새 이름으로 저장한다. 다시 열고 check를 반복한다. 보정 전후 동일한 DRC Matrix로 검사한다. 실제 Capture 17.2의 API, 저장 후 유지, 그래픽 표시 및 DRC는 이 패키지에서 검증하지 못했다.
 
 ### No unambiguous enum 메시지가 나올 때만
 
 새로 가져온 복사본에서 R1600 핀 1을 Passive, U700 핀 3을 Open Collector로 지정한다. 각각 Edit Part → Edit Pins → Update All을 사용한다. 다른 핀은 그대로 둔다. 두 기준 핀을 정확히 설정한 뒤 아래 명령을 실행한다. seeded는 이 두 핀을 타입 기준으로 읽으므로 설정이 다르면 실행하지 않는다.
 
-~~~tcl
-::r2v12::run seeded
-::r2v12::run verify
-~~~
+    ::r2v12::run seeded
+    ::r2v12::run verify
 
 저장 후 다시 열어 verify를 반복한다. verify는 두 기준 핀과의 일치 여부만 검사하므로 기준 핀은 직접 확인한다.
 

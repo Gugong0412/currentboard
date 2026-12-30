@@ -8,10 +8,10 @@ namespace eval ::r2v12 {
 proc ::r2v12::field {obj methods} {
  foreach method $methods {
   set z [DboTclHelper_sMakeCString]
-  if {![catch {$obj $method $z}]} {
+  if {![catch {$obj $method $z} err]} {
    set s [DboTclHelper_sGetConstCharPtr $z]
    if {$s ne ""} {return [string toupper $s]}
-  }
+  } else {sample ${method}Error "API call failed"}
  }
  return ""
 }
@@ -19,6 +19,19 @@ proc ::r2v12::readType {pin st} {
  if {[catch {$pin GetPinType} n]} {set n [$pin GetPinType $st]}
  if {![string is integer -strict $n]} {error "Unexpected GetPinType result $n"}
  return $n
+}
+proc ::r2v12::sample {key value} {
+ variable diagnostic
+ if {![info exists diagnostic] || !$diagnostic} return
+ variable counts
+ variable examples
+ incr counts($key)
+ if {$counts($key)<=5} {
+  if {[regexp {^([A-Za-z0-9_]+)\s*:\s*.+$} $value -> name]} {
+   set value "$name : <suffix hidden>"
+  } elseif {![regexp {^[a-zA-Z0-9_ .-]*$} $value]} {set value "nonstandard value hidden"}
+  lappend examples "$key = <$value>"
+ }
 }
 proc ::r2v12::scan {} {
  variable spec
@@ -39,22 +52,36 @@ proc ::r2v12::scan {} {
   for {set pg [$pages NextPage $st]} {$pg ne "NULL"} {set pg [$pages NextPage $st]} {
    set it [$pg NewPartInstsIter $st]
    for {set i [$it NextPartInst $st]} {$i ne "NULL"} {set i [$it NextPartInst $st]} {
-    if {[catch {set placed [DboPartInstToDboPlacedInst $i]}] || $placed eq "NULL"} continue
+    sample Instance ""
+    if {[catch {set placed [DboPartInstToDboPlacedInst $i]}] || $placed eq "NULL"} {sample SkippedInstance ""; continue}
     set part [$placed GetPart $st]
-    if {$part eq "NULL"} continue
-    set cell [field $part {GetName GetPartName}]
+    if {$part eq "NULL"} {sample NullPart ""; continue}
+    set cell ""
+    foreach method {GetName GetPartName} {
+     set raw [field $part [list $method]]
+     sample $method $raw
+     set candidate [string trim $raw]
+     if {[regexp {^(V12_[A-Z0-9_]+)\s*:\s*(?:[A-Z]:[\\/]|\\\\|/).+$} $candidate -> base]} {
+      set candidate $base
+      sample PathSuffix $candidate
+     }
+     if {[info exists need($candidate)]} {set cell $candidate; break}
+    }
     if {![info exists need($cell)]} continue
     if {[info exists seen($cell)]} {
      if {$seen($cell) ne $part} {error "Duplicate cache entry $cell"}
      continue
     }
     set seen($cell) $part
+    sample MatchedCell $cell
     set pi [$part NewPinsIter $st]
     for {set pin [$pi NextPin $st]} {$pin ne "NULL"} {set pin [$pi NextPin $st]} {
-     set num [field $pin {GetNumber GetPinNumber}]
+     set num [string trim [field $pin {GetNumber GetPinNumber}]]
+     sample GetNumber $num
      set key $cell,$num
      if {![info exists wanted($key)]} continue
      if {[info exists found($key)]} {error "Duplicate $key"}
+     sample MatchedPin $key
      set found($key) [list $pin [readType $pin $st] $wanted($key) $part]
     }
     delete_DboSymbolPinsIter $pi

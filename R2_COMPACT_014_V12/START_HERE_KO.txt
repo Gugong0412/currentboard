@@ -1,0 +1,12 @@
+﻿V12 업데이트 1 | Matched 0/323 진단
+
+기존 V12 DSN을 그대로 열어도 된다. EDIF와 KiCad 회로는 동일하다. 새 ZIP을 별도 폴더에 풀고 Capture 폴더의 diagnose.tcl, normalize.tcl, types.txt를 함께 둔다. 이전 버전과 섞지 않는다.
+
+1. Project Manager에서 V12 .DSN 복사본을 선택한다. View → Command Window를 연다.
+2. 아래 한 줄에서 C:/R2/V12를 실제 압축 해제 위치로 바꿔 입력하고 Enter를 누른다. 중괄호와 슬래시를 유지한다.
+
+    source {C:/R2/V12/Capture/diagnose.tcl}
+
+3. 자동으로 check를 실행한다. 회로는 변경하지 않는다. Capture/V12_DIAG.txt를 매번 새로 기록한다. 파일이 생성되지 않으면 Command Window 출력을 확인한다.
+4. STOP 또는 Matched 0/323이면 apply와 seeded를 실행하지 않는다. 진단 파일에 회사 경로나 민감 정보가 없는지 확인 후 결과를 전달한다. Capture API error가 나오면 Command Window의 오류 문구도 확인한다.
+
